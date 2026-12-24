@@ -1,0 +1,50 @@
+coyote time | you can still jump for a split second after walking off a ledge
+hitstop | the game freezes for a few frames when a hit lands so it feels heavy
+input buffering | a button pressed slightly early is remembered and fires as soon as it can
+screen shake | the camera rattles on explosions and big hits
+diegetic UI | show health, ammo etc on objects in the world instead of cluttering the screen
+i-frames | you can't be hurt for a moment, eg during a dodge roll or after being hit
+telegraphing | enemies wind up visibly so you can see an attack coming
+rubber banding | losing players get secretly helped and leaders slowed so races stay close
+aim assist | the crosshair gently helps you stick to a target
+variable jump height | tap to jump low, hold the button to jump higher
+wall jump | kick off a wall to go higher
+animation canceling | interrupt an attack animation with another move instead of waiting for it to finish
+ragdoll | dead bodies flop around limp with physics
+hitbox | hits register when they visibly missed, or miss when they touched
+knockback | enemies get pushed or fly backwards when hit
+loot table | control how often rare vs common items drop
+pity timer | guarantee a good drop after many unlucky tries
+procedural generation | every level or map is different and made automatically each run
+permadeath | when you die you lose everything and start from zero
+checkpoint | dying shouldn't send you back to the very start
+fog of war | parts of the map you haven't explored are hidden or dark
+aggro range | how close you get before enemies notice and chase you
+pathfinding | enemies get stuck on walls and can't find their way around
+flocking | groups move like birds or fish together without bumping
+enemy variety | all enemies feel the same, want tanks, snipers, fast ones
+boss phases | the boss changes attacks and gets angrier as its health drops
+damage numbers | numbers pop off enemies when you hit them
+combo system | chaining hits in a row without stopping gives bonus
+parry | block at the exact right moment to deflect and counter
+stamina | running and attacking makes you tired so you can't spam it
+cooldown | you have to wait before using a power again
+fast travel | teleport to places already visited rather than walking all the way
+day-night cycle | the sun goes down and it gets dark over time
+kill cam | replay showing how you got killed
+matchmaking | beginners shouldn't get put against pros
+anti-cheat | hackers and cheaters can change values on their computer
+netcode rollback | online fights feel laggy, predict inputs and rewind when wrong
+camera lag | the camera is stiff and snaps to the player, should trail softly
+lock-on | the camera stays pointed at one enemy while you move around
+dodge roll | press a button to tumble out of the way
+skill tree | spend points to unlock upgrades in branches
+core loop | it gets boring after five minutes, no reason to keep playing
+onboarding level | players learn how to play by playing, not by reading a tutorial
+difficulty curve | too easy at first then suddenly impossible
+risk and reward | dangerous choices should pay more than playing it safe
+emergent gameplay | systems interact so players invent crazy stuff you didn't plan
+environmental storytelling | tell the story through the world and objects, not cutscenes or text
+visual weenie | players get lost, need something big in the distance to walk toward
+spatial audio | you can hear which direction and how far footsteps or sounds come from
+adaptive music | the soundtrack gets intense when fighting and calms down after

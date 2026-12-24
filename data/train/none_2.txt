@@ -1,0 +1,1200 @@
+rename that folder to assets_old
+set the width to 40
+ok the build finished
+move the config file into src
+change the header colour to red
+which version are we on
+the player is called Max
+export it as mp4
+call the new branch fix-login
+bump the version to 2.3.1
+the repo is under the team account now
+delete line 88 from main.py
+can you rename index2.html to about.html
+make the sidebar 240 pixels wide
+the server runs on port 3000
+use node 20 for this one
+the test file is in the tests folder
+swap the two buttons around so cancel is on the left
+the logo file is called brand-mark.svg
+push it to the staging branch
+the video is 4 minutes and 12 seconds long
+cut the first 8 seconds off the intro
+render it at 1920 by 1080
+the enemy should have 200 health
+give Max 3 lives at the start
+the map file is level_03.json
+change the price of the red hat to 75 coins
+the coin is worth 5 points now
+name the new scene MainMenu
+the deploy went through at 4:15
+we are using postgres 16
+add my email to the footer
+the footer should say 2026 not 2025
+take out the word beta from the title
+the api key goes in the .env file
+save a copy as draft_v2
+the thumbnail is in the downloads folder
+put the trailer on the home page under the heading
+set the volume to 60 percent
+the music track is called night_run.wav
+use the blue one from the second mockup
+change "Sign up" to "Join"
+the domain renews on march 3rd
+i merged your pull request
+the ci passed on the second try
+lower the jump height to 7
+the boss is named Grub
+there are 12 levels in total
+our discord has 340 members
+the client wants the font to be Inter
+make the h1 48px
+the padding on the card should be 16
+add a column called last_seen to the users table
+the table is called orders not order
+my laptop is on macos 15
+the file is 2.4 gigs
+send me the zip when it's done
+open settings.json and set tabSize to 2
+the readme is out of date, it still says python 3.9
+change it to python 3.12 in the readme
+the player spawns at 0, 5, 0
+turn the sun brightness down to 2
+the door opens with the E key
+rename the function to get_user_by_id
+move the save button under the form
+we ship on friday
+the sprint ends thursday at noon
+the meeting about the launch moved to 2
+use the second take for the voiceover
+the clip from tuesday is the good one
+put the subtitle file next to the video with the same name
+the export preset is called youtube 1080
+set the frame rate to 30
+the background is #101820
+swap #ff0000 for #e63946 everywhere
+the gem costs 250 robux
+the group id is 4481922
+the game is called Sky Ferry
+i renamed the repo to sky-ferry
+the lobby holds 16 players
+change the round length to 90 seconds
+add Priya as a reviewer
+assign the ticket to Tom
+the ticket number is 4412
+close issue 57, it's done
+the staging password is in the team vault
+the nav has five links now: home, work, about, blog, contact
+remove the blog link from the nav
+add a link to pricing after about
+the images are all in public/img
+the hero image is hero_final_3.png
+use hero_final_2 instead of 3
+the intro card says welcome to the dock
+spell it colour not color on the uk page
+the date format should be day month year
+currency is canadian dollars
+set the default language to french
+the camera starts 20 studs behind the player
+sword damage is 15 and bow damage is 9
+double the coins on weekends
+the event starts january 9
+the beta opens saturday
+we have 3 open bugs left
+fixed two of them this morning
+the last one is in the inventory screen
+i'm on the windows machine today
+the script lives in ServerScriptService
+put this module in ReplicatedStorage
+change the key from shift to ctrl
+the output folder is dist
+delete the dist folder and build again
+run npm install then npm run dev
+the command is make test
+here is the log from the last run
+that file has 1,300 lines
+the new icon is 512 by 512
+resize the icon to 128
+crop the screenshot to just the window
+the screenshot is from my phone
+upload the three clips to the shared drive
+the drive folder is called raw footage
+rename the clips to scene1, scene2 and scene3
+put scene3 first
+the outro should be 5 seconds
+the watermark goes bottom right
+drop the watermark opacity to 40 percent
+the lower third says Dana Reyes, producer
+her name is spelled Siobhan
+the sponsor segment starts at 6:30
+end the video at 11:02
+upload it as unlisted
+the title is how we built our dock
+change the description to mention the second episode
+the channel name is Harbor Makes
+add the link from yesterday to the description
+chapter two starts at 3:45
+we recorded in 4k
+the mic was plugged into the left port
+track 3 is the music, track 4 is effects
+mute track 4
+the sound file for the door is door_01.ogg
+use door_02 for the metal door
+the character is 5 studs tall
+the chest gives 100 gold
+the shop button goes on the right side
+there are 4 islands right now
+add a fifth island called Frost Cove
+Frost Cove unlocks at level 30
+the fish is called a silver darter
+silver darters sell for 12 coins
+the rare one has a 1 in 500 chance
+change that to 1 in 800
+the npc's name is Old Barnaby
+Barnaby's first line is "you're late, sailor"
+the quest needs 10 logs
+reward is 50 gold and a map
+the timer counts down from 3
+respawn time is 4 seconds
+max party size is four
+put the settings gear top right
+the health bar is green and the mana bar is blue
+make the mana bar purple instead
+the score text is white with size 24
+the winner text should say you win
+the loser text should say try again
+the game saves to slot 1
+there are three save slots
+the currency is called shells
+rename coins to shells everywhere
+keep the variable name as coinCount though
+the branch is two commits ahead
+i already pulled the latest
+the merge conflict was in package.json
+keep my version of package.json
+take their version of the styles file
+the commit message should be fix typo in header
+tag the release v1.0.0
+the last release was on monday
+the site is hosted on netlify
+the dns is managed by my brother
+the contact form sends to hello@example.com
+change the reply address to support
+the newsletter goes out on the first of the month
+we have 2,140 subscribers
+add the new hire to the slack channel
+the channel is called web-team
+my username is kirby_dev
+the database is named shopdb
+the column should be an integer
+price is stored in cents
+set the limit to 50 items per page
+the search box goes above the list
+the list has 230 entries
+sort them by date, newest first
+show the author name under each post
+hide the view count
+show prices with two decimals
+the tax rate is 5 percent
+shipping is free over 60 dollars
+the coupon code is HARBOR10
+the coupon expires on the 31st
+change the cart icon to a bag
+the old icon is still in the header
+the checkout page is at /checkout
+the url for the docs is /help now
+redirect /help to /docs
+the app is called Tidewatch
+the bundle id is com.tidewatch.app
+the splash screen is plain navy
+the android build is version 14
+i tested it on an iphone 13
+the ipad build is ready
+send the build to Marco and Lin
+Lin is the tester this week
+the crash report is attached
+the error says module not found
+the missing module is called sharp
+install sharp and try again
+it works on my machine now
+the font files are woff2
+the licence file should stay in the root
+add a gitignore for node_modules
+the node_modules folder got committed by accident
+remove it from the repo
+the api returns json
+the endpoint is /v2/users
+use /v3/users from now on
+the timeout is set to 30 seconds
+raise it to 60
+could you set line 12 to false
+debug is still set to true in config
+the log file is at /var/log/app.log
+my branch is called wip-profile-page
+the profile page needs a field for pronouns
+make the bio field allow 300 characters
+usernames max out at 20 letters
+passwords need at least 12 characters
+the admin account is admin_nora
+Nora approved the new copy
+here's the new copy for the about page
+paste this under the second heading
+the second heading reads our story
+change our story to how it started
+the team page lists six people
+add Jun to the team page, role is animator
+Jun's photo is in the team folder
+use the square version of the photo
+the banner is 1500 by 500
+export the banner as png
+save the logo as svg and also as png
+the png needs a clear background
+the mockup is on page two of the figma file
+frame 14 is the one i mean
+the spacing between rows is 12
+the grid has three columns on desktop
+one column on phones
+the menu says Play, Shop, Quit
+put Settings between Shop and Quit
+quit should take you back to the lobby
+the pause key is P
+the inventory has 24 slots
+stack size for wood is 99
+stone stacks to 50
+the axe costs 30 wood and 5 stone
+the pickaxe is already in the starter kit
+remove the shovel from the starter kit
+new players get 200 shells
+the daily reward on day 7 is a golden rod
+the leaderboard shows the top 25
+reset the leaderboard every monday
+the season is called Deep Water
+season one ends February 28
+the gamepass is 149 robux
+call the pass Captain's Chest
+the badge name is First Catch
+award First Catch after the first fish
+the boat seats two people
+the raft seats one
+boat speed is 22
+raft speed is 14
+the dock is made of 40 planks
+colour the planks dark brown
+the water is at height zero
+the lighthouse is 80 studs tall
+place the lighthouse on the north island
+the spawn island is the middle one
+the tutorial has five steps
+step three is opening the backpack
+skip button goes in the bottom corner
+the tutorial text is in strings.lua
+change "bag" to "backpack" in strings.lua
+the spanish file is strings_es.lua
+Ana is doing the spanish translation
+the portuguese one is done
+we support four languages now
+the animation file is called wave_v3
+the walk animation id ends in 7731
+use the old run animation
+the rig has 15 parts
+the model came from Blender 4.2
+export the crate as fbx
+the crate has 320 triangles
+the texture is 1024 square
+name the texture crate_diffuse
+the normal file is crate_normal
+put both textures in the textures folder
+the barrel model is missing its lid
+the lid is a separate file called barrel_lid.fbx
+import the lid and attach it
+the tree comes in three sizes
+we need 6 rocks around the pond
+move the pond 10 studs east
+delete the extra bench
+the second bench stays
+the sign by the gate says keep out
+change it to members only
+the gate code is 4071
+the vault opens at level 15
+the pet's name is Pickle
+pickle is a green frog
+add an orange frog called Mango
+frogs cost 500 shells
+the egg hatches in 30 minutes
+let's say 20 minutes for the egg
+the stream is at 7 tonight
+we go live on youtube not twitch
+the overlay file is overlay_dec.png
+the camera is a sony zv-e10
+i shot it on my phone in portrait
+the footage is on the black ssd
+copy the ssd to the nas tonight
+the nas folder is projects/2026/dock
+the premiere project is dock_edit_04
+open dock_edit_04, not 03
+the colour of the title card is off-white
+the title card holds for 2 seconds
+the second card says part two
+remove the part where i cough at 4:10
+keep the joke about the seagull
+the seagull bit is around minute 9
+trim it to under 10 minutes
+the short needs to be under 60 seconds
+export the short at 1080 by 1920
+post the short tomorrow at 8:30
+the caption is building a dock in one week
+add #devlog to the caption
+the song is licensed until next year
+credit the composer, Ravi Menon
+his handle is ravimakesnoise
+the thumbnail text says DAY 30
+change DAY 30 to DAY 31
+the arrow on the thumbnail should be yellow
+use the frame at 2:14 for the thumbnail
+the voiceover is in vo_final.wav
+there is a second voiceover from Kim
+the script is in the google doc titled episode 5
+episode 5 airs next wednesday
+the invoice number is 0098
+the editor charges 40 an hour
+the deadline is the 18th at 5pm
+the client is a bakery called Crumb & Co
+their brand colour is a dark green
+their hours are 7 to 3, closed mondays
+put the hours on the contact page
+their address is 14 Quay Street
+add a map link next to the address
+the phone number ends in 2290
+the menu page has breads, pastries and coffee
+move coffee to the top
+a sourdough loaf is 8 dollars
+croissants went up to 4.50
+the order form needs a pickup time
+pickup times are every half hour
+the site should go live on the 2nd
+we bought crumbandco.ca
+the ssl cert is from lets encrypt
+the hosting bill is 12 a month
+i cancelled the old host
+backups run at 3am
+the last backup was 1.8 GB
+restore from the sunday backup
+the staging url ends in .dev
+production is the .ca one
+only Lin can deploy to production
+the pipeline has three steps: lint, test, deploy
+lint passed, test is still running
+tests passed, all 214 of them
+one test is skipped on purpose
+leave the skipped test alone
+the failing test is test_cart_total
+expected 42 but got 41
+the fix is in cart.ts line 30
+rename cart.js to cart.ts
+the project uses pnpm not npm
+we're on react 19
+the css file is called globals.css
+put the new class in globals.css
+the class name is card-wide
+card-wide is 640px
+make card-narrow 320px
+the z value of the modal is 50
+the popup closes with escape
+the popup title is Are you sure?
+the two options are Yes and Not yet
+heads up, the folder is now called legacy
+i put the new sprites in art/sprites
+there are 8 sprites for the hero
+the sprite sheet is 256 wide
+each tile is 32 by 32
+the map is 100 tiles across
+tile 7 is grass and tile 8 is sand
+use sand along the whole south edge
+the key item is a rusty compass
+the compass goes in the cave on island two
+the cave door needs two keys
+one key is in the shipwreck
+the shipwreck is west of spawn
+the merchant only shows up at night
+night lasts 5 minutes
+day lasts 10
+the weather is set to clear
+turn the fog end up to 900
+the skybox is called dusk_02
+use the dusk sky for the menu
+the menu music loops from 0:12
+the splash sound is too long, use splash_short
+the win jingle is 3 seconds
+the game icon is the frog on a raft
+make the frog on the icon bigger by 20 percent
+the store page has four screenshots
+replace screenshot two with the lighthouse one
+the game description starts with fish, build, explore
+add the update notes under the description
+update 3 adds the cave and two frogs
+the version label says 0.9.2
+change the label to 1.0
+the server size is 12
+private servers cost 100 robux
+we hit 1,000 visits today
+peak players was 37 last night
+the average session was 9 minutes
+my friend Theo found a bug in the shop
+the bug is that the hat shows the wrong price
+the price should be 75, it shows 57
+Theo's username is theo_builds
+give theo_builds the tester role
+the tester role can open the debug menu
+the debug menu key is F8
+the kill brick is under the bridge
+move the checkpoint to the end of the bridge
+the bridge is 60 studs long
+widen the path to 8 studs
+paint the path grey
+the fence posts are 4 studs apart
+there's a gap in the fence by the barn
+add one more post there
+the barn roof is red
+make the barn door white
+the windmill has four blades
+group the blades and name the group Blades
+anchor everything in the Scenery folder
+the folder has 212 parts
+the script is called ShopServer
+the other one is ShopClient
+ShopClient goes in StarterPlayerScripts
+the remote is named BuyItem
+the item list is in ItemData
+add the straw hat to ItemData with price 40
+the data store is called PlayerData_v2
+do not touch PlayerData_v1
+the place id is in the pinned message
+publish to the test place first
+the main place is the one with the frog icon
+studio updated this morning
+i restarted studio twice already
+the autosave is from 11:42
+open the autosave from before lunch
+the file is called island_backup.rbxl
+send island_backup to Theo
+hey the render is done
+the render took 47 minutes
+frame 180 to 240 came out black
+render those frames again
+the blend file is dock_scene_v7
+the camera is named ShotCam
+set the end frame to 360
+the output goes to renders/shot02
+shot 2 is the close up of the rope
+shot 3 is the wide one from the water
+the order is shot 1, 3, 2
+the storyboard has 11 panels
+panel 6 was cut
+the runtime is now 1 minute 48
+the festival limit is 2 minutes
+submit it before midnight on sunday
+the entry fee is 25 dollars
+the form asks for a 200 word summary
+my summary is 214 words, cut 14
+the director's name goes first in the credits
+the credits list five people
+add Sam under sound
+remove the intern from the credits, he asked
+the font in the credits is the same as the title
+credits are white on black
+hold the last frame for 3 seconds
+the aspect ratio for this one is 16 by 9
+the vertical one is 9 by 16
+we delivered both files on tuesday
+the client wants a square one too
+make it 1080 by 1080
+the file name should end in _square
+their email bounced, try the work address
+the work address is in the signature
+the call is on zoom at 10:30
+the zoom link is in the calendar invite
+move the standup to 9:15
+standup is cancelled tomorrow
+i'm out on friday
+Priya is covering for me
+she has access to the admin panel
+the admin panel lives at /admin
+two factor is on for every account
+my recovery codes are in the safe
+the new laptop arrived
+it has 32 gigs of ram
+the disk is 80 percent full
+empty the cache folder
+the cache folder is in the project root
+the zip came out to 640 MB
+the upload limit is 500 MB
+split it into two zips
+part one has the audio
+part two has the video files
+the printer in the office is called HP-2
+the office wifi changed its name
+the new ssid is harbor-5g
+the spreadsheet has a tab called budget
+the budget for art is 600
+we spent 420 so far
+put 180 in the remaining cell
+cell B4 should say total
+the chart title is visits per week
+week 50 had the most visits
+the bar for week 51 is missing
+the data for week 51 is 2,300
+add it to the bottom row
+the survey got 58 replies
+41 people picked the frog
+the poll closes at 6
+option B won the poll
+go with option B for the logo
+the old logo stays on the merch
+the shirts come in black and navy
+we ordered 30 shirts
+medium is sold out
+restock medium, 15 units
+the sticker file needs to be 3 inches wide
+the print shop wants a pdf
+send them the pdf and the png
+the pdf is called stickers_final.pdf
+yo can you change line 3 to say hello there
+pls rename hero.png to banner.png
+btw the meeting room is 2B
+fyi i switched the repo to private
+quick one, what port did we pick
+what did we name the second branch
+where did i save the invoice template
+which folder has the raw audio
+what's the file name of the latest export
+who has the password for the registrar
+what time did the build start
+how many commits went in today
+which colour did we settle on for links
+is the current release 4.2 or 4.3
+did the upload to the drive finish
+is Marco still on the staging server
+what's the id of the test place
+did you save the changes to app.py
+which node version is on the server
+what did Lin say the deadline was
+how long is the final cut
+what resolution is the source clip
+is the logo in the repo already
+what's the price of the second tier
+which level does the cave unlock at
+where does the config file live
+can you print the contents of .env.example
+show me line 40 through 60 of server.js
+list the files in the scripts folder
+open the pull request from yesterday
+read me the last three log lines
+copy the whole function into utils.py
+paste the address into the footer
+undo that last change
+redo it, i changed my mind
+put it back how it was before lunch
+keep the old one and make a copy
+save all and close the other tabs
+close the preview window
+restart the dev server
+stop the server for now
+start it again on port 8080
+check out the main branch
+delete the branch after merging
+squash those into one commit
+revert the commit from 2pm
+cherry pick the header fix onto release
+open a draft pr with the title add shop
+add the label bug to issue 12
+mark the task as done
+archive the old board
+create a card called write patch notes
+give the card a due date of the 28th
+tag Jun on that card
+reply to the client with the new date
+forward the invoice to accounting
+book the room for 3pm
+add the launch to the calendar on the 9th
+remind me at 5 to push the build
+set an alarm for the stream at 6:45
+text Theo that the test place is up
+the test place is up, go have a look
+ok uploaded, check your inbox
+all done on my end
+nice, that fixed it
+yep that's the right file
+no the other folder, the one called v2
+not that one, the green button
+i meant the footer logo not the header one
+sorry, width was 40 not 14
+typo on my part, it's Kowalski
+the surname has two Ls
+capital M in macOS please
+lowercase the file names
+use underscores instead of dashes
+use dashes in the urls
+no spaces in the folder name
+the name should be all caps
+put the year at the end of the title
+add v3 to the end of the file name
+prefix the test files with test_
+number the screenshots 01 to 12
+start the list at zero
+the ids start at 1000
+increase every price by 1 dollar
+round the total to the nearest cent
+round 19.6 up to 20
+change the 5 to a 7 in the last row
+swap the first and last names in the csv
+the csv uses semicolons
+convert the csv to json
+turn that list into a table
+put these names in alphabetical order
+merge the two text files
+split the file at line 500
+remove duplicate emails from the list
+count how many rows say paid
+replace all the tabs with 4 spaces
+delete the trailing comma on line 22
+add a semicolon at the end of line 9
+line 14 is missing a closing bracket
+the variable is spelled recieve, fix it
+change var to const on that line
+the function takes two arguments, name and age
+age is optional and defaults to 18
+return false if the list is empty
+print hello three times
+log the user id before saving
+comment out the last four lines
+uncomment the print statement
+add a comment that says set by Theo
+the class is called Inventory
+add a method named clear_all
+import os at the top of the file
+the date field is named created_at
+store it in utc
+the office is in toronto, eastern time
+the client is in berlin
+send it at 9 their time
+it's 4pm in vancouver right now
+my flight lands at 8 so push after that
+i'll be offline from 1 to 2
+back now, what did i miss
+the build is green
+the build is red again, same file
+it failed at step four
+the exit code was 1
+node ran out of memory on the last run
+the warning is about an unused variable
+ignore the warning on line 5
+the certificate expires in 12 days
+renew the certificate today
+the api quota resets at midnight
+we used 8,000 of 10,000 calls
+the plan is 20 dollars a month
+switch the billing to yearly
+the card on file ends in 4417
+update the card to the company one
+the receipt is in my email
+download the receipt as pdf
+the trial ends on the 3rd
+cancel it before the 3rd
+we only need two seats
+add a seat for the new animator
+remove the seat for the old contractor
+the contract ended last month
+he still has access to the drive, take it away
+give Ana edit access
+view only is fine for the client
+the share link is in the chat above
+change the link to anyone with the link can view
+the folder is shared with four people
+the home page headline is Build boats, catch frogs
+the subheading is free to play on roblox
+swap headline and subheading
+the button under it says Play now
+point Play now at the game page
+the game page link is in the readme
+the privacy page was last edited in june
+change the date at the top to december 23
+the company name is Harbor Makes Ltd
+use Ltd not Inc
+the faq has nine questions
+move question four to the top
+answer for question two: yes, on mobile too
+the game runs on phone, tablet and pc
+console support comes in march
+the age rating is 9 plus
+the minimum group rank to edit is 200
+rank Theo to builder
+the builder rank is number 50
+we have two moderators right now
+Kim and Jun are the moderators
+the rules channel needs rule 6 added
+rule 6 is no spoilers about the cave
+pin the patch notes in announcements
+post the patch notes at noon
+the patch notes are 5 bullet points long
+bullet three should mention Mango the frog
+the changelog file is CHANGELOG.md
+add an entry dated today
+the entry says fixed hat price
+under 1.0.1 write added orange frog
+the version in package.json still says 0.9
+make package.json match the tag
+the tag points at the wrong commit
+move the tag to the latest commit
+the latest commit hash starts with a3f9
+i forked the library to our org
+the library is pinned at 2.8.0
+upgrade it to 2.9.0
+leave the other dependencies as they are
+the python version in ci is 3.11
+change the ci runner to ubuntu latest
+the workflow file is deploy.yml
+it only runs on the main branch
+add the release branch to deploy.yml
+the secret is named DEPLOY_TOKEN
+i added the token to the repo settings
+the token was rotated this morning
+use the new token from the vault
+the docker image is tagged latest
+tag it with the date instead
+the container listens on 5000
+map 5000 to 80
+the volume is mounted at /data
+the database user is readonly_reporting
+it can read but not write
+the report runs every friday at 7
+send the report to Nora and Sam
+the report has two pages
+put the totals on page one
+the stable is on the east side of the farm
+there are stalls for six horses
+the brown horse is called Biscuit
+Biscuit's speed is 18
+the white one is slower, 15
+horses cost 800 shells
+the saddle is a separate item
+saddle price stays at 120
+the farm unlocks after the second quest
+plant ids go from 1 to 20
+carrots take 2 minutes to grow
+pumpkins take 6
+sell pumpkins for 45
+the watering can holds 10 uses
+the well refills it
+put the well next to the farmhouse
+the farmhouse has two floors
+the bed is upstairs
+sleeping skips to morning
+the mailbox gives one gift a day
+the gift on day one is five seeds
+the scarecrow is just decoration
+give the scarecrow a straw hat
+the hat from the shop, the same mesh
+the npc by the well sells bait
+bait costs 3 shells each
+a bundle of 20 bait is 50
+the best rod is the golden one
+the starter rod is bamboo
+bamboo rod can catch up to 5 kilos
+the big catfish weighs 12
+show the weight in kilos not pounds
+the record so far is 14.2
+Theo caught it on saturday
+put his name on the board by the dock
+the board says biggest catch
+change it to catch of the week
+the week resets sunday night
+heads up i changed the lobby music
+the old lobby track is still in the folder
+use track two for the cave
+the cave ambience is drip_loop
+play thunder.ogg when the storm starts
+the storm happens every third night
+rain lasts 90 seconds
+lightning strikes the lighthouse first
+the lamp in the lighthouse is yellow
+make the lamp white
+the lamp turns on at 6pm game time
+the clock in the corner shows game time
+hide the clock during the tutorial
+the minimap goes top left
+the minimap is 150 pixels
+player dot is white, friends are green
+the compass label should read N not North
+the island names are on the signs
+Frost Cove's sign has a typo
+it says Frost Cave, should be Cove
+fixed, can you check the other signs
+the other signs look right to me
+the video call recording is 52 minutes
+clip the part from 14:00 to 16:30
+send that clip to the client
+the interview is with a boat builder named Joe
+Joe says the line at 3:12
+use that line as the opening
+his title is shipwright, not carpenter
+the shot of his hands goes after it
+there are 63 clips from day two
+day two is in the folder called D2
+camera A files start with A_
+camera B files start with B_
+B camera was set to the wrong date
+its date says 2019, it should be 2026
+the timecode on A is correct
+the drone clips are on the other card
+the card is labelled 3
+format card 3 after you copy it
+do not format card 1 yet
+the proxies are in a subfolder called proxy
+the final master is 28 GB
+upload the master overnight
+the youtube version is the smaller one
+the captions file is episode5.srt
+line 40 of the captions has the wrong name
+it should say Joe not Jo
+the captions are in english only
+the french captions come next week
+the end screen shows two videos
+link episode 4 on the left
+link the playlist on the right
+the playlist is called Dock Build
+it has five videos so far
+the channel banner needs the new schedule
+new videos every other wednesday
+change weekly to every other week
+the merch link goes under the video
+the sponsor code is HARBOR
+the sponsor wants their name said twice
+the read is 45 seconds long
+the sponsor approved the draft
+they asked for the logo on screen for 5 seconds
+put their logo top right from 6:30
+the music credit goes at the bottom
+the website footer has an old instagram handle
+the new handle is @harbormakes
+remove the twitter icon
+add the youtube icon next to instagram
+the icons are 20 pixels
+spacing between the icons is 12 pixels
+the header is 64 tall
+the logo in the header is 32 tall
+the mobile menu has the same links
+the breakpoint is set at 768
+the max width of the article is 680
+body text is 18
+captions are 14 and grey
+links are underlined
+the table has four columns: name, qty, price, total
+qty should be right next to name
+remove the notes column
+the first row is the header row
+the export button downloads a csv
+call the download orders.csv
+the file should include the order date
+the order ids start with CC
+order CC-1042 was refunded
+mark CC-1043 as picked up
+the customer's name is Elise Tran
+she ordered two sourdough and six croissants
+her pickup is saturday at 9:30
+change it to 10
+send her a confirmation
+the confirmation subject is your order is ready
+sign it from the Crumb team
+the reply went to spam, send it again
+the shop is closed december 25 and 26
+add a notice for the holiday hours
+open until 1 on the 24th
+take the notice down on the 27th
+the gift card amounts are 10, 25 and 50
+add a 100 option
+the new menu pdf is on my desktop
+replace the old menu link with it
+the allergen list is on page three
+the rye bread contains caraway
+spell out tablespoon in the recipe card
+the recipe makes 12 rolls
+the oven temp on the card is 220
+it says fahrenheit, it's celsius
+heads up the sign in page moved to /login
+the old /signin link is in two emails
+the reset email comes from no-reply
+the code in the email has six digits
+it expires after 10 minutes
+users stay signed in for 30 days
+the cookie is named session_id
+the header is called X-Api-Key
+the response field is user_name not username
+the id is a string, not a number
+the list endpoint returns 20 at a time
+the next page is in a field called cursor
+send the date as 2026-12-23
+amount is in cents, so 5 dollars is 500
+the webhook url ends in /hooks/pay
+the webhook fired twice for order 1042
+the second one has the same id
+the staging db was wiped on monday
+seed it with the sample file
+the sample file has 50 fake users
+user number 7 is the test admin
+change her email to qa@example.com
+the flag is called new_checkout
+turn new_checkout on for staff only
+it's on for everyone as of today
+remove the old checkout folder next week
+the old code is tagged pre-redesign
+i wrote the steps in the wiki
+the wiki page is called release steps
+step two is wrong, we don't use ftp anymore
+replace ftp with the deploy script
+the script is in bin/ship.sh
+run it from the project root
+it asks for the version number
+type 1.4.0 when it asks
+the build took 3 minutes 20
+the app is 48 MB now
+it was 52 before
+the review was approved this morning
+release it at 10 tomorrow
+the release notes say bug fixes and two new frogs
+the store listing is in english and french
+the french title stays the same
+the screenshots are 1290 by 2796
+five screenshots max for this one
+the icon has no rounded corners, leave it that way
+the support email is on the listing
+the listing still shows last year's address
+my address is the same, only the unit changed
+unit 4 is now unit 6
+can someone confirm the gate opens at 8
+it opens at 8:30 actually
+the rental camera goes back friday
+the lens is a 35mm
+we used the 50mm for the close ups
+the tripod is in Sam's car
+Sam brings the lights on saturday
+the shoot starts at sunrise, about 8:40
+meet at the north end of the pier
+parking is behind the fish market
+bring the spare batteries
+there are four batteries, two are charged
+charge the other two tonight
+the memory cards are in the blue pouch
+the release forms are printed
+Joe signed his already
+we still need one from his daughter
+her name is Maya
+scan both and put them in the legal folder
+the legal folder is inside admin
+ngl the second render looks right, keep it
+ok the new one is uploaded
+done, the folder's renamed
+checked it, the number is 36 not 63
+we're going with the frog, final answer
+just the header for now, leave the rest
+only page two needs the change
+same as yesterday but for the french page
+do the same for the other three files
+apply that to all the buttons
+except the delete button, leave that one grey
+all of them except row 3
+everything above line 50 stays
+everything after the second heading goes
+start from the top of the list
+stop at the letter M
+only the files from december
+the ones ending in .tmp can go
+keep anything with final in the name
+move the pngs into images and the mp3s into audio
+the jpgs can stay where they are
+there should be 14 files in there
+i count 13, one is missing
+the missing one is frog_orange.png
+found it, it was on the desktop
+it's already there, ignore me
+never mind, it saved fine
+wait which one did you change
+the second one, under the image
+that's the one, thanks
+close, but it's the other header
+hmm the file is still called draft
+now it says final, good
+can we keep both versions for now
+save the old one as version a
+version b is the one with the frog
+send both to Nora
+she picked b
+the guitar track starts at bar 9
+the drummer sent his part as a wav
+tempo is 92 bpm
+the song is in d minor
+mix down to stereo and save as mp3 320
+the podcast episode is 38 minutes
+the guest's name is Farah Idris
+she runs a ceramics studio in Calgary
+her website is in the show notes
+the show notes need the three book titles
+cut the part where the phone rang
+the phone rang at about 21 minutes
+the intro music is eight seconds
+episode numbers go before the title
+this is episode 27
+the feed updates on thursdays
+the cover art is 3000 by 3000
+the host's mic file is host.wav
+line up both files at the clap
+the clap is at the very start
+the second half is in a separate file
+join part a and part b
+the joined file goes in the finals folder
+the transcript is due monday
+the booking page lists three services
+a haircut is 35, a trim is 20
+Dee works tuesdays through saturdays
+block out december 31 on her calendar
+the last appointment is at 5:15
+each slot is 45 minutes
+the text reminder goes out the day before
+the shop name has an apostrophe, Dee's
+the map pin is one building off
+the right number is 221, not 219
+the gym timetable has a new class on fridays
+it's at 7am in studio two
+the instructor is Paulo
+cap the class at 18 people
+the waitlist has four names
+move the first person into the class
+the membership is 49 a month
+students pay 39
+the school newsletter goes to 410 families
+the concert is on the 17th at 6:30
+doors open at 6
+the grade fours sing first
+the raffle tickets are 2 dollars each
+print 300 tickets, numbered from 1
+the library app shows the wrong closing time on sundays
+sunday closing is 4, not 6
+the branch on Elm Road is closed for painting
+the loan period is three weeks
+renewals are capped at two
+the overdue fee was removed last year
+delete the line about overdue fees
+the game jam theme is islands
+the jam ends sunday at 8pm
+our team has four people
+i'm on art, Sam is on code
+Jun is doing sound
+we named the entry Tiny Tide
+upload the build as tiny_tide.zip
+the jam page needs three screenshots
+the controls are wasd and space
+write that under how to play
+the player is a crab called Pip
+Pip has two hearts
+the gull is the only enemy
+there are five shells to collect
+the final shell is on the rock
+the end screen shows your time
+best time so far is 1:52
+the browser build is 22 MB
+the page embed is 960 by 600
+turn on the fullscreen button
+the jam rules say no paid assets
+all the sounds are ours
+the font licence allows commercial use
+list the licence in the credits
+the board game rules pdf is eight pages
+players start with five cards
+the max hand size is seven
+there are 54 cards in the deck
+card 12 has the wrong number on it
+it should cost 3, not 8
+the box art says ages 8 and up
+we're printing 200 copies
+the die cut file is from the printer
+the bleed on their template is 3mm
+keep the text inside the safe area they drew
+the rulebook is in english and german
+Uwe is checking the german
+the pledge page closes on the 20th
+we have 162 backers
+the goal was 5,000 and we reached 6,200
+send the backer survey in january
+the survey asks for a shipping address
+the warehouse needs the list as a csv
+one order goes to new zealand
+the tracking numbers came in
+paste them into column F
+column F is headed tracking
+the returns address is the office
+the label size is 4 by 6
+the barcode number ends in 0042
+the product is called dock kit small
+the large kit has 120 pieces
+the small one has 60
+the glue is not included
+say that on the box
+the instructions have 14 steps
+steps 9 and 10 are swapped
+the photo for step 6 is upside down
+rotate it 180
+the diagram labels use letters A to F
+part C is the long plank
+there are eight of part C in the bag
+the spare screws are in the small bag
+the aquarium shop opens a new tank wall in april
+we have 14 tanks in the front
+tank 9 is the reef one
+the clownfish are not for sale
+a neon tetra is 3 dollars
+ten tetras for 25
+the label on tank 6 says guppies, they're mollies
+swap the labels on 6 and 7
+the feeding sheet is taped by the sink
+Owen feeds them at 8 and 5
+the filter order arrived, two boxes
+the invoice says three boxes though
+email the supplier about the third box
+their rep is called Hana
+the climbing gym reset wall b last night
+route 12 is the yellow one now
+the grade on the tag says v3
+change the tag to v4
+day passes are 22
+shoe rental is 6
+we close at 11 on weeknights
+the waiver is a google form
+add an emergency contact field to the form
+the form sends answers to the front desk email
+my bike shop site needs the new phone number
+tune ups start at 80
+a flat repair is 15 plus the tube
+we don't sell e-bikes, take that line out
+the winter storage fee is 40 a month
+drop off is by the back door
+the ticket stub colour this year is teal
+last year's was orange
+the wedding video is 24 minutes
+the couple's names are Noor and Felix
+the vows start at 6:05
+Felix's mum wants the speech in full
+the dance is on the second card
+the highlight reel should be 3 minutes
+deliver it on a usb and a link
+the usb box has their names engraved
+they paid the deposit in august
+the balance is 900
+the garden app lists tomatoes under fruit, leave it
+the basil entry says water daily
+change daily to every two days
+the plant photos are named by bed number
+bed 4 is the herbs
+the seed order closes on the 15th of january
+the soil delivery is two cubic yards
+it's coming tuesday morning
+leave it on the driveway, left side
+the compost bin goes behind the shed

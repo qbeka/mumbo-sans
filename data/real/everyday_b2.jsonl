@@ -1,0 +1,830 @@
+{"t": "its slow", "term": "profiling"}
+{"t": "the site is so laggy rn", "term": "profiling"}
+{"t": "app takes forever to open", "term": "profiling"}
+{"t": "make it faster", "term": "profiling"}
+{"t": "my game keeps lagging pls fix", "term": "profiling"}
+{"t": "why is this so slow", "term": "profiling"}
+{"t": "page load is painful", "term": "profiling"}
+{"t": "bro the dashboard crawls", "term": "profiling"}
+{"t": "it lags when i scroll", "term": "profiling"}
+{"t": "export takes forever", "term": "profiling"}
+{"t": "rendering my video is taking ages", "term": "profiling"}
+{"t": "speed this up", "term": "profiling"}
+{"t": "this script runs way too long", "term": "profiling"}
+{"t": "my code is slow af", "term": "profiling"}
+{"t": "can u optimize it", "term": "profiling"}
+{"t": "the whole thing feels sluggish", "term": "profiling"}
+{"t": "loading screen never ends", "term": "profiling"}
+{"t": "fps is terrible", "term": "profiling"}
+{"t": "game stutters every few seconds", "term": "profiling"}
+{"t": "everything freezes for a sec when i click", "term": "profiling"}
+{"t": "takes like 30 seconds to show anything", "term": "profiling"}
+{"t": "performance is bad", "term": "profiling"}
+{"t": "users are complaining its slow", "term": "profiling"}
+{"t": "pls make loading quicker", "term": "profiling"}
+{"t": "the build takes forever now", "term": "profiling"}
+{"t": "tests are so slow i stopped running them", "term": "profiling"}
+{"t": "search is laggy when typing", "term": "profiling"}
+{"t": "my website is slow on phones", "term": "profiling"}
+{"t": "it got slower after the last update", "term": "profiling"}
+{"t": "why does startup take so long", "term": "profiling"}
+{"t": "the animation is choppy", "term": "profiling"}
+{"t": "scrolling feels janky", "term": "profiling"}
+{"t": "frame drops everywhere help", "term": "profiling"}
+{"t": "the api is crawling today and idk why", "term": "profiling"}
+{"t": "my notebook takes an hour to run", "term": "profiling"}
+{"t": "this query never finishes", "term": "profiling"}
+{"t": "opening the project takes ages", "term": "profiling"}
+{"t": "timeline playback keeps stuttering", "term": "profiling"}
+{"t": "premiere is so laggy with this edit", "term": "profiling"}
+{"t": "preview in the editor is slideshow speed", "term": "profiling"}
+{"t": "the form submits super slow", "term": "profiling"}
+{"t": "checkout hangs for ages", "term": "profiling"}
+{"t": "images pop in way too late", "term": "profiling"}
+{"t": "app feels heavy, make it snappy", "term": "profiling"}
+{"t": "i want it to feel instant", "term": "profiling"}
+{"t": "its not snappy at all", "term": "profiling"}
+{"t": "there's a delay after every button press", "term": "profiling"}
+{"t": "typing in the box lags so bad", "term": "profiling"}
+{"t": "the chat takes forever to reply", "term": "profiling"}
+{"t": "saving is weirdly slow", "term": "profiling"}
+{"t": "why does my loop take 5 minutes", "term": "profiling"}
+{"t": "python script has been running since lunch", "term": "profiling"}
+{"t": "the game runs like garbage on my old laptop", "term": "profiling"}
+{"t": "phone gets hot and everything lags", "term": "profiling"}
+{"t": "mobile version chugs", "term": "profiling"}
+{"t": "the map takes forever to load in", "term": "profiling"}
+{"t": "joining a server takes so long", "term": "profiling"}
+{"t": "ping is fine but the game still lags", "term": "profiling"}
+{"t": "the menu opens slowly", "term": "profiling"}
+{"t": "tab switching is slow in my app", "term": "profiling"}
+{"t": "slides take forever to flip", "term": "profiling"}
+{"t": "my deck lags every time a slide changes", "term": "profiling"}
+{"t": "the report generation is painfully slow", "term": "profiling"}
+{"t": "upload takes way longer than it should", "term": "profiling"}
+{"t": "login is so slow wtf", "term": "profiling"}
+{"t": "my data pipeline is too slow for the deadline", "term": "profiling"}
+{"t": "this function is a bottleneck somewhere", "term": "profiling"}
+{"t": "something is making it slow figure it out", "term": "profiling"}
+{"t": "make this run quicker pls", "term": "profiling"}
+{"t": "can you get the load time down", "term": "profiling"}
+{"t": "shave some time off the startup", "term": "profiling"}
+{"t": "we need it way faster before demo day", "term": "profiling"}
+{"t": "the demo lagged in front of my prof, fix", "term": "profiling"}
+{"t": "its lagging again ugh", "term": "profiling"}
+{"t": "still slow after what u did", "term": "profiling"}
+{"t": "ok its faster but still not fast", "term": "profiling"}
+{"t": "why so slow tho", "term": "profiling"}
+{"t": "takes. forever.", "term": "profiling"}
+{"t": "so much lag omg", "term": "profiling"}
+{"t": "laggy mess", "term": "profiling"}
+{"t": "pls its unusable how slow it is", "term": "profiling"}
+{"t": "my homework code times out on the big input", "term": "profiling"}
+{"t": "autograder says time limit exceeded", "term": "profiling"}
+{"t": "the sim crawls when there are lots of units", "term": "profiling"}
+{"t": "game dies when many enemies spawn", "term": "profiling"}
+{"t": "fps tanks near the castle", "term": "profiling"}
+{"t": "camera movement is stuttery", "term": "profiling"}
+{"t": "opening inventory freezes the game", "term": "profiling"}
+{"t": "first click always takes ages", "term": "profiling"}
+{"t": "the second page is way slower than the first", "term": "profiling"}
+{"t": "it starts fast then gets slower and slower", "term": "profiling"}
+{"t": "after an hour the app is basically frozen", "term": "profiling"}
+{"t": "memory keeps going up and it gets laggy", "term": "profiling"}
+{"t": "my browser tab eats so much ram", "term": "profiling"}
+{"t": "the fan goes crazy when my site is open", "term": "profiling"}
+{"t": "scroll on the landing page is stuck in mud", "term": "profiling"}
+{"t": "hover effects feel delayed", "term": "profiling"}
+{"t": "the transitions lag on the projector", "term": "profiling"}
+{"t": "video wont play smooth", "term": "profiling"}
+{"t": "my edit is stuttering, cant cut on beat", "term": "profiling"}
+{"t": "render queue is so slow, deadline is tonight", "term": "profiling"}
+{"t": "captions take ages to generate in my tool", "term": "profiling"}
+{"t": "docker takes forever to start", "term": "profiling"}
+{"t": "npm install then dev server, so slow", "term": "profiling"}
+{"t": "hot reload takes like 10 sec every change", "term": "profiling"}
+{"t": "ci is taking 40 min", "term": "profiling"}
+{"t": "the deploy is sooo slow", "term": "profiling"}
+{"t": "db calls feel really slow lately", "term": "profiling"}
+{"t": "page sits white for a while before anything shows", "term": "profiling"}
+{"t": "spinner just spins and spins", "term": "profiling"}
+{"t": "it loads eventually but cmon", "term": "profiling"}
+{"t": "my app is slower than my friends and its the same thing", "term": "profiling"}
+{"t": "make the game run smoother", "term": "profiling"}
+{"t": "get rid of the lag", "term": "profiling"}
+{"t": "less waiting please", "term": "profiling"}
+{"t": "i keep waiting on this thing", "term": "profiling"}
+{"t": "the wait time is killing me", "term": "profiling"}
+{"t": "response time is awful", "term": "profiling"}
+{"t": "the bot is slow to answer", "term": "profiling"}
+{"t": "emails take ages to send from my app", "term": "profiling"}
+{"t": "importing the csv takes forever", "term": "profiling"}
+{"t": "filtering the table hangs the page", "term": "profiling"}
+{"t": "sorting a big list freezes everything", "term": "profiling"}
+{"t": "drag and drop feels like its underwater", "term": "profiling"}
+{"t": "the drawing tool lags behind my mouse", "term": "profiling"}
+{"t": "input delay is crazy in my game", "term": "profiling"}
+{"t": "jumping feels delayed, like half a second late", "term": "profiling"}
+{"t": "audio and video get choppy halfway through", "term": "profiling"}
+{"t": "the gallery is slow with all the photos", "term": "profiling"}
+{"t": "my portfolio takes too long to load", "term": "profiling"}
+{"t": "google says my site is slow", "term": "profiling"}
+{"t": "lighthouse score is red for speed", "term": "profiling"}
+{"t": "why does it take that long to compile", "term": "profiling"}
+{"t": "the model training is taking way too long", "term": "profiling"}
+{"t": "matlab code is slow, assignment due friday", "term": "profiling"}
+{"t": "excel macro runs forever", "term": "profiling"}
+{"t": "the game editor itself is lagging with my map", "term": "profiling"}
+{"t": "low end phones cant handle it", "term": "profiling"}
+{"t": "runs fine for me but slow for everyone else", "term": "profiling"}
+{"t": "its only slow sometimes and idk when", "term": "profiling"}
+{"t": "random freezes, cant tell what causes them", "term": "profiling"}
+{"t": "cold start is brutal", "term": "profiling"}
+{"t": "the first load after a while is so slow", "term": "profiling"}
+{"t": "can we not have it take a whole minute", "term": "profiling"}
+{"t": "quicker pls, way too slow", "term": "profiling"}
+{"t": "yo why it lagging so hard", "term": "profiling"}
+{"t": "ngl this thing is slow as hell", "term": "profiling"}
+{"t": "speed is the problem, its too slow", "term": "profiling"}
+{"t": "performance sucks fix it", "term": "profiling"}
+{"t": "this used to be instant now its not", "term": "profiling"}
+{"t": "refresh takes an eternity", "term": "profiling"}
+{"t": "the live preview cant keep up with my typing", "term": "profiling"}
+{"t": "notifications show up super late and the app drags", "term": "profiling"}
+{"t": "opening a big file makes it hang", "term": "profiling"}
+{"t": "undo takes a few seconds each time", "term": "profiling"}
+{"t": "our game has bad lag spikes", "term": "profiling"}
+{"t": "the intro cutscene hitches", "term": "profiling"}
+{"t": "my thumbnail generator is slow, speed it up", "term": "profiling"}
+{"t": "the whole editor crawls once the project gets big", "term": "profiling"}
+{"t": "i click and nothing happens for ages", "term": "profiling"}
+{"t": "the results page drags", "term": "profiling"}
+{"t": "make my code run faster idk where its slow", "term": "profiling"}
+{"t": "everything just takes too long", "term": "profiling"}
+{"t": "this is confusing", "term": "obvious next step"}
+{"t": "people get lost on my site", "term": "obvious next step"}
+{"t": "nobody knows what to click", "term": "obvious next step"}
+{"t": "my friend opened it and just stared", "term": "obvious next step"}
+{"t": "users dont know where to start", "term": "obvious next step"}
+{"t": "the homepage is confusing af", "term": "obvious next step"}
+{"t": "where am i supposed to click lol", "term": "obvious next step"}
+{"t": "players spawn and just stand there", "term": "obvious next step"}
+{"t": "new players have no idea what to do", "term": "obvious next step"}
+{"t": "testers keep asking me what now", "term": "obvious next step"}
+{"t": "the signup flow confuses everyone", "term": "obvious next step"}
+{"t": "my mom couldnt figure out the app", "term": "obvious next step"}
+{"t": "ppl land on the page and leave, they seem lost", "term": "obvious next step"}
+{"t": "too many buttons, which one do i press", "term": "obvious next step"}
+{"t": "visitors dont know what to do after the hero", "term": "obvious next step"}
+{"t": "the menu makes no sense to people", "term": "obvious next step"}
+{"t": "everyone gets stuck on the second screen", "term": "obvious next step"}
+{"t": "first time users are totally lost", "term": "obvious next step"}
+{"t": "its not clear what happens next", "term": "obvious next step"}
+{"t": "people finish step one then freeze", "term": "obvious next step"}
+{"t": "dont know where to tap on the home screen", "term": "obvious next step"}
+{"t": "the onboarding is confusing", "term": "obvious next step"}
+{"t": "my classmates couldnt work out how to play", "term": "obvious next step"}
+{"t": "kids dont get what they should do in the game", "term": "obvious next step"}
+{"t": "the lobby is confusing, ppl just walk around", "term": "obvious next step"}
+{"t": "after buying something players look lost", "term": "obvious next step"}
+{"t": "the dashboard is confusing for new ppl", "term": "obvious next step"}
+{"t": "i sent the link and they asked what is this for me to do", "term": "obvious next step"}
+{"t": "folks keep emailing asking how to order", "term": "obvious next step"}
+{"t": "nobody finds the download button", "term": "obvious next step"}
+{"t": "people miss the upload thing completely", "term": "obvious next step"}
+{"t": "they scroll right past the join button", "term": "obvious next step"}
+{"t": "the sidebar confuses people", "term": "obvious next step"}
+{"t": "users click the logo expecting stuff, theyre lost", "term": "obvious next step"}
+{"t": "empty screen on first open and people bounce", "term": "obvious next step"}
+{"t": "after login it just sits there, ppl confused", "term": "obvious next step"}
+{"t": "the tutorial doesnt help, still lost", "term": "obvious next step"}
+{"t": "someone tried it and said huh", "term": "obvious next step"}
+{"t": "my grandpa had no clue where to press", "term": "obvious next step"}
+{"t": "the form is confusing to fill out", "term": "obvious next step"}
+{"t": "ppl dont understand they need to hit save", "term": "obvious next step"}
+{"t": "viewers dont know what to do at the end of my video", "term": "obvious next step"}
+{"t": "end screen is confusing, nobody subscribes or clicks", "term": "obvious next step"}
+{"t": "my slides leave ppl unsure what im asking them to do", "term": "obvious next step"}
+{"t": "the email is confusing, ppl reply asking what they should do", "term": "obvious next step"}
+{"t": "readers dont get what i want from them", "term": "obvious next step"}
+{"t": "the settings page is a maze", "term": "obvious next step"}
+{"t": "i watched someone use it and they got stuck instantly", "term": "obvious next step"}
+{"t": "they cant tell what is a button", "term": "obvious next step"}
+{"t": "everything looks clickable so ppl dont know where to go", "term": "obvious next step"}
+{"t": "users open the app and close it, i think theyre confused", "term": "obvious next step"}
+{"t": "the checkout confuses people halfway", "term": "obvious next step"}
+{"t": "people keep going back and forth between tabs looking", "term": "obvious next step"}
+{"t": "where do u even start on this page", "term": "obvious next step"}
+{"t": "the game starts and theres no clue what the goal thing to click is", "term": "obvious next step"}
+{"t": "new ppl ask in discord how to begin every single day", "term": "obvious next step"}
+{"t": "half my players quit at spawn, seem lost", "term": "obvious next step"}
+{"t": "the landing page doesnt lead anywhere", "term": "obvious next step"}
+{"t": "ppl dont know which plan to pick or what to press", "term": "obvious next step"}
+{"t": "my booking page is confusing", "term": "obvious next step"}
+{"t": "the upload screen confuses my testers", "term": "obvious next step"}
+{"t": "users think its broken bc nothing tells them to press start", "term": "obvious next step"}
+{"t": "the start screen is unclear", "term": "obvious next step"}
+{"t": "people cant figure out how to make their first post", "term": "obvious next step"}
+{"t": "my app is confusing on mobile", "term": "obvious next step"}
+{"t": "my professor said she didnt know what to click in my demo", "term": "obvious next step"}
+{"t": "judges at the hackathon got confused trying it", "term": "obvious next step"}
+{"t": "its kinda confusing tbh", "term": "obvious next step"}
+{"t": "confusing. fix pls", "term": "obvious next step"}
+{"t": "people r so lost", "term": "obvious next step"}
+{"t": "nobody gets it, they just poke around", "term": "obvious next step"}
+{"t": "they dont know if theyre done or not", "term": "obvious next step"}
+{"t": "after submitting nothing says where to go and ppl wait", "term": "obvious next step"}
+{"t": "the quiz confuses students, they dont know how to move on", "term": "obvious next step"}
+{"t": "students cant find where to hand in the thing", "term": "obvious next step"}
+{"t": "my club signup page has ppl asking which link to use", "term": "obvious next step"}
+{"t": "too many links, people dont know which is the real one", "term": "obvious next step"}
+{"t": "the nav is confusing", "term": "obvious next step"}
+{"t": "players dont notice the shop or what to do there", "term": "obvious next step"}
+{"t": "in my obby people walk the wrong way", "term": "obvious next step"}
+{"t": "people keep jumping off the map bc they dont know where to go", "term": "obvious next step"}
+{"t": "the quest system is confusing ppl", "term": "obvious next step"}
+{"t": "my inventory screen leaves ppl clueless", "term": "obvious next step"}
+{"t": "the editor opens and its just overwhelming, no idea where to start", "term": "obvious next step"}
+{"t": "creators using my tool dont know what to do first", "term": "obvious next step"}
+{"t": "people drop an image and then dont know what happens", "term": "obvious next step"}
+{"t": "users keep asking is it loading or do i do something", "term": "obvious next step"}
+{"t": "the popup confuses everyone, which button continues", "term": "obvious next step"}
+{"t": "two buttons that look the same and ppl pick wrong", "term": "obvious next step"}
+{"t": "ppl tap the wrong thing all the time and get lost", "term": "obvious next step"}
+{"t": "the app has no direction, users wander", "term": "obvious next step"}
+{"t": "my portfolio visitors dont know where to look for projects", "term": "obvious next step"}
+{"t": "recruiters probably wont know what to click here", "term": "obvious next step"}
+{"t": "customers cant figure out how to buy", "term": "obvious next step"}
+{"t": "the menu at my friends cafe site confuses people ordering", "term": "obvious next step"}
+{"t": "the donation page, people dont know how to donate on it", "term": "obvious next step"}
+{"t": "the invite screen is confusing", "term": "obvious next step"}
+{"t": "ppl sign up then never do anything, i think they dont know what to do", "term": "obvious next step"}
+{"t": "how would anyone know what to do here, fix that", "term": "obvious next step"}
+{"t": "make it so people arent confused", "term": "obvious next step"}
+{"t": "it needs to be less confusing for first timers", "term": "obvious next step"}
+{"t": "help my users not get lost", "term": "obvious next step"}
+{"t": "i keep having to explain it to everyone in person", "term": "obvious next step"}
+{"t": "if i dont sit next to them they cant use it", "term": "obvious next step"}
+{"t": "i have to tell people where to click every time", "term": "obvious next step"}
+{"t": "the game needs explaining and it shouldnt", "term": "obvious next step"}
+{"t": "people ask how do i play within 10 seconds", "term": "obvious next step"}
+{"t": "first screen doesnt tell you anything to do", "term": "obvious next step"}
+{"t": "ur page is confusing, i mean my page, fix it", "term": "obvious next step"}
+{"t": "the arrows and stuff dont help, players still lost", "term": "obvious next step"}
+{"t": "ppl get to the results and dont know what to do with them", "term": "obvious next step"}
+{"t": "after the video ends on my site people just stop", "term": "obvious next step"}
+{"t": "the pricing section leaves ppl stuck", "term": "obvious next step"}
+{"t": "users cant tell how to get back", "term": "obvious next step"}
+{"t": "my cli prints stuff and ppl dont know what command to run next", "term": "obvious next step"}
+{"t": "installing it confuses people, they stop after the first part", "term": "obvious next step"}
+{"t": "readme readers get lost and dont know how to run it", "term": "obvious next step"}
+{"t": "the error screen leaves people with no clue what to do", "term": "obvious next step"}
+{"t": "when it fails users just sit there confused", "term": "obvious next step"}
+{"t": "my parents couldnt figure out how to join the call from my invite", "term": "obvious next step"}
+{"t": "the event page is confusing, ppl dont know how to rsvp", "term": "obvious next step"}
+{"t": "students open the lesson and ask where to begin", "term": "obvious next step"}
+{"t": "the home screen feels like a puzzle", "term": "obvious next step"}
+{"t": "testers were lost the whole time", "term": "obvious next step"}
+{"t": "ppl hover everywhere trying to find something", "term": "obvious next step"}
+{"t": "the flow is confusing from start to end", "term": "obvious next step"}
+{"t": "i think the layout confuses people", "term": "obvious next step"}
+{"t": "whoever opens this has no idea what to press", "term": "obvious next step"}
+{"t": "the kiosk screen confuses walk ins", "term": "obvious next step"}
+{"t": "people miss that they can scroll down and think thats it", "term": "obvious next step"}
+{"t": "its unclear what the main thing to do is", "term": "obvious next step"}
+{"t": "so many options players freeze", "term": "obvious next step"}
+{"t": "half the users never find the create button", "term": "obvious next step"}
+{"t": "my discord bot confuses ppl, they dont know what to type", "term": "obvious next step"}
+{"t": "the survey confuses ppl on page 2", "term": "obvious next step"}
+{"t": "ppl cant tell how to start a match", "term": "obvious next step"}
+{"t": "my friends loaded in and said what do we do", "term": "obvious next step"}
+{"t": "people arrive from tiktok and dont know what to click", "term": "obvious next step"}
+{"t": "the waiting room screen has ppl unsure if they should press something", "term": "obvious next step"}
+{"t": "new hires at my job cant figure out the tool i built", "term": "obvious next step"}
+{"t": "the booking flow leaves people stuck at the calendar", "term": "obvious next step"}
+{"t": "idk man users just look confused", "term": "obvious next step"}
+{"t": "visitors email me asking how to contact me, its on the page", "term": "obvious next step"}
+{"t": "it confuses literally everyone who tries it", "term": "obvious next step"}
+{"t": "i got feedback saying its confusing", "term": "obvious next step"}
+{"t": "3 people told me they were lost in the app", "term": "obvious next step"}
+{"t": "the game is confusing for noobs", "term": "obvious next step"}
+{"t": "level one is confusing, ppl dont know what to touch", "term": "obvious next step"}
+{"t": "make the text shorter", "term": "tight copy"}
+{"t": "punchier pls", "term": "tight copy"}
+{"t": "this reads weird", "term": "tight copy"}
+{"t": "too long", "term": "tight copy"}
+{"t": "sounds robotic", "term": "tight copy"}
+{"t": "can u shorten this", "term": "tight copy"}
+{"t": "cut this down", "term": "tight copy"}
+{"t": "the headline is way too wordy", "term": "tight copy"}
+{"t": "my intro paragraph drags on", "term": "tight copy"}
+{"t": "tighten up the wording", "term": "tight copy"}
+{"t": "it sounds like a robot wrote my email", "term": "tight copy"}
+{"t": "make this caption snappier", "term": "tight copy"}
+{"t": "the bio reads so awkward", "term": "tight copy"}
+{"t": "way too many words on this slide", "term": "tight copy"}
+{"t": "slides are walls of text, trim them", "term": "tight copy"}
+{"t": "make the script sound less stiff", "term": "tight copy"}
+{"t": "the voiceover lines are too long to say in one breath", "term": "tight copy"}
+{"t": "this sentence is a mouthful", "term": "tight copy"}
+{"t": "shorter but same point", "term": "tight copy"}
+{"t": "less yapping", "term": "tight copy"}
+{"t": "too much yapping in my about section", "term": "tight copy"}
+{"t": "trim the fat from this essay intro", "term": "tight copy"}
+{"t": "im over the word limit, shrink it", "term": "tight copy"}
+{"t": "need this under 100 words", "term": "tight copy"}
+{"t": "my cover letter rambles", "term": "tight copy"}
+{"t": "the tagline is clunky", "term": "tight copy"}
+{"t": "button labels are too long", "term": "tight copy"}
+{"t": "item descriptions in my game are way too long", "term": "tight copy"}
+{"t": "npc dialogue goes on forever, players skip it", "term": "tight copy"}
+{"t": "the tutorial text is too much to read", "term": "tight copy"}
+{"t": "nobody reads all this, condense", "term": "tight copy"}
+{"t": "make the app description pop more", "term": "tight copy"}
+{"t": "the store page blurb sounds so corporate", "term": "tight copy"}
+{"t": "this post sounds like linkedin cringe, make it normal", "term": "tight copy"}
+{"t": "it sounds ai written, fix the wording", "term": "tight copy"}
+{"t": "reads like a textbook", "term": "tight copy"}
+{"t": "too formal, sounds stiff", "term": "tight copy"}
+{"t": "make it sound like a person", "term": "tight copy"}
+{"t": "the wording is off somehow", "term": "tight copy"}
+{"t": "that line sounds awkward", "term": "tight copy"}
+{"t": "rephrase so it flows", "term": "tight copy"}
+{"t": "it doesnt flow when i read it out loud", "term": "tight copy"}
+{"t": "my video hook takes too long to say", "term": "tight copy"}
+{"t": "first line of the script needs to hit harder", "term": "tight copy"}
+{"t": "the title is too long for youtube", "term": "tight copy"}
+{"t": "subject line is too long", "term": "tight copy"}
+{"t": "email is too long, nobody will finish it", "term": "tight copy"}
+{"t": "shorten my message to my prof", "term": "tight copy"}
+{"t": "this dm is way too long, trim it", "term": "tight copy"}
+{"t": "the lyrics feel crammed with words", "term": "tight copy"}
+{"t": "the pitch is too long for 60 seconds", "term": "tight copy"}
+{"t": "my elevator pitch rambles", "term": "tight copy"}
+{"t": "the readme intro is bloated", "term": "tight copy"}
+{"t": "commit message is a whole essay, shrink it", "term": "tight copy"}
+{"t": "error messages in my app sound weird", "term": "tight copy"}
+{"t": "popup text is too wordy", "term": "tight copy"}
+{"t": "notification copy is too long, gets cut off on phones", "term": "tight copy"}
+{"t": "the hero text wraps to 4 lines, too much", "term": "tight copy"}
+{"t": "make the headline short and bold", "term": "tight copy"}
+{"t": "words are doing too much here", "term": "tight copy"}
+{"t": "cut the filler", "term": "tight copy"}
+{"t": "so much filler in this, remove it", "term": "tight copy"}
+{"t": "i repeat myself a lot, clean up the writing", "term": "tight copy"}
+{"t": "this paragraph says the same thing twice", "term": "tight copy"}
+{"t": "make my sentences less long winded", "term": "tight copy"}
+{"t": "its wordy af", "term": "tight copy"}
+{"t": "wordy. fix", "term": "tight copy"}
+{"t": "2 long", "term": "tight copy"}
+{"t": "shrink the copy", "term": "tight copy"}
+{"t": "condense this pls", "term": "tight copy"}
+{"t": "boil this down", "term": "tight copy"}
+{"t": "get to the point faster in this text", "term": "tight copy"}
+{"t": "the point gets buried, make the writing direct", "term": "tight copy"}
+{"t": "my abstract is too long for the conference", "term": "tight copy"}
+{"t": "the conclusion of my essay drones on", "term": "tight copy"}
+{"t": "these bullet points are basically paragraphs", "term": "tight copy"}
+{"t": "bullets too long", "term": "tight copy"}
+{"t": "captions dont fit on screen, too many words", "term": "tight copy"}
+{"t": "the subtitles are too dense to read in time", "term": "tight copy"}
+{"t": "the thumbnail text is too long", "term": "tight copy"}
+{"t": "merch slogan needs to be snappier", "term": "tight copy"}
+{"t": "the poster has too much text", "term": "tight copy"}
+{"t": "flyer copy is boring and long", "term": "tight copy"}
+{"t": "the instructions are too long, ppl skip them", "term": "tight copy"}
+{"t": "quest text nobody is reading, make it quick", "term": "tight copy"}
+{"t": "item tooltips are paragraphs lol", "term": "tight copy"}
+{"t": "the loading tips sound weird", "term": "tight copy"}
+{"t": "my about me sounds like a resume robot", "term": "tight copy"}
+{"t": "resume bullets are too long", "term": "tight copy"}
+{"t": "this bullet goes onto a second line, tighten it", "term": "tight copy"}
+{"t": "the linkedin headline sounds awkward", "term": "tight copy"}
+{"t": "the product description reads like it was translated badly", "term": "tight copy"}
+{"t": "it reads clunky in the middle", "term": "tight copy"}
+{"t": "the ending line is weak and long, snap it up", "term": "tight copy"}
+{"t": "sounds so fake and stiff", "term": "tight copy"}
+{"t": "dont sound like chatgpt, say it plain", "term": "tight copy"}
+{"t": "the greeting in my app sounds cheesy and long", "term": "tight copy"}
+{"t": "welcome text too long", "term": "tight copy"}
+{"t": "my faq answers are huge, shorten them", "term": "tight copy"}
+{"t": "terms summary is unreadable, say it shorter", "term": "tight copy"}
+{"t": "the changelog is too chatty", "term": "tight copy"}
+{"t": "the announcement for my discord is way too long", "term": "tight copy"}
+{"t": "server rules are a wall of text", "term": "tight copy"}
+{"t": "tweet is over the limit", "term": "tight copy"}
+{"t": "make this fit in one tweet", "term": "tight copy"}
+{"t": "needs to fit in the box, fewer words", "term": "tight copy"}
+{"t": "half the words pls", "term": "tight copy"}
+{"t": "cut it in half", "term": "tight copy"}
+{"t": "can this be one sentence", "term": "tight copy"}
+{"t": "say it in less words", "term": "tight copy"}
+{"t": "less words more punch", "term": "tight copy"}
+{"t": "make it hit", "term": "tight copy"}
+{"t": "the copy is limp", "term": "tight copy"}
+{"t": "the writing feels flabby", "term": "tight copy"}
+{"t": "make it crisp", "term": "tight copy"}
+{"t": "crisper wording on the landing page", "term": "tight copy"}
+{"t": "my sales text is too long and kinda desperate sounding", "term": "tight copy"}
+{"t": "the ad script is too wordy for 15 seconds", "term": "tight copy"}
+{"t": "narration is longer than my footage, trim it", "term": "tight copy"}
+{"t": "the narrator sounds like a manual, loosen the lines", "term": "tight copy"}
+{"t": "this explainer script talks too much", "term": "tight copy"}
+{"t": "the opening sentence is awkward", "term": "tight copy"}
+{"t": "weird phrasing here, clean it up", "term": "tight copy"}
+{"t": "the grammar is fine but it reads odd", "term": "tight copy"}
+{"t": "something about the wording sounds unnatural", "term": "tight copy"}
+{"t": "english is my second language and this reads strange, smooth it", "term": "tight copy"}
+{"t": "my text sounds too translated, make it natural and short", "term": "tight copy"}
+{"t": "the reply sounds cold and long winded", "term": "tight copy"}
+{"t": "my apology text is too long", "term": "tight copy"}
+{"t": "shorter version of my speech pls", "term": "tight copy"}
+{"t": "speech is 8 min needs to be 5", "term": "tight copy"}
+{"t": "the toast i wrote for my sisters wedding drags", "term": "tight copy"}
+{"t": "graduation speech sounds stiff", "term": "tight copy"}
+{"t": "the story intro in my game takes forever to read", "term": "tight copy"}
+{"t": "the lore dump is too long", "term": "tight copy"}
+{"t": "the card text on my site is uneven and too long", "term": "tight copy"}
+{"t": "menu item names are too long", "term": "tight copy"}
+{"t": "section titles are wordy", "term": "tight copy"}
+{"t": "the headings read like full sentences, shorten", "term": "tight copy"}
+{"t": "onboarding screens have too much reading", "term": "tight copy"}
+{"t": "the cta text is long and weird", "term": "tight copy"}
+{"t": "nobody gets past the first paragraph, its too much text", "term": "tight copy"}
+{"t": "my blog post is bloated", "term": "tight copy"}
+{"t": "the newsletter is like 3x too long", "term": "tight copy"}
+{"t": "punch up these lines", "term": "tight copy"}
+{"t": "these jokes are too wordy to land", "term": "tight copy"}
+{"t": "the trailer text cards are too long", "term": "tight copy"}
+{"t": "text on screen changes before u can finish it, use shorter lines", "term": "tight copy"}
+{"t": "the labels in the settings are confusingly long, shorten them", "term": "tight copy"}
+{"t": "the app store subtitle doesnt fit", "term": "tight copy"}
+{"t": "the slogan is a whole sentence, make it like 3 words", "term": "tight copy"}
+{"t": "it sounds like a press release", "term": "tight copy"}
+{"t": "too much corporate speak in here", "term": "tight copy"}
+{"t": "stop with the fancy words, keep it short", "term": "tight copy"}
+{"t": "simpler shorter wording pls", "term": "tight copy"}
+{"t": "my professor said my writing is verbose", "term": "tight copy"}
+{"t": "teacher says i pad my sentences", "term": "tight copy"}
+{"t": "this reads like i was trying to hit a word count", "term": "tight copy"}
+{"t": "get my paragraph down to the essentials", "term": "tight copy"}
+{"t": "the lab report intro goes on and on", "term": "tight copy"}
+{"t": "game over screen message is too long", "term": "tight copy"}
+{"t": "the dialogue between the two characters sounds robotic", "term": "tight copy"}
+{"t": "characters talk in long speeches, make them talk normal", "term": "tight copy"}
+{"t": "text is too long", "term": "tight copy"}
+{"t": "not good enough", "term": "self-critique"}
+{"t": "try harder", "term": "self-critique"}
+{"t": "do it again but better", "term": "self-critique"}
+{"t": "nah this isnt it", "term": "self-critique"}
+{"t": "you can do better than this", "term": "self-critique"}
+{"t": "thats mid", "term": "self-critique"}
+{"t": "kinda weak ngl", "term": "self-critique"}
+{"t": "redo it, better this time", "term": "self-critique"}
+{"t": "im not impressed", "term": "self-critique"}
+{"t": "its ok but not great", "term": "self-critique"}
+{"t": "can u do a better job", "term": "self-critique"}
+{"t": "this is lazy", "term": "self-critique"}
+{"t": "u phoned that in", "term": "self-critique"}
+{"t": "half effort fr", "term": "self-critique"}
+{"t": "i expected more", "term": "self-critique"}
+{"t": "not quite there yet", "term": "self-critique"}
+{"t": "close but no", "term": "self-critique"}
+{"t": "still not good", "term": "self-critique"}
+{"t": "better. but not enough", "term": "self-critique"}
+{"t": "improve it", "term": "self-critique"}
+{"t": "improve this pls", "term": "self-critique"}
+{"t": "take another pass", "term": "self-critique"}
+{"t": "have another go at it", "term": "self-critique"}
+{"t": "one more try and make it good", "term": "self-critique"}
+{"t": "give me a better version", "term": "self-critique"}
+{"t": "that was underwhelming", "term": "self-critique"}
+{"t": "nope try again", "term": "self-critique"}
+{"t": "this aint it chief", "term": "self-critique"}
+{"t": "its just fine and i need great", "term": "self-critique"}
+{"t": "feels average", "term": "self-critique"}
+{"t": "very basic output, step it up", "term": "self-critique"}
+{"t": "step it up", "term": "self-critique"}
+{"t": "raise the bar on this", "term": "self-critique"}
+{"t": "can you make it good this time", "term": "self-critique"}
+{"t": "put some real effort in", "term": "self-critique"}
+{"t": "i know u can do way better", "term": "self-critique"}
+{"t": "dont settle, make it great", "term": "self-critique"}
+{"t": "this is like a first draft", "term": "self-critique"}
+{"t": "first attempt vibes, refine it", "term": "self-critique"}
+{"t": "its not there", "term": "self-critique"}
+{"t": "something is off, make it better", "term": "self-critique"}
+{"t": "idk its just not good", "term": "self-critique"}
+{"t": "not feeling it", "term": "self-critique"}
+{"t": "im not feeling this one", "term": "self-critique"}
+{"t": "disappointed tbh", "term": "self-critique"}
+{"t": "hmm no. better", "term": "self-critique"}
+{"t": "yeah no do better", "term": "self-critique"}
+{"t": "the song u wrote is meh", "term": "self-critique"}
+{"t": "the logo u made is kinda bland, try harder", "term": "self-critique"}
+{"t": "that essay draft isnt good enough", "term": "self-critique"}
+{"t": "the code works but its not great, do better", "term": "self-critique"}
+{"t": "ur slides are mid, redo them", "term": "self-critique"}
+{"t": "site looks half done, give it more effort", "term": "self-critique"}
+{"t": "the video script is weak, another round", "term": "self-critique"}
+{"t": "that email draft was meh", "term": "self-critique"}
+{"t": "the poem was not it", "term": "self-critique"}
+{"t": "ur answer was shallow", "term": "self-critique"}
+{"t": "that answer was lazy, try again", "term": "self-critique"}
+{"t": "too generic, do better", "term": "self-critique"}
+{"t": "feels like you didnt even try", "term": "self-critique"}
+{"t": "looks rushed", "term": "self-critique"}
+{"t": "you rushed this", "term": "self-critique"}
+{"t": "go again", "term": "self-critique"}
+{"t": "again but good", "term": "self-critique"}
+{"t": "again, and this time care about it", "term": "self-critique"}
+{"t": "once more but way better", "term": "self-critique"}
+{"t": "i want version two to blow the first one away", "term": "self-critique"}
+{"t": "top this", "term": "self-critique"}
+{"t": "beat your last attempt", "term": "self-critique"}
+{"t": "now make a better one", "term": "self-critique"}
+{"t": "ok now improve on that", "term": "self-critique"}
+{"t": "that but better", "term": "self-critique"}
+{"t": "same thing just good", "term": "self-critique"}
+{"t": "keep going its not good yet", "term": "self-critique"}
+{"t": "dont stop till its actually good", "term": "self-critique"}
+{"t": "it still sucks", "term": "self-critique"}
+{"t": "this kinda sucks", "term": "self-critique"}
+{"t": "mid at best", "term": "self-critique"}
+{"t": "6 out of 10, get it to a 10", "term": "self-critique"}
+{"t": "id give that a c minus, try again", "term": "self-critique"}
+{"t": "that would get a bad grade, do better", "term": "self-critique"}
+{"t": "my prof would hate this, improve it", "term": "self-critique"}
+{"t": "client wont accept this, make it stronger", "term": "self-critique"}
+{"t": "this wont win anything, better pls", "term": "self-critique"}
+{"t": "nobody would watch this, make it better", "term": "self-critique"}
+{"t": "i wouldnt play this yet, try again", "term": "self-critique"}
+{"t": "i wouldnt use this, improve", "term": "self-critique"}
+{"t": "not portfolio worthy yet", "term": "self-critique"}
+{"t": "not ship ready, make it better", "term": "self-critique"}
+{"t": "we cant ship this, do better", "term": "self-critique"}
+{"t": "its missing something, make it better", "term": "self-critique"}
+{"t": "it lacks something, take another swing", "term": "self-critique"}
+{"t": "the second one is still not good either", "term": "self-critique"}
+{"t": "both options are weak, give better ones", "term": "self-critique"}
+{"t": "none of these are good, try harder", "term": "self-critique"}
+{"t": "these ideas are boring, come up with better", "term": "self-critique"}
+{"t": "these names are all meh", "term": "self-critique"}
+{"t": "titles u gave are weak", "term": "self-critique"}
+{"t": "that joke wasnt funny, do better", "term": "self-critique"}
+{"t": "the hook u wrote isnt strong enough", "term": "self-critique"}
+{"t": "ur design attempt didnt land", "term": "self-critique"}
+{"t": "the animation u made is just ok, push it", "term": "self-critique"}
+{"t": "push it further", "term": "self-critique"}
+{"t": "push harder on this", "term": "self-critique"}
+{"t": "go further, its too safe", "term": "self-critique"}
+{"t": "too safe, try harder", "term": "self-critique"}
+{"t": "you played it safe, do it again properly", "term": "self-critique"}
+{"t": "give it 100 percent this time", "term": "self-critique"}
+{"t": "i need your best work not this", "term": "self-critique"}
+{"t": "is this really ur best", "term": "self-critique"}
+{"t": "thats not ur best and u know it", "term": "self-critique"}
+{"t": "cmon man better than that", "term": "self-critique"}
+{"t": "come on, try", "term": "self-critique"}
+{"t": "pls just make it better", "term": "self-critique"}
+{"t": "better pls", "term": "self-critique"}
+{"t": "do btter", "term": "self-critique"}
+{"t": "try agian its not good", "term": "self-critique"}
+{"t": "redo, meh result", "term": "self-critique"}
+{"t": "still meh", "term": "self-critique"}
+{"t": "still not it after 2 tries", "term": "self-critique"}
+{"t": "third time now, make it good", "term": "self-critique"}
+{"t": "we've done this twice and its still weak", "term": "self-critique"}
+{"t": "ok but make it way better", "term": "self-critique"}
+{"t": "fine but i want amazing", "term": "self-critique"}
+{"t": "good start now make it great", "term": "self-critique"}
+{"t": "decent but i want better than decent", "term": "self-critique"}
+{"t": "this could be so much better", "term": "self-critique"}
+{"t": "theres a lot of room to improve here", "term": "self-critique"}
+{"t": "it needs work, do the work", "term": "self-critique"}
+{"t": "needs another round", "term": "self-critique"}
+{"t": "polish it isnt enough, rethink and do better", "term": "self-critique"}
+{"t": "the result is weak", "term": "self-critique"}
+{"t": "output quality is low, try again", "term": "self-critique"}
+{"t": "quality isnt there", "term": "self-critique"}
+{"t": "the bar is higher than this", "term": "self-critique"}
+{"t": "ur better than this", "term": "self-critique"}
+{"t": "that was sloppy", "term": "self-critique"}
+{"t": "sloppy work, fix it up", "term": "self-critique"}
+{"t": "this feels phoned in", "term": "self-critique"}
+{"t": "feels like a template, put effort in", "term": "self-critique"}
+{"t": "forgettable, make it better", "term": "self-critique"}
+{"t": "it didnt wow me", "term": "self-critique"}
+{"t": "wow me this time", "term": "self-critique"}
+{"t": "impress me", "term": "self-critique"}
+{"t": "i want to be impressed and im not", "term": "self-critique"}
+{"t": "do it over, the last one was bad", "term": "self-critique"}
+{"t": "last attempt was trash", "term": "self-critique"}
+{"t": "that was bad, one more go", "term": "self-critique"}
+{"t": "yikes, again", "term": "self-critique"}
+{"t": "oof not great", "term": "self-critique"}
+{"t": "ehh could be better", "term": "self-critique"}
+{"t": "could be way better ngl", "term": "self-critique"}
+{"t": "just ok, i need more than ok", "term": "self-critique"}
+{"t": "improve ur work before showing me", "term": "self-critique"}
+{"t": "whatever u made, make it better", "term": "self-critique"}
+{"t": "the mix on that beat is meh, do another one", "term": "self-critique"}
+{"t": "that thumbnail attempt is weak", "term": "self-critique"}
+{"t": "the function u wrote is clumsy, give me a better one", "term": "self-critique"}
+{"t": "the story u came up with is flat, try harder", "term": "self-critique"}
+{"t": "your plan is weak, do it again properly", "term": "self-critique"}
+{"t": "this is not the quality i asked for", "term": "self-critique"}
+{"t": "im paying for this and its meh", "term": "self-critique"}
+{"t": "redo it like you mean it", "term": "self-critique"}
+{"t": "is it raining", "term": null}
+{"t": "what should i put on my homepage", "term": null}
+{"t": "make a website for my game", "term": null}
+{"t": "ok thanks its good now", "term": null}
+{"t": "change the button to blue", "term": null}
+{"t": "add a dark mode", "term": null}
+{"t": "move the title up a bit", "term": null}
+{"t": "how do i make it faster in python", "term": null}
+{"t": "why is my laptop slow today", "term": null}
+{"t": "what does lag mean", "term": null}
+{"t": "build me a todo app", "term": null}
+{"t": "write a song about my dog", "term": null}
+{"t": "center the image", "term": null}
+{"t": "delete the second slide", "term": null}
+{"t": "rename the file to final", "term": null}
+{"t": "can you add a login page", "term": null}
+{"t": "whats a good name for my app", "term": null}
+{"t": "hey how are you", "term": null}
+{"t": "lol that was funny", "term": null}
+{"t": "perfect dont change anything", "term": null}
+{"t": "looks better now thank you", "term": null}
+{"t": "export it as mp4", "term": null}
+{"t": "add music to the intro", "term": null}
+{"t": "is the server down", "term": null}
+{"t": "how long is this video", "term": null}
+{"t": "what font is this", "term": null}
+{"t": "make a game like snake", "term": null}
+{"t": "i need a logo for my club", "term": null}
+{"t": "send the email tomorrow", "term": null}
+{"t": "whats 15 percent of 80", "term": null}
+{"t": "translate this into spanish", "term": null}
+{"t": "turn the music down", "term": null}
+{"t": "add a button that says play", "term": null}
+{"t": "remove the watermark from my own clip", "term": null}
+{"t": "fix the typo in the header", "term": null}
+{"t": "what time is it in tokyo", "term": null}
+{"t": "save it as a pdf", "term": null}
+{"t": "how do i center a div", "term": null}
+{"t": "why is the sky blue", "term": null}
+{"t": "add captions to the video", "term": null}
+{"t": "swap the two photos", "term": null}
+{"t": "put the price under the name", "term": null}
+{"t": "the footer should say contact us", "term": null}
+{"t": "undo that last change", "term": null}
+{"t": "show me the code", "term": null}
+{"t": "explain this error to me", "term": null}
+{"t": "good night talk tomorrow", "term": null}
+{"t": "can u help with my homework", "term": null}
+{"t": "what should i eat tonight", "term": null}
+{"t": "is python harder than java", "term": null}
+{"t": "make an app for tracking water", "term": null}
+{"t": "increase the font size to 18", "term": null}
+{"t": "add three more levels", "term": null}
+{"t": "give the character a red hat", "term": null}
+{"t": "crop the video to vertical", "term": null}
+{"t": "what is a bottleneck", "term": null}
+{"t": "whats the word limit again", "term": null}
+{"t": "write an email asking for an extension", "term": null}
+{"t": "make a slide about volcanoes", "term": null}
+{"t": "add a loading spinner", "term": null}
+{"t": "change the song in the background", "term": null}
+{"t": "push this to github", "term": null}
+{"t": "run the tests again", "term": null}
+{"t": "open the settings file", "term": null}
+{"t": "add my email to the footer", "term": null}
+{"t": "thats exactly what i wanted", "term": null}
+{"t": "no worries take your time", "term": null}
+{"t": "which one do you like more", "term": null}
+{"t": "did you save it", "term": null}
+{"t": "how do u make a punchy drink", "term": null}
+{"t": "slow down the camera pan", "term": null}
+{"t": "speed up the clip 2x", "term": null}
+{"t": "play the song slower", "term": null}
+{"t": "add a next button on slide 3", "term": null}
+{"t": "where do i click to export in figma", "term": null}
+{"t": "what does this button do", "term": null}
+{"t": "who won the game last night", "term": null}
+{"t": "make me a study schedule", "term": null}
+{"t": "i want a shorter username, ideas", "term": null}
+{"t": "add a shop to my game", "term": null}
+{"t": "make a landing page for my band", "term": null}
+{"t": "create a quiz about cells", "term": null}
+{"t": "do you know roblox lua", "term": null}
+{"t": "are you there", "term": null}
+{"t": "brb one sec", "term": null}
+{"t": "yo can you see this file", "term": null}
+{"t": "hide the sidebar on mobile", "term": null}
+{"t": "add sound when you collect coins", "term": null}
+{"t": "replace the hero photo with this one", "term": null}
+{"t": "put a border around the card", "term": null}
+{"t": "change win message to you did it", "term": null}
+{"t": "translate the menu to french", "term": null}
+{"t": "how much does hosting cost", "term": null}
+{"t": "whats the difference between let and const", "term": null}
+{"t": "can a website work offline", "term": null}
+{"t": "duplicate this layer", "term": null}
+{"t": "merge these two videos", "term": null}
+{"t": "set the alarm for 7", "term": null}
+{"t": "remind me to submit friday", "term": null}
+{"t": "nice that works", "term": null}
+{"t": "cool lets leave it there", "term": null}
+{"t": "im tired lol", "term": null}
+{"t": "happy holidays to you", "term": null}
+{"t": "write a haiku about winter", "term": null}
+{"t": "draw a cat in svg", "term": null}
+{"t": "sort the list alphabetically", "term": null}
+{"t": "convert this to typescript", "term": null}
+{"t": "make a discord bot that says hi", "term": null}
+{"t": "build a calculator in html", "term": null}
+{"t": "give me 5 video ideas", "term": null}
+{"t": "what game engine should i learn", "term": null}
+{"t": "how do i record my screen", "term": null}
+{"t": "my cat walked on the keyboard", "term": null}
+{"t": "is this file too big to email", "term": null}
+{"t": "lower the volume on the voiceover", "term": null}
+{"t": "the logo should be green not red", "term": null}
+{"t": "what is a good punchline for a pun", "term": null}
+{"t": "can you read a csv", "term": null}
+{"t": "pick a color for my team shirt", "term": null}
+{"t": "add page numbers to my essay", "term": null}
+{"t": "double space the whole doc", "term": null}
+{"t": "make my game have a day night cycle", "term": null}
+{"t": "fade out the music at the end", "term": null}
+{"t": "whats a synonym for better", "term": null}
+{"t": "start a new project called orbit", "term": null}
+{"t": "thank u so much", "term": null}
+{"t": "ok that one is fine", "term": null}
+{"t": "hmm what do you mean", "term": null}
+{"t": "can we continue later", "term": null}
+{"t": "how does a combustion engine work", "term": null}
+{"t": "zoom in at 0:12", "term": null}
+{"t": "change the date to january 5", "term": null}
+{"t": "add an about page", "term": null}
+{"t": "list the files in this folder", "term": null}
+{"t": "whats in my downloads folder", "term": null}
+{"t": "so sloooow", "term": "profiling"}
+{"t": "idk why it takes a minute just to open", "term": "profiling"}
+{"t": "my checkout page is crazy slow", "term": "profiling"}
+{"t": "every click has a lag on it", "term": "profiling"}
+{"t": "the server takes forever to respond", "term": "profiling"}
+{"t": "game freezes whenever someone joins", "term": "profiling"}
+{"t": "my app hangs on the splash screen", "term": "profiling"}
+{"t": "photoshop export is nothing compared to how slow my tool is", "term": "profiling"}
+{"t": "pdf generation takes 20 seconds, too long", "term": "profiling"}
+{"t": "the recommendations load way too slow", "term": "profiling"}
+{"t": "could u make the search quicker", "term": "profiling"}
+{"t": "why am i waiting 8 seconds for one button", "term": "profiling"}
+{"t": "our site is slow during busy hours", "term": "profiling"}
+{"t": "after adding the particles everything lags", "term": "profiling"}
+{"t": "the sorting visualizer im building stutters", "term": "profiling"}
+{"t": "homepage video makes the whole site chug", "term": "profiling"}
+{"t": "dark mode toggle takes a second, weird", "term": "profiling"}
+{"t": "ppl stare at it not knowing what to do", "term": "obvious next step"}
+{"t": "shoppers add stuff then cant find how to pay", "term": "obvious next step"}
+{"t": "summary needs to be way briefer", "term": "tight copy"}
+{"t": "voice is robotic, loosen it up", "term": "tight copy"}
+{"t": "could you make this email hit faster", "term": "tight copy"}
+{"t": "these words drag, speed the read up with fewer of them", "term": "tight copy"}
+{"t": "paragraph two is rambling", "term": "tight copy"}
+{"t": "rambly text, fix", "term": "tight copy"}
+{"t": "im rambling here, tidy it", "term": "tight copy"}
+{"t": "so long winded omg", "term": "tight copy"}
+{"t": "your reply was too long, shorter", "term": "tight copy"}
+{"t": "ur explanation is way too wordy", "term": "tight copy"}
+{"t": "trim this down to like 2 lines", "term": "tight copy"}
+{"t": "chop this in half for me", "term": "tight copy"}
+{"t": "text sounds stiff af", "term": "tight copy"}
+{"t": "this caption is trying too hard and its too long", "term": "tight copy"}
+{"t": "the lines feel heavy, lighten them", "term": "tight copy"}
+{"t": "pls de-robot this paragraph", "term": "tight copy"}
+{"t": "kinda meh", "term": "self-critique"}
+{"t": "ugh try again but good", "term": "self-critique"}
+{"t": "that was not your finest", "term": "self-critique"}
+{"t": "honestly underdone, do better", "term": "self-critique"}
+{"t": "what u made is weak, fix it", "term": "self-critique"}
+{"t": "needs to be so much better than that", "term": "self-critique"}
+{"t": "i was hoping for something better", "term": "self-critique"}
+{"t": "is this a valid email address", "term": null}
+{"t": "remove the second button", "term": null}
+{"t": "paste the logo in the corner", "term": null}
+{"t": "i want a blue sidebar", "term": null}
+{"t": "open the last project", "term": null}
+{"t": "when is the hackathon deadline", "term": null}
+{"t": "whats on my calendar", "term": null}
+{"t": "haha nice one", "term": null}
+{"t": "gotta go, bye", "term": null}
+{"t": "change the player speed to 20", "term": null}
+{"t": "can i use this font commercially", "term": null}
+{"t": "show a popup after signup", "term": null}
+{"t": "record the screen for 10 seconds", "term": null}
+{"t": "whats the plot of hamlet", "term": null}
+{"t": "increase the gravity a little", "term": null}

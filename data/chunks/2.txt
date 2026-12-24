@@ -1,0 +1,26 @@
+easing | movement starts and stops abruptly like a robot, should speed up and slow down
+spring animation | things should bounce a bit and settle like they're on a spring
+squash and stretch | a ball gets flat when it lands and long when it moves fast
+anticipation | the character crouches or pulls back a bit before a big move
+follow-through | hair and clothes keep moving a bit after the body stops
+stagger | list items come in one after another rather than all at once
+shared element transition | the thumbnail grows and becomes the big page when you click
+parallax | background scrolls slower than the front to feel deep
+micro-interactions | little delightful reactions when you tap, toggle or hover
+scroll-driven animation | things animate as you scroll down the page
+interruptible animation | if I click again halfway it should turn around rather than wait to finish
+morph | one shape or icon smoothly turns into another
+kinetic typography | the words themselves move and fly to the beat
+match cut | cut between two scenes where a shape or movement lines up
+j-cut | you hear the next scene before you see it
+jump cut | chop out the pauses and dead air in someone talking
+speed ramp | the clip goes slow motion then suddenly fast
+dolly zoom | background stretches away while the person stays the same size, like vertigo
+tracking shot | the camera moves along with the person as they walk
+establishing shot | start wide to show where we are
+whip pan | the camera spins super fast to the next thing with blur
+b-roll | show other footage over the talking so it's not just a face
+cold open | jump straight into the action before any intro or title
+beat sync | the edits should hit with the music
+seamless loop | the end connects to the start so you can't tell where it restarts
+handheld camera | shaky real camera like someone is holding it

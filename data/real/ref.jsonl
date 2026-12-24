@@ -1,0 +1,53 @@
+{"t": "there's too much stuff on the screen", "term": "diegetic UI"}
+{"t": "theres too much stuff on the screen", "term": "diegetic UI"}
+{"t": "too much stuff on the screen", "term": "diegetic UI"}
+{"t": "i don't like this ui, there's too much stuff on the screen", "term": "diegetic UI"}
+{"t": "i dont like this ui theres too much stuff on the screen", "term": "diegetic UI"}
+{"t": "i dont like the ui, too much stuff on my screen", "term": "diegetic UI"}
+{"t": "bro theres so much stuff on the screen", "term": "diegetic UI"}
+{"t": "there's way too much ui on my screen", "term": "diegetic UI"}
+{"t": "theres way too much stuff on screen when im playing", "term": "diegetic UI"}
+{"t": "too many bars and numbers all over the screen", "term": "diegetic UI"}
+{"t": "the screen has too much stuff on it, i cant see the game", "term": "diegetic UI"}
+{"t": "theres just too much on the screen", "term": "diegetic UI"}
+{"t": "yo why is there so much stuff on the screen", "term": "diegetic UI"}
+{"t": "the hud has too much stuff on the screen", "term": "diegetic UI"}
+{"t": "i hate how much stuff is on the screen", "term": "diegetic UI"}
+{"t": "way too much stuff on the screen man", "term": "diegetic UI"}
+{"t": "know what i mean?", "term": "restate"}
+{"t": "know what i mean", "term": "restate"}
+{"t": "you know what i mean", "term": "restate"}
+{"t": "you know what i mean?", "term": "restate"}
+{"t": "do you know what i mean", "term": "restate"}
+{"t": "do you get what i mean", "term": "restate"}
+{"t": "you get what i mean?", "term": "restate"}
+{"t": "get what im saying?", "term": "restate"}
+{"t": "do you see what im saying", "term": "restate"}
+{"t": "you see what im saying?", "term": "restate"}
+{"t": "does that make sense?", "term": "restate"}
+{"t": "make sense?", "term": "restate"}
+{"t": "if you know what i mean", "term": "restate"}
+{"t": "idk if that makes sense", "term": "restate"}
+{"t": "do you understand what i want", "term": "restate"}
+{"t": "yk what i mean", "term": "restate"}
+{"t": "i want the text to pop when you hover over it", "term": null}
+{"t": "make the title pop more", "term": null}
+{"t": "everyone says my landing page is confusing", "term": "obvious next step"}
+{"t": "people say my site is confusing", "term": null}
+{"t": "i want it to look like apple's website", "term": null}
+{"t": "make it look like the nike site", "term": null}
+{"t": "theres a bug where the score goes negative", "term": null}
+{"t": "the score is wrong after i restart", "term": null}
+{"t": "remember what the user typed if they leave and come back", "term": null}
+{"t": "make me a game where you fly around as a bird and eat bugs", "term": null}
+{"t": "make a game where you are a fish and eat smaller fish", "term": null}
+{"t": "i want people to be able to share their score on tiktok", "term": null}
+{"t": "put the stuff on the left side of the screen", "term": null}
+{"t": "the screen is black when i open it", "term": null}
+{"t": "put my logo on the first screen", "term": null}
+{"t": "what does that mean", "term": null}
+{"t": "i know what you mean", "term": null}
+{"t": "that makes sense thanks", "term": null}
+{"t": "i pressed save like 5 times and now there are 5 copies", "term": "idempotency"}
+{"t": "nothing happens when i press save so i pressed it 5 times and now there are 5 copies", "term": "idempotency"}
+{"t": "i clicked send three times and it sent three emails", "term": "idempotency"}

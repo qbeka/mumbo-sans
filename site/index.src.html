@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mumbo Sans</title>
+<meta name="description" content="A font that turns mumbo jumbo into the good word">
+<link rel="preload" href="MumboSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<main>
+  <section id="hero">
+    <header><h1>Mumbo Sans</h1><nav><a href="#words">Words</a><a href="#use">Use it</a><a href="MumboSans-Regular.ttf" download>Download</a></nav></header>
+    <div id="box"><div id="glow" class="mumbo" aria-hidden="true"></div><textarea id="say" class="mumbo" spellcheck="false" autocomplete="off" autocapitalize="off" aria-label="Type a ramble" autofocus></textarea></div>
+    <div id="raw" aria-hidden="true"></div>
+    <footer><button id="copy">Copy</button><button id="next">Another ramble</button></footer>
+  </section>
+  <section id="words">
+    <h2>Mumbo jumbo in, the good word out</h2>
+    <p>Every line here is a ramble. Hover to see what was typed</p>
+    <ol class="mumbo"><!--WALL--></ol>
+  </section>
+  <section id="how">
+    <h2>There is no model running</h2>
+    <div class="cols">
+      <p>Each word you type adds evidence toward the terms it hints at. Finish the sentence and, if one term has enough, the font draws it in place of what you wrote. When none does, it leaves your words alone.</p>
+      <p>The adding happens in <!--RULES--> OpenType rules, the same kind that turn f and i into a ligature. The page has no script doing it, so it works in a text box, a slide or a PDF.</p>
+      <p><!--SCORE--></p>
+    </div>
+  </section>
+  <section id="use">
+    <h2>Use it</h2>
+    <div class="cols">
+      <div><h3>In an app</h3><p>Install the TTF and pick Mumbo Sans. Contextual alternates need to be on, which is the default in most apps.</p></div>
+      <div><h3>On a page</h3><pre>@font-face {
+  font-family: "Mumbo Sans";
+  src: url("MumboSans-Regular.woff2");
+}
+textarea { font-family: "Mumbo Sans"; }</pre></div>
+      <div><h3>With an AI</h3><p>A font changes how text looks, not the text itself. The extension makes it real: finish a sentence and it becomes what the font is showing. The command line does the same.</p><pre>mumbo "it should freeze
+  a sec when i hit a guy"</pre></div>
+    </div>
+  </section>
+  <footer id="end"><p>Set in an adaptation of Instrument Sans, SIL OFL</p><p>After <a href="https://x.com/shuding/status/2135014212271550877">Geist Mono Highlight</a>, <a href="https://x.com/michael_chomsky/status/2135554079753711864">Slop Sans</a> and <a href="https://x.com/samschooler/status/2135591586134421529">Geist Auto</a></p><p>The restate prompt is <a href="https://x.com/poteto/status/2104744961904394699">poteto's</a></p></footer>
+</main>
+<script type="module" src="app.js"></script>
+</html>

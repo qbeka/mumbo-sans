@@ -1,0 +1,300 @@
+{"t": "make it look better", "ok": ["polish"]}
+{"t": "this looks so ugly", "ok": ["polish"]}
+{"t": "can u make it pretty", "ok": ["polish"]}
+{"t": "its kinda ugly ngl", "ok": ["polish"]}
+{"t": "make my webiste look more profesional", "ok": ["polish"]}
+{"t": "looks like it was made in 2005", "ok": ["polish"]}
+{"t": "the design is bad pls fix", "ok": ["polish"]}
+{"t": "make it more modern", "ok": ["polish"]}
+{"t": "it looks cheap", "ok": ["polish"]}
+{"t": "my app looks like a school project", "ok": ["polish"]}
+{"t": "can you make this page look nicer for my investors", "ok": ["polish"]}
+{"t": "idk it just looks off", "ok": ["polish", "honest critique", "visual hierarchy"]}
+{"t": "make it cooler", "ok": ["polish", "ambition"]}
+{"t": "it looks so basic", "ok": ["polish", "ambition", "art direction"]}
+{"t": "looks exactly like every ai website ever", "ok": ["art direction", "polish"]}
+{"t": "this is giving generic ai slop", "ok": ["art direction", "ambition", "polish"]}
+{"t": "dont make it look ai generated", "ok": ["art direction"]}
+{"t": "make it clean", "ok": ["polish", "simplify", "whitespace"]}
+{"t": "everything is squished together", "ok": ["whitespace", "polish", "simplify"]}
+{"t": "theres way too much stuff on the screen", "ok": ["simplify", "progressive disclosure", "whitespace"]}
+{"t": "its to complicated", "ok": ["simplify"]}
+{"t": "way to much going on here", "ok": ["simplify", "whitespace"]}
+{"t": "my mom cant figure out how to use it", "ok": ["obvious next step", "simplify"]}
+{"t": "make it easy enough for my grandma", "ok": ["simplify", "obvious next step"]}
+{"t": "ppl open it and have no idea wat to do", "ok": ["obvious next step"]}
+{"t": "where am i even supposed to click", "ok": ["obvious next step", "affordance"]}
+{"t": "users keep getting lost after signup", "ok": ["obvious next step"]}
+{"t": "half the people who sign up never do anything", "ok": ["obvious next step"]}
+{"t": "this is so confsuing", "ok": ["obvious next step", "simplify"]}
+{"t": "i dont get it", "ok": ["plain language", "rubber duck"]}
+{"t": "what does that even mean", "ok": ["plain language"]}
+{"t": "explain it like im 10", "ok": ["plain language"]}
+{"t": "too many big words", "ok": ["plain language", "tight copy"]}
+{"t": "can you say that in normal english pls", "ok": ["plain language"]}
+{"t": "im so lost can you walk me through what happens", "ok": ["rubber duck", "plain language"]}
+{"t": "my gmae is boring", "ok": ["game juice", "core loop"]}
+{"t": "the game is so boring after a few minutes", "ok": ["core loop", "game juice"]}
+{"t": "people play once and never come back", "ok": ["core loop"]}
+{"t": "hitting stuff feels weak", "ok": ["game juice", "hitstop", "screen shake", "knockback"]}
+{"t": "punches dont feel like anything", "ok": ["hitstop", "game juice", "screen shake", "knockback"]}
+{"t": "my game doesnt feel fun", "ok": ["game juice", "core loop", "honest critique"]}
+{"t": "it feels so floaty and dead", "ok": ["game juice", "easing"]}
+{"t": "the jump feels bad", "ok": ["variable jump height", "coyote time", "input buffering"]}
+{"t": "i press jump right at the edge and i just fall", "ok": ["coyote time"]}
+{"t": "sometimes i hit jump before i land and nothing happens", "ok": ["input buffering"]}
+{"t": "i keep getting hit like 5 times in a row and die instantly", "ok": ["i-frames"]}
+{"t": "enemies just hit you out of nowhere with no warning", "ok": ["telegraphing"]}
+{"t": "whoever is winning the race just stays winning its no fun for others", "ok": ["rubber banding"]}
+{"t": "aiming on controller is so hard", "ok": ["aim assist"]}
+{"t": "my sword clearly hit him and it didnt count", "ok": ["hitbox"]}
+{"t": "the bad guys keep geting stuck on the walls lol", "ok": ["pathfinding"]}
+{"t": "every enemy is basically the same guy", "ok": ["enemy variety"]}
+{"t": "the boss fight is just hitting him over and over", "ok": ["boss phases"]}
+{"t": "dying sends me all the way back to the start and its so annoying", "ok": ["checkpoint"]}
+{"t": "level 1 is baby easy then level 3 is impossible", "ok": ["difficulty curve"]}
+{"t": "walking across the whole map takes forever", "ok": ["fast travel"]}
+{"t": "new players keep getting destroyed by pros", "ok": ["matchmaking"]}
+{"t": "people are cheating and giving themselves infinite money", "ok": ["anti-cheat"]}
+{"t": "online fights are super laggy", "ok": ["netcode rollback"]}
+{"t": "the camera feels stiff and jerky", "ok": ["camera lag"]}
+{"t": "nobody reads my tutorial", "ok": ["onboarding level", "obvious next step"]}
+{"t": "players always get lost and dont know where to go", "ok": ["visual weenie", "obvious next step"]}
+{"t": "i never get the rare pet even after like 300 eggs", "ok": ["pity timer"]}
+{"t": "movement looks like a robot", "ok": ["easing", "anticipation", "squash and stretch"]}
+{"t": "the animatons are so stif", "ok": ["easing", "spring animation", "squash and stretch", "anticipation", "follow-through"]}
+{"t": "the menu just snaps open its jarring", "ok": ["easing", "spring animation"]}
+{"t": "the screen flashes white every time i change page", "ok": ["view transition"]}
+{"t": "stuff keeps jumping around while it loads and i tap the wrong thing", "ok": ["layout shift"]}
+{"t": "i hate that spinner", "ok": ["skeleton screen", "perceived performance"]}
+{"t": "it feels slow", "ok": ["perceived performance", "profiling"]}
+{"t": "why is it so slwo", "ok": ["profiling"]}
+{"t": "app is laggy af", "ok": ["profiling"]}
+{"t": "it takes forever to load", "ok": ["profiling", "lazy loading", "perceived performance", "code splitting"]}
+{"t": "it gets slowr the longer i leave it opn", "ok": ["memory leak"]}
+{"t": "when you scroll the huge list it lags so bad", "ok": ["virtualization"]}
+{"t": "the whole app freezes while its thinking", "ok": ["off the main thread"]}
+{"t": "people got charged twice when they double clicked pay", "ok": ["idempotency"]}
+{"t": "users can see other peoples orders!!", "ok": ["row-level security"]}
+{"t": "my api key is just sitting in the code is that bad", "ok": ["secrets management"]}
+{"t": "we have no idea why it crashes in prod", "ok": ["observability"]}
+{"t": "it only crashes sometimes and i cant figure out why", "ok": ["race condition", "observability", "minimal reproduction"]}
+{"t": "this worked yesterday and now its broken", "ok": ["bisect"]}
+{"t": "we fixed this bug already why is it back AGAIN", "ok": ["regression test", "root cause"]}
+{"t": "you keep putting bandaids on it fix the actual problem", "ok": ["root cause"]}
+{"t": "same code is copy pasted everywhere", "ok": ["DRY"]}
+{"t": "this file is like 4000 lines its insane", "ok": ["separation of concerns", "refactor"]}
+{"t": "clean up the code but dont break anything", "ok": ["refactor"]}
+{"t": "there is so much old junk code in here", "ok": ["dead code"]}
+{"t": "i change one thing and three other things break", "ok": ["decoupling"]}
+{"t": "tests randomly fail then pass when you rerun", "ok": ["flaky test"]}
+{"t": "if the site goes down the messages just disappear", "ok": ["webhook retry"]}
+{"t": "it just hangs forever and never loads", "ok": ["timeout"]}
+{"t": "two of us edited the same doc and my stuff got wiped", "ok": ["conflict resolution"]}
+{"t": "i delted somthing by accident and its gone forever", "ok": ["soft delete", "undo"]}
+{"t": "the are you sure popups are driving me crazy", "ok": ["undo"]}
+{"t": "that popup is so annoying", "ok": ["modal"]}
+{"t": "text is imposible to read its light grey on white", "ok": ["contrast ratio"]}
+{"t": "my eyes hurt at night", "ok": ["dark mode"]}
+{"t": "looks fine on my compter but its all messed up on my fone", "ok": ["responsive layout"]}
+{"t": "the buttons are tiny i keep missing them on my phone", "ok": ["touch target"]}
+{"t": "i cant tell whats a button and whats just text", "ok": ["affordance"]}
+{"t": "everything looks the same importance i dont know where to look", "ok": ["visual hierarchy"]}
+{"t": "theres so many diffrent font sizes its chaos", "ok": ["type scale"]}
+{"t": "nobody can find anything in our menus", "ok": ["information architecture"]}
+{"t": "people land on the homepage and have no clue what we do", "ok": ["hero section"]}
+{"t": "visitors read the whole thing and dont sign up", "ok": ["call to action", "social proof", "obvious next step"]}
+{"t": "why would anyone trust us we look brand new", "ok": ["social proof"]}
+{"t": "it tells me my password is wrong only after i hit submit", "ok": ["inline validation"]}
+{"t": "when theres no projects yet its just a blank white screen", "ok": ["empty state"]}
+{"t": "you said it works but it doesnt", "ok": ["verification"]}
+{"t": "its still broken. did you even test it", "ok": ["verification", "root cause"]}
+{"t": "stop saying its fixed and actually check", "ok": ["verification"]}
+{"t": "thats not done at all", "ok": ["definition of done", "verification"]}
+{"t": "stop making things up", "ok": ["no fabrication"]}
+{"t": "did you just invent that??", "ok": ["no fabrication"]}
+{"t": "u didnt even read my code", "ok": ["context"]}
+{"t": "stop guesing and look at teh files", "ok": ["context"]}
+{"t": "i didnt ask you to change that", "ok": ["scope"]}
+{"t": "why did you rewrite the whole thing", "ok": ["smallest change", "scope"]}
+{"t": "only fix the bug nothing else", "ok": ["smallest change", "scope"]}
+{"t": "stop asking me stuff and just do it", "ok": ["persistence"]}
+{"t": "keep going till its finished im going to bed", "ok": ["persistence"]}
+{"t": "you always just agree with me", "ok": ["pushback"]}
+{"t": "tell me if this is a dumb idea", "ok": ["honest critique", "pushback"]}
+{"t": "be honset does this suck", "ok": ["honest critique"]}
+{"t": "what do u think", "ok": ["honest critique"]}
+{"t": "thoughts on this??", "ok": ["honest critique"]}
+{"t": "is this any good", "ok": ["honest critique"]}
+{"t": "roast my landing page", "ok": ["honest critique"]}
+{"t": "rate my game out of 10 and be mean", "ok": ["honest critique"]}
+{"t": "any feedback before i send this to my teacher", "ok": ["honest critique"]}
+{"t": "can you check if this is good enough to launch", "ok": ["honest critique"]}
+{"t": "this is mid", "ok": ["ambition", "polish", "honest critique"]}
+{"t": "go crazier", "ok": ["ambition"]}
+{"t": "make it 10x more epic", "ok": ["ambition"]}
+{"t": "boring. surprise me", "ok": ["ambition", "divergent options"]}
+{"t": "i want to be blown away", "ok": ["ambition"]}
+{"t": "show me a few different options", "ok": ["divergent options"]}
+{"t": "i dont like it try something totally different", "ok": ["divergent options"]}
+{"t": "give me like 5 versions", "ok": ["divergent options"]}
+{"t": "what should i do now", "ok": ["next move"]}
+{"t": "idk where to start", "ok": ["next move", "clarifying questions", "plan first"]}
+{"t": "whats nxt", "ok": ["next move"]}
+{"t": "im stuck", "ok": ["next move", "rubber duck"]}
+{"t": "i have no idea what to work on today", "ok": ["next move"]}
+{"t": "i have an idea but idk how to explain it", "ok": ["clarifying questions"]}
+{"t": "i dont really know what i want yet help me figure it out", "ok": ["clarifying questions"]}
+{"t": "ask me questions first", "ok": ["clarifying questions"]}
+{"t": "dont start codeing yet tell me the plan", "ok": ["plan first"]}
+{"t": "do you get what im trying to say", "ok": ["restate"]}
+{"t": "does that make sense", "ok": ["restate"]}
+{"t": "this is too much to build we launch friday", "ok": ["MVP"]}
+{"t": "how do i know if this is even fun before i build all of it", "ok": ["prototype"]}
+{"t": "my boss wont read all this make it short", "ok": ["stakeholder summary", "tight copy"]}
+{"t": "this is way too long", "ok": ["tight copy", "simplify"]}
+{"t": "shorten it", "ok": ["tight copy"]}
+{"t": "the text sounds so boring and wordy", "ok": ["tight copy"]}
+{"t": "make teh words punchier", "ok": ["tight copy"]}
+{"t": "sounds like chatgpt wrote it make it shorter", "ok": ["tight copy"]}
+{"t": "write down where we are so i can start a new chat", "ok": ["handoff"]}
+{"t": "have another ai try to rip this apart", "ok": ["adversarial review"]}
+{"t": "use like 10 agents and do it all at once", "ok": ["parallel agents"]}
+{"t": "look at your own work and fix whats bad", "ok": ["self-critique"]}
+{"t": "pros and cons of each pls", "ok": ["trade-offs"]}
+{"t": "i want it like the picture i sent", "ok": ["reference images"]}
+{"t": "has someone already made something like this", "ok": ["prior art"]}
+{"t": "the videos intro takes forever to get to the point", "ok": ["cold open", "tight copy"]}
+{"t": "my video has so many ums and awkward pauses", "ok": ["jump cut"]}
+{"t": "the cuts dont match the music", "ok": ["beat sync"]}
+{"t": "its just my face talking for 8 minutes", "ok": ["b-roll"]}
+{"t": "the ground looks like the same tile copy pasted", "ok": ["texture tiling"]}
+{"t": "the cape goes right through his legs", "ok": ["clipping"]}
+{"t": "the floor keeps flickering where two parts overlap", "ok": ["z-fighting"]}
+{"t": "why are the edges all jaggy", "ok": ["anti-aliasing"]}
+{"t": "the lighting looks flat and boring", "ok": ["three-point lighting", "golden hour", "ambient occlusion", "global illumination"]}
+{"t": "add a double jump that only works after you collect the blue gem", "ok": []}
+{"t": "make a roblox obby with 20 stages and a lava floor", "ok": []}
+{"t": "build me a todo app with due dates and a dark purple theme", "ok": []}
+{"t": "i want a landing page for my dog walking business in edmonton", "ok": []}
+{"t": "make a game where youre a cat who steals sandwiches from a deli", "ok": []}
+{"t": "create a signup form with name email and school", "ok": []}
+{"t": "add a button that exports the table to csv", "ok": []}
+{"t": "can you make a discord bot that reminds us about homework", "ok": []}
+{"t": "write an email to my professor asking for a 2 day extension on lab 3", "ok": []}
+{"t": "make the header navy blue and move the logo to the left", "ok": []}
+{"t": "change the price on the pro plan from $12 to $15", "ok": []}
+{"t": "the login button on the settings page does nothing when i click it", "ok": []}
+{"t": "im getting TypeError cannot read properties of undefined reading map in Cart.tsx line 42", "ok": []}
+{"t": "npm run build fails with module not found react-router-dom", "ok": []}
+{"t": "when i add a coupon SAVE20 the total goes negative", "ok": []}
+{"t": "the dates show up one day early for users in australia", "ok": []}
+{"t": "my player falls through the floor in the second level only", "ok": []}
+{"t": "safari on ios 17 wont play the intro video but chrome does", "ok": []}
+{"t": "the shop gui opens behind the inventory so you cant click buy", "ok": []}
+{"t": "make the sword do 25 damage instead of 10", "ok": []}
+{"t": "rename getUser to fetchUser everywhere", "ok": []}
+{"t": "convert this python script to javascript", "ok": []}
+{"t": "add stripe checkout for the $9 monthly plan", "ok": []}
+{"t": "i need a leaderboard that shows the top 10 fastest times this week", "ok": []}
+{"t": "make enemies drop coins and let me spend them at a shop by spawn", "ok": []}
+{"t": "put a 3d spinning globe on the homepage with dots for each city we ship to", "ok": []}
+{"t": "write me a poem about my sister turning 9", "ok": []}
+{"t": "help me plan a 3 day trip to banff with two kids under 6", "ok": []}
+{"t": "make a quiz about the water cycle for grade 4", "ok": []}
+{"t": "draw a dragon that breathes bubbles instead of fire", "ok": []}
+{"t": "summarize chapter 5 of my bio textbook i pasted below", "ok": []}
+{"t": "fix the typo in the second paragraph where it says teh", "ok": []}
+{"t": "add my instagram and tiktok links to the footer", "ok": []}
+{"t": "make the font comic sans i know i know just do it", "ok": []}
+{"t": "let people upload a profile picture max 5mb jpg or png only", "ok": []}
+{"t": "send me a text when someone books after 6pm", "ok": []}
+{"t": "how do i center a div", "ok": []}
+{"t": "whats the difference between let and const", "ok": []}
+{"t": "is python or javascript better for making games", "ok": []}
+{"t": "how much does it cost to publish an app on the app store", "ok": []}
+{"t": "what is an api", "ok": []}
+{"t": "why is the sky blue", "ok": []}
+{"t": "whats 15% of 2400", "ok": []}
+{"t": "can roblox games make real money", "ok": []}
+{"t": "how long does it take to learn to code", "ok": []}
+{"t": "who are you", "ok": []}
+{"t": "does this work with figma", "ok": []}
+{"t": "what font does apple use", "ok": []}
+{"t": "is it safe to push my .env file to github", "ok": []}
+{"t": "when should i raise a seed round", "ok": []}
+{"t": "whats a good retention rate for a mobile game", "ok": []}
+{"t": "hi there", "ok": []}
+{"t": "hello is this thing working", "ok": []}
+{"t": "test test 123", "ok": []}
+{"t": "asdfghjkl asdf", "ok": []}
+{"t": "lol ok", "ok": []}
+{"t": "thanks so much that worked", "ok": []}
+{"t": "ok cool", "ok": []}
+{"t": "yes do the second one", "ok": []}
+{"t": "no the other one", "ok": []}
+{"t": "nvm i figured it out", "ok": []}
+{"t": "good morning, how are you today", "ok": []}
+{"t": "this is actually amazing wow", "ok": []}
+{"t": "sorry my little brother typed that", "ok": []}
+{"t": "brb dinner", "ok": []}
+{"t": "can you help me with something", "ok": []}
+{"t": "what can you do", "ok": []}
+{"t": "so how does this website work", "ok": []}
+{"t": "just trying this out", "ok": []}
+{"t": "ur so smart", "ok": []}
+{"t": "i love dinosaurs", "ok": []}
+{"t": "my birthday is tomorrow!!", "ok": []}
+{"t": "perfect ship it", "ok": []}
+{"t": "wait go back to how it was before", "ok": []}
+{"t": "undo that last change", "ok": []}
+{"t": "im tired lets finish tomorrow", "ok": []}
+{"t": "here is the error from the console one sec", "ok": []}
+{"t": "please fix", "ok": []}
+{"t": "help me pls", "ok": ["next move", "clarifying questions"]}
+{"t": "it doesnt work", "ok": ["verification", "root cause", "minimal reproduction"]}
+{"t": "its broken again", "ok": ["root cause", "regression test"]}
+{"t": "fix it", "ok": []}
+{"t": "make it work", "ok": ["verification", "root cause"]}
+{"t": "make it better", "ok": ["polish", "self-critique", "honest critique", "ambition"]}
+{"t": "improve this", "ok": ["polish", "self-critique", "honest critique"]}
+{"t": "do better", "ok": ["self-critique", "ambition"]}
+{"t": "that aint it", "ok": ["divergent options", "self-critique", "restate", "clarifying questions"]}
+{"t": "no thats not what i meant", "ok": ["restate", "clarifying questions"]}
+{"t": "make it pop", "ok": ["polish", "ambition"]}
+{"t": "it needs more oomph", "ok": ["ambition", "game juice", "polish"]}
+{"t": "the game needs to feel juicy", "ok": ["game juice"]}
+{"t": "clicking buttons in my game feels like nothing", "ok": ["game juice", "micro-interactions"]}
+{"t": "the app feels kinda lifeless when you tap things", "ok": ["micro-interactions", "game juice"]}
+{"t": "ugh the colors are horible", "ok": ["polish"]}
+{"t": "cna you make this less boring to look at", "ok": ["polish", "art direction", "ambition"]}
+{"t": "i feel like theres no reason to keep playin after the first day", "ok": ["core loop"]}
+{"t": "when u get hit theres no feedback at all it just feels empty", "ok": ["game juice", "damage numbers", "screen shake", "hitstop", "knockback"]}
+{"t": "pls make it less cluterd", "ok": ["simplify", "whitespace", "progressive disclosure"]}
+{"t": "my teacher said its confusing to navigate", "ok": ["information architecture", "obvious next step", "simplify"]}
+{"t": "nothing happens for like 3 seconds when i click and it feels broken", "ok": ["perceived performance", "optimistic UI", "profiling"]}
+{"t": "im not sure this is the right way to do it what would you do", "ok": ["next move", "pushback", "trade-offs", "first principles"]}
+{"t": "add a pause menu with resume settings and quit buttons", "ok": []}
+{"t": "build a flappy bird type game but with a paper airplane", "ok": []}
+{"t": "make me a portfolio site with 3 projects a photo and contact form", "ok": []}
+{"t": "i need a python script that renames all my vacation photos by date", "ok": []}
+{"t": "add google login and only allow emails ending in @school.ca", "ok": []}
+{"t": "change the background music to something spooky for the cave level", "ok": []}
+{"t": "the timer keeps running after the game over screen shows up", "ok": []}
+{"t": "images are broken on the about page since i moved them into assets", "ok": []}
+{"t": "when i refresh the cart empties itself even though im logged in", "ok": []}
+{"t": "the score shows NaN after the second round", "ok": []}
+{"t": "i already tried reinstalling node and deleting the lock file", "ok": []}
+{"t": "we are a team of 4 building a study app for nursing students", "ok": []}
+{"t": "my client wants the logo bigger and the footer green", "ok": []}
+{"t": "translate the welcome message into french and spanish", "ok": []}
+{"t": "write 3 tweets announcing our beta on january 5", "ok": []}
+{"t": "do you remember what we talked about yesterday", "ok": []}
+{"t": "how many users can the free plan of supabase handle", "ok": []}
+{"t": "should i use react or svelte for a small side project", "ok": []}
+{"t": "can u help with math homework fractions", "ok": []}
+{"t": "my dog just walked on the keyboard", "ok": []}
+{"t": "ok one more thing before you go", "ok": []}
+{"t": "that last one was way better thank you", "ok": []}
+{"t": "where did you save the file", "ok": []}
+{"t": "is it done yet", "ok": []}

@@ -1,0 +1,420 @@
+{"t": "my guy falls if i press jump even a tiny bit after leaving the edge, feels unfair", "term": "coyote time"}
+{"t": "my guy cant jump at all after i added the new ledge sprite", "term": null}
+{"t": "every jump goes the same height even if i barely tap the button", "term": "variable jump height"}
+{"t": "can you make the jump a bit higher, like 2 more tiles", "term": null}
+{"t": "if i hit jump right before landing it just gets ignored, it should remember it", "term": "input buffering"}
+{"t": "the jump button does nothing on my controller but works on keyboard", "term": null}
+{"t": "the player keeps sticking to walls when jumping into them", "term": null}
+{"t": "when my sword lands the game should freeze a few frames so it feels heavy", "term": "hitstop"}
+{"t": "the game freezes for like 10 seconds when i open the inventory", "term": null}
+{"t": "the whole window locks up while its crunching numbers, i cant even click cancel", "term": "off the main thread"}
+{"t": "my laptop freezes whenever i open this spreadsheet, is my ram dying", "term": null}
+{"t": "both threads just sit waiting on each other forever and the program hangs", "term": "deadlock"}
+{"t": "how do i freeze the top row in google sheets", "term": null}
+{"t": "if their server never answers our request just hangs there forever", "term": "timeout"}
+{"t": "whats a good timeout value for a stripe api call", "term": null}
+{"t": "cut out all the ums and long pauses from me talking to camera", "term": "jump cut"}
+{"t": "why does my video jump to a black frame at 0:14", "term": null}
+{"t": "theres tons of old functions nothing calls anymore, get rid of them", "term": "dead code"}
+{"t": "delete the second paragraph, its basically dead weight", "term": null}
+{"t": "dont load the images at the bottom of the page until someone scrolls to them", "term": "lazy loading"}
+{"t": "the images on my page are loading sideways for some reason", "term": null}
+{"t": "show grey placeholder boxes while stuff loads instead of the spinning circle", "term": "skeleton screen"}
+{"t": "find me a free skeleton 3d model for a halloween level", "term": null}
+{"t": "the page keeps jumping around as it loads and i end up tapping the wrong button", "term": "layout shift"}
+{"t": "my text jumps to the next page in word and i cant stop it", "term": null}
+{"t": "the nav bar should stay at the top while you scroll down", "term": "sticky header"}
+{"t": "change the header on page 2 to say final draft", "term": null}
+{"t": "new posts should just keep loading as you reach the bottom, no next button", "term": "infinite scroll"}
+{"t": "my scroll wheel goes the wrong direction since the mac update", "term": null}
+{"t": "the table has 4000 rows, break it into pages with next and prev buttons", "term": "pagination"}
+{"t": "how do i number the pages starting from the third page in my thesis", "term": null}
+{"t": "scrolling through our ten thousand row list is super choppy", "term": "virtualization"}
+{"t": "scrolling in chrome is choppy on every website since yesterday", "term": null}
+{"t": "people need to search for any word inside all the uploaded docs, not just titles", "term": "full-text search"}
+{"t": "search my inbox for the flight confirmation from march", "term": null}
+{"t": "search should still find the product even if they misspell it", "term": "fuzzy search"}
+{"t": "is it spelled definately or definitely, i searched and got confused", "term": null}
+{"t": "search should match what people mean, like typing car also finds vehicle and automobile", "term": "semantic search"}
+{"t": "whats the meaning of semantic in this sentence about search engines", "term": null}
+{"t": "the search box fires a request on every keystroke, wait until they stop typing", "term": "debounce"}
+{"t": "the search box disappears when i type more than two letters", "term": null}
+{"t": "as someone types a city it should suggest matches underneath", "term": "autocomplete"}
+{"t": "how do i turn off autocomplete on my iphone keyboard", "term": null}
+{"t": "my fish all overlap each other, they should swim together like a real school", "term": "flocking"}
+{"t": "make a game where you are a bird collecting worms for your babies", "term": null}
+{"t": "enemies hit me out of nowhere, there should be a windup so i can tell its coming", "term": "telegraphing"}
+{"t": "the boss attack animation is playing backwards", "term": null}
+{"t": "i want those visible sun rays coming through the dusty window in my render", "term": "volumetric lighting"}
+{"t": "the light in my room flickers on camera when i film, how do i fix it", "term": null}
+{"t": "make the scene feel like the sun is just about to set, warm and low and orange", "term": "golden hour"}
+{"t": "what time is golden hour in vancouver this saturday", "term": null}
+{"t": "turn the lights in the living room scene from white to red", "term": null}
+{"t": "my face looks totally flat in the render, i want a key, fill and rim setup", "term": "three-point lighting"}
+{"t": "which ring light should i buy for zoom calls under 50 bucks", "term": null}
+{"t": "theres a weird black shadow blob under my character that follows him", "term": null}
+{"t": "make the mountains behind scroll slower than the trees so it feels deep", "term": "parallax"}
+{"t": "whats the parallax method for measuring distance to stars, homework due tmrw", "term": null}
+{"t": "the menu slides start and stop super abruptly, speed it up and slow it down smoothly", "term": "easing"}
+{"t": "the menu slide is too slow, make it 150ms", "term": null}
+{"t": "when the card pops up it should overshoot a little and bounce into place", "term": "spring animation"}
+{"t": "write a cheerful caption for my spring garden photos", "term": null}
+{"t": "the ball should flatten when it hits the ground and stretch while its falling fast", "term": "squash and stretch"}
+{"t": "the ball clips through the floor when its falling fast", "term": null}
+{"t": "the list items all appear at once, have them come in one after another", "term": "stagger"}
+{"t": "the list items are out of order, sort them by date", "term": null}
+{"t": "slow down the whole clip to half speed", "term": null}
+{"t": "zoom in on the dog at second 8", "term": null}
+{"t": "i need to control how often legendary stuff drops compared to common junk", "term": "loot table"}
+{"t": "what loot did the last raid boss drop in wow classic", "term": null}
+{"t": "if someone opens like 50 crates with nothing good they should be guaranteed a rare", "term": "pity timer"}
+{"t": "i pity my roommate, help me write a nice note about his exam", "term": null}
+{"t": "dying near the end sends you all the way back to the start and its brutal", "term": "checkpoint"}
+{"t": "the checkpoint flag sprite looks blurry, redraw it in blue", "term": null}
+{"t": "when you die i want the whole run wiped, items, levels, everything", "term": "permadeath"}
+{"t": "my character dies instantly when the level loads, no idea why", "term": null}
+{"t": "the zombies keep walking into walls instead of going around them to reach me", "term": "pathfinding"}
+{"t": "best hiking path near banff for a beginner", "term": null}
+{"t": "enemies spot me from across the whole map, they should only notice when im fairly close", "term": "aggro range"}
+{"t": "what does aggro mean, my brother keeps saying it", "term": null}
+{"t": "i have a ragdoll cat who wont stop knocking things over, any tips", "term": null}
+{"t": "the enemies fly off into space whenever two of them touch", "term": null}
+{"t": "my sword clearly goes through the slime but it doesnt register as a hit", "term": "hitbox"}
+{"t": "how big should the hitbox be for a 32 pixel character", "term": null}
+{"t": "one spike drains my whole health bar because it hits every single frame", "term": "i-frames"}
+{"t": "export the frames from this clip as pngs", "term": null}
+{"t": "roll the dice for me, two six sided", "term": null}
+{"t": "if you block at exactly the right moment it should deflect and let you counter", "term": "parry"}
+{"t": "my block animation gets stuck if i hold shift", "term": null}
+{"t": "players just spam attack and sprint nonstop, it should tire them out", "term": "stamina"}
+{"t": "how do i build stamina for a 10k run in two months", "term": null}
+{"t": "people use the fireball over and over with no wait, it needs a delay between uses", "term": "cooldown"}
+{"t": "whats a good cooldown routine after leg day", "term": null}
+{"t": "walking back to old towns takes forever, let players warp to places theyve been", "term": "fast travel"}
+{"t": "whats the fastest way to travel from edmonton to calgary tomorrow", "term": null}
+{"t": "the sun should actually set and it gets dark as time passes", "term": "day-night cycle"}
+{"t": "i work night shifts, help me fix my sleep cycle", "term": null}
+{"t": "the camera kills the framerate when i turn it on", "term": null}
+{"t": "brand new players keep getting stomped by veterans in pvp", "term": "matchmaking"}
+{"t": "the match starts before everyone has joined the lobby", "term": null}
+{"t": "people are editing their coin count on their own pc and the game just accepts it", "term": "anti-cheat"}
+{"t": "i got banned by the anti cheat for no reason, write an appeal", "term": null}
+{"t": "our fighting game feels delayed online, it should guess inputs and rewind if wrong", "term": "netcode rollback"}
+{"t": "my wifi is laggy during online matches, should i get ethernet", "term": null}
+{"t": "the camera is locked rigidly to the player, i want it to trail behind softly", "term": "camera lag"}
+{"t": "the camera lags and drops frames when recording 4k on my phone", "term": null}
+{"t": "lock the camera in the blender viewport so i dont move it", "term": null}
+{"t": "which tree is that in the background of my photo", "term": null}
+{"t": "after five minutes theres no reason to keep playing my game", "term": "core loop"}
+{"t": "my for loop never ends and i cant figure out why", "term": null}
+{"t": "nobody reads the tutorial popups, the first level itself should teach the controls", "term": "onboarding level"}
+{"t": "write an onboarding email for our new hire starting monday", "term": null}
+{"t": "levels one to four are a joke and then level five is basically impossible", "term": "difficulty curve"}
+{"t": "make level five a little easier by removing two spikes", "term": null}
+{"t": "the safe route pays the same as the dangerous one so nobody takes chances", "term": "risk and reward"}
+{"t": "whats the risk of putting all my savings in one stock", "term": null}
+{"t": "when i hit an enemy a number should pop up showing how much it did", "term": "damage numbers"}
+{"t": "the damage numbers show negative values after i buy the armor", "term": null}
+{"t": "hitting several times in a row without pausing should give a growing bonus", "term": "combo system"}
+{"t": "whats the best combo at mcdonalds for under 10 dollars", "term": null}
+{"t": "the boss does the same thing the whole fight, he should get meaner as his health drops", "term": "boss phases"}
+{"t": "give the boss a cool name, hes a giant frog king", "term": null}
+{"t": "every enemy is basically the same guy, i want tanky ones, snipers and fast rushers", "term": "enemy variety"}
+{"t": "add a sniper enemy that sits on the clock tower", "term": null}
+{"t": "i want a different dungeon layout built automatically every single run", "term": "procedural generation"}
+{"t": "generate a level map of a castle with a moat for my dnd session", "term": null}
+{"t": "players skip cutscenes, let the ruins and objects lying around tell what happened", "term": "environmental storytelling"}
+{"t": "write a short story about the environment for my grade 9 english class", "term": null}
+{"t": "add a lighthouse on the north cliff with a red door", "term": null}
+{"t": "you should be able to tell where footsteps are coming from just by listening", "term": "spatial audio"}
+{"t": "the audio only plays in my left ear on this video", "term": null}
+{"t": "the background music is way louder than my voice", "term": null}
+{"t": "the health bar shows up behind the background and i cant see it", "term": null}
+{"t": "explosions feel weak, rattle the camera when something big blows up", "term": "screen shake"}
+{"t": "my screen is shaking and flickering on my actual monitor, is it broken", "term": null}
+{"t": "my character keeps snapping back to where he was a second ago on the server", "term": null}
+{"t": "can you play twenty questions with me", "term": null}
+{"t": "on controller its way too hard to keep the crosshair on moving targets, give a gentle nudge", "term": "aim assist"}
+{"t": "change the crosshair to a small green dot", "term": null}
+{"t": "you should be able to dodge out mid swing instead of waiting for the attack to finish", "term": "animation canceling"}
+{"t": "cancel my gym membership, write the email for me", "term": null}
+{"t": "the bright white screen is killing my eyes when i use the app at night", "term": "dark mode"}
+{"t": "my photos came out too dark at night, brighten them", "term": null}
+{"t": "everything on this page is jammed together and needs some room to breathe", "term": "whitespace"}
+{"t": "strip the extra whitespace from these csv values", "term": null}
+{"t": "theres so much empty space, i want to see way more rows on one screen", "term": "information density"}
+{"t": "how much information is too much for one slide about my science fair", "term": null}
+{"t": "every heading button and label screams equally so i dont know where to look first", "term": "visual hierarchy"}
+{"t": "make the title bigger and bold", "term": null}
+{"t": "when a new user has no projects yet they just see a totally blank page", "term": "empty state"}
+{"t": "i opened the pdf and page three is blank, where did my text go", "term": null}
+{"t": "tapping like takes a second to fill the heart, it should change instantly", "term": "optimistic UI"}
+{"t": "be honest, am i being too optimistic about getting this internship", "term": null}
+{"t": "we really cant make the export any quicker, just make the wait feel shorter", "term": "perceived performance"}
+{"t": "the export takes 20 minutes, how do i make it quicker", "term": null}
+{"t": "the app is slow and honestly none of us know which part is the problem", "term": "profiling"}
+{"t": "help me write my dating profile", "term": null}
+{"t": "the dashboard recalculates the same slow report every visit, just remember the result", "term": "caching"}
+{"t": "clear the cache in safari, where is that setting", "term": null}
+{"t": "this function keeps recomputing the exact same result for inputs its already seen", "term": "memoization"}
+{"t": "give me a trick to memorize the periodic table", "term": null}
+{"t": "loading 50 posts fires a separate database query for each author", "term": "n+1 query"}
+{"t": "write a sql query for total sales by month in 2025", "term": null}
+{"t": "finding a customer by email in our huge table takes forever", "term": "database index"}
+{"t": "add an index at the back of my book manuscript", "term": null}
+{"t": "our js bundle is massive so the first visit takes ages to load", "term": "code splitting"}
+{"t": "split this pdf into two files at page 12", "term": null}
+{"t": "i need to know what happens if ten thousand people hit the site at launch", "term": "load testing"}
+{"t": "my page is taking forever to load on the school wifi", "term": null}
+{"t": "one box cant keep up anymore, we need to add more servers behind it", "term": "horizontal scaling"}
+{"t": "how do i scale this image horizontally without squishing the face", "term": null}
+{"t": "users in australia say the site is slow since our server is in virginia", "term": "CDN"}
+{"t": "whats the exchange rate from australian dollars to cdn today", "term": null}
+{"t": "the app has to keep working in the subway with no signal and sync later", "term": "offline-first"}
+{"t": "download this youtube video so i can watch it on the plane", "term": null}
+{"t": "when two people edit the same note one persons changes silently vanish", "term": "conflict resolution"}
+{"t": "how do i handle a conflict with my coworker who keeps taking credit", "term": null}
+{"t": "users sit staring at a spinner while we send all the emails, do that afterwards", "term": "background job"}
+{"t": "whats a good background for my linkedin banner", "term": null}
+{"t": "chat messages should pop up instantly without anyone hitting refresh", "term": "websocket"}
+{"t": "my websocket keeps disconnecting after exactly 60 seconds behind nginx", "term": null}
+{"t": "we keep asking their api if the payment finished, they should just ping us", "term": "webhook"}
+{"t": "what is the discord webhook url for and where do i find it", "term": null}
+{"t": "the message i sent my prof didnt go through, rewrite it shorter", "term": null}
+{"t": "just have the page ask the server every few seconds if theres anything new", "term": "polling"}
+{"t": "make a poll for the group chat about friday dinner", "term": null}
+{"t": "subscribe me to the newsletter and summarize the latest issue", "term": null}
+{"t": "show the answer word by word as it arrives instead of waiting for the whole thing", "term": "streaming"}
+{"t": "which streaming service has the office right now", "term": null}
+{"t": "it charged me twice when i clicked pay twice, that should never be possible", "term": "idempotency"}
+{"t": "i got charged twice by spotify, write them asking for a refund", "term": null}
+{"t": "somebody is hitting our signup endpoint thousands of times a minute", "term": "rate limiting"}
+{"t": "claude says i hit my rate limit, when does it reset", "term": null}
+{"t": "retries hammer the api instantly, wait longer after each failure", "term": "exponential backoff"}
+{"t": "my back hurts after sitting all day, any stretches", "term": null}
+{"t": "the payment provider is obviously down and we keep calling it anyway, stop for a while", "term": "circuit breaker"}
+{"t": "the breaker trips whenever i run the microwave and kettle together", "term": null}
+{"t": "if the recommendations service dies the rest of the store should still work fine", "term": "graceful degradation"}
+{"t": "help me write a graceful resignation letter", "term": null}
+{"t": "the order saved but the inventory update failed, it should be all or nothing", "term": "transaction"}
+{"t": "find the weird transaction on my bank statement from tuesday", "term": null}
+{"t": "i need to restructure the users table without losing anyones data", "term": "migration"}
+{"t": "how do birds know where to fly during migration", "term": null}
+{"t": "if a release breaks things getting back to the old version should be one quick step", "term": "rollback"}
+{"t": "roll back my iphone to the previous ios version", "term": null}
+{"t": "let me switch the new checkout on for a few people and off without redeploying", "term": "feature flag"}
+{"t": "which flag has a red maple leaf in the middle", "term": null}
+{"t": "is it ok to keep a canary in a small apartment", "term": null}
+{"t": "the longer the app stays open the more ram it eats until it crawls", "term": "memory leak"}
+{"t": "i keep forgetting what i studied, is something wrong with my memory", "term": null}
+{"t": "the bug only shows up sometimes depending on which request comes back first", "term": "race condition"}
+{"t": "who won the race yesterday, the f1 one", "term": null}
+{"t": "strings keep sneaking in where numbers should be and we get undefined is not a function", "term": "type safety"}
+{"t": "what font type looks most professional on a resume", "term": null}
+{"t": "one unexpected response and the entire app just crashes", "term": "error handling"}
+{"t": "fix the errors in my french paragraph", "term": null}
+{"t": "someone could paste a script tag into the comment box and attack other visitors", "term": "input sanitization"}
+{"t": "the input field wont let me type an apostrophe in my name", "term": null}
+{"t": "our api key and db password are typed straight into the source file", "term": "secrets management"}
+{"t": "whats the secret to a really fluffy omelette", "term": null}
+{"t": "logged in users can pull other customers invoices if they change the query", "term": "row-level security"}
+{"t": "share this sheet with sam but hide row 4", "term": null}
+{"t": "every service account is full admin even the one that only reads logs", "term": "least privilege"}
+{"t": "i dont have admin rights on my work laptop to install zoom", "term": null}
+{"t": "encrypt this zip with a password before i send it", "term": null}
+{"t": "prod broke last night and we have literally no idea what happened inside it", "term": "observability"}
+{"t": "observe this graph and tell me what the trend is", "term": null}
+{"t": "dont tell me its working, run it and show me the output", "term": "verification"}
+{"t": "can you verify this quote is really from einstein", "term": null}
+{"t": "before touching anything, walk me through what you intend to do", "term": "plan first"}
+{"t": "plan a three day trip to montreal for me and my mom", "term": null}
+{"t": "i only half know what i want so ask me stuff before you begin", "term": "clarifying questions"}
+{"t": "give me ten questions to ask at the end of my interview", "term": null}
+{"t": "say back to me what you think im asking for and what the problem is", "term": "restate"}
+{"t": "restate this thesis sentence so it sounds less repetitive", "term": null}
+{"t": "look back over what you wrote, pick out the weak parts and fix them", "term": "self-critique"}
+{"t": "can you critique my cover letter for the barista job", "term": null}
+{"t": "give me a few totally different takes so i can choose one", "term": "divergent options"}
+{"t": "give me another word for different", "term": null}
+{"t": "check how other people already solved this before you build anything", "term": "prior art"}
+{"t": "who painted this, is it prior to the renaissance", "term": null}
+{"t": "only touch the thing i asked about and leave everything else alone", "term": "scope"}
+{"t": "whats the scope of this biology assignment, the rubric is confusing", "term": null}
+{"t": "that was a one line bug, stop rewriting the whole file", "term": "smallest change"}
+{"t": "make the font one size smaller", "term": null}
+{"t": "draw two parallel lines and label the angles", "term": null}
+{"t": "quit checking in every few minutes and just finish the entire thing", "term": "persistence"}
+{"t": "keep going with the story, what happens to the dragon next", "term": null}
+{"t": "get a second ai to try really hard to poke holes in this", "term": "adversarial review"}
+{"t": "write a bad review of the restaurant but keep it polite", "term": null}
+{"t": "write up where we got to so a fresh chat can pick it up", "term": "handoff"}
+{"t": "draft an email handing off my clients to priya while im on leave", "term": null}
+{"t": "youre just guessing, open the actual files before answering", "term": "context"}
+{"t": "what does this word mean in context", "term": null}
+{"t": "that study doesnt exist, dont invent sources, admit when you dont know", "term": "no fabrication"}
+{"t": "add apa citations for the three links i pasted", "term": null}
+{"t": "no jargon please, explain it like im five", "term": "plain language"}
+{"t": "translate this into plain text without the markdown symbols", "term": null}
+{"t": "whats good and whats bad about each of these choices", "term": "trade-offs"}
+{"t": "should i get the macbook air or the pro for video editing", "term": null}
+{"t": "hack together a rough ugly version first so we can see if its any fun", "term": "prototype"}
+{"t": "print a prototype label that says fragile", "term": null}
+{"t": "this is way too big, whats the bare minimum we can launch with", "term": "MVP"}
+{"t": "who do you think should be mvp this season", "term": null}
+{"t": "this is so mid, go absolutely wild and blow my mind", "term": "ambition"}
+{"t": "write a paragraph about my ambition to become a nurse", "term": null}
+{"t": "boil it down so my boss gets the point in ten seconds", "term": "stakeholder summary"}
+{"t": "summarize chapter four of the great gatsby", "term": null}
+{"t": "stop agreeing with everything i say and tell me when im wrong", "term": "pushback"}
+{"t": "how do i push back the meeting to 3pm politely", "term": null}
+{"t": "ill paste some i like, make more in exactly that style", "term": "few-shot examples"}
+{"t": "give me a few examples of a metaphor", "term": null}
+{"t": "im so lost, go through what happens one step at a time with me", "term": "rubber duck"}
+{"t": "where can i buy a giant rubber duck for the pool", "term": null}
+{"t": "before we do this, what else might it end up breaking down the line", "term": "second-order effects"}
+{"t": "the side effects of this medication, can you list them", "term": null}
+{"t": "ignore how everyone usually does it and work out what actually makes sense", "term": "first principles"}
+{"t": "who was the first principal of my old high school", "term": null}
+{"t": "you keep saying finished when it isnt, lets agree what finished actually means", "term": "definition of done"}
+{"t": "are you done with the slides yet", "term": null}
+{"t": "give every answer back in the identical format so my script can parse it", "term": "structured output"}
+{"t": "format this as a table with name, date and price", "term": null}
+{"t": "make it look like the screenshot im attaching", "term": "reference images"}
+{"t": "remove the person in the background of this image", "term": null}
+{"t": "stop slapping band aids on it and fix why its actually happening", "term": "root cause"}
+{"t": "why do the roots of my basil plant look brown", "term": null}
+{"t": "we fixed this bug three times and it keeps sneaking back", "term": "regression test"}
+{"t": "explain regression to the mean for my stats quiz", "term": null}
+{"t": "read the whole essay from end to end and check the tone", "term": null}
+{"t": "the same test passes then fails then passes with zero code changes", "term": "flaky test"}
+{"t": "my pie crust comes out flaky sometimes and dense other times", "term": null}
+{"t": "whats a property based tax and how is it calculated", "term": null}
+{"t": "what happens with empty names, emojis or negative numbers, handle all that weird stuff", "term": "edge cases"}
+{"t": "the edges of my phone case are turning yellow", "term": null}
+{"t": "strip it down to the tiniest example that still shows the bug", "term": "minimal reproduction"}
+{"t": "strip the design down to something more minimal", "term": null}
+{"t": "bisect this angle using only a compass and ruler", "term": null}
+{"t": "every push should automatically run all our checks before anyone merges", "term": "continuous integration"}
+{"t": "whats the integral of x squared, continuous from 0 to 3", "term": null}
+{"t": "everyone on the team formats code differently, enforce one style automatically", "term": "linter"}
+{"t": "everyone in my group writes differently, make our report sound like one person", "term": null}
+{"t": "clean up this mess of a file but it has to behave exactly the same", "term": "refactor"}
+{"t": "clean up this transcript and remove the timestamps", "term": null}
+{"t": "one enormous file handles the ui, database and payments all together", "term": "separation of concerns"}
+{"t": "i have some concerns about the new schedule, help me word them", "term": null}
+{"t": "the same block of code is copy pasted in like ten places", "term": "DRY"}
+{"t": "my skin is really dry this winter what should i use", "term": null}
+{"t": "i tweak the billing code and somehow the profile page breaks", "term": "decoupling"}
+{"t": "my earbuds keep decoupling from my phone mid call", "term": null}
+{"t": "the price is stored in two places and they never match", "term": "single source of truth"}
+{"t": "is wikipedia a reliable source for my history essay", "term": null}
+{"t": "we have isLoading isDone isError flags and sometimes two are true at once", "term": "state machine"}
+{"t": "which state has the most vending machines", "term": null}
+{"t": "move all these photos into one folder by year", "term": null}
+{"t": "whatever you change, people still on the old version cant break", "term": "backward compatibility"}
+{"t": "is this ram compatible with my old motherboard", "term": null}
+{"t": "get one tiny feature working all the way through before building the rest", "term": "vertical slice"}
+{"t": "slice this vertical video into three square clips", "term": null}
+{"t": "skip the intro and title, throw viewers straight into the action", "term": "cold open"}
+{"t": "my email open rates are cold, suggest a better subject line", "term": null}
+{"t": "make every cut land right on the beat of the song", "term": "beat sync"}
+{"t": "find me the beat of this song in bpm", "term": null}
+{"t": "its just my face talking for three minutes, show other footage over it", "term": "b-roll"}
+{"t": "delete the blurry shots from my camera roll", "term": null}
+{"t": "the end should flow into the start so nobody can tell it restarted", "term": "seamless loop"}
+{"t": "my song keeps looping in spotify, how do i turn that off", "term": null}
+{"t": "whats a j1 visa and can i get one", "term": null}
+{"t": "who won the match last night", "term": null}
+{"t": "which pan is best for searing a steak", "term": null}
+{"t": "the camera should move along beside her as she walks down the street", "term": "tracking shot"}
+{"t": "wheres my package, the tracking number hasnt updated", "term": null}
+{"t": "i need a flu shot, where can i book one", "term": null}
+{"t": "add that shaky feel like someone is actually holding the camera", "term": "handheld camera"}
+{"t": "my handheld footage is super shaky, stabilize it", "term": null}
+{"t": "my typing speed is slow, how do i get faster", "term": null}
+{"t": "the play icon should smoothly turn into the pause icon", "term": "morph"}
+{"t": "morph these two job descriptions into one resume bullet", "term": null}
+{"t": "switching pages flashes white for a second, make it blend smoothly", "term": "view transition"}
+{"t": "the white balance changes between shots, match them", "term": null}
+{"t": "tapping a thumbnail should grow it into the full detail page", "term": "shared element transition"}
+{"t": "the thumbnail for my video needs bigger text", "term": null}
+{"t": "buttons and toggles feel dead, give them little playful reactions on tap and hover", "term": "micro-interactions"}
+{"t": "the toggle for wifi is greyed out on my laptop", "term": null}
+{"t": "make things animate in step with how far youve scrolled down", "term": "scroll-driven animation"}
+{"t": "i cant stop doom scrolling at night, help", "term": null}
+{"t": "if i tap close while its still opening it should reverse right away", "term": "interruptible animation"}
+{"t": "stop interrupting me and let me finish typing", "term": null}
+{"t": "have him crouch back a little before he leaps", "term": "anticipation"}
+{"t": "write a text saying i cant wait to see her friday", "term": null}
+{"t": "her hair and cape should keep swinging a moment after she stops", "term": "follow-through"}
+{"t": "write a follow up email since they never got back to me", "term": null}
+{"t": "theres forty settings on screen at once, show basics and tuck the advanced ones away", "term": "progressive disclosure"}
+{"t": "do i have to disclose a speeding ticket on this form", "term": null}
+{"t": "let me hit a shortcut and type to jump anywhere or run any action", "term": "command palette"}
+{"t": "suggest a color palette for a bakery logo", "term": null}
+{"t": "nobody can tell which things on this screen are clickable", "term": "affordance"}
+{"t": "can i afford a 1400 rent on 3200 a month", "term": null}
+{"t": "the little icons are nearly impossible to hit with my thumb", "term": "touch target"}
+{"t": "whats the target audience for this flyer", "term": null}
+{"t": "dont let people make the mistake in the first place instead of scolding them afterwards", "term": "error prevention"}
+{"t": "how can i prevent my windows from fogging up", "term": null}
+{"t": "tell them the email is wrong while they type it, not after hitting submit", "term": "inline validation"}
+{"t": "my feelings feel invalid lately and i dont know why", "term": null}
+{"t": "instead of an are you sure popup just let people take it back", "term": "undo"}
+{"t": "how do i undo sending an email in outlook", "term": null}
+{"t": "users deep in folders need to see the path and climb back up", "term": "breadcrumbs"}
+{"t": "how long should i toast breadcrumbs for mac and cheese", "term": null}
+{"t": "after saving, flash a small message in the corner that goes away by itself", "term": "toast"}
+{"t": "is burnt toast actually bad for you", "term": null}
+{"t": "that popup blocks the whole screen and its driving people nuts", "term": "modal"}
+{"t": "whats the modal value in this set of test scores", "term": null}
+{"t": "hovering an icon should tell you what it does", "term": "tooltip"}
+{"t": "whats a good tip for the pizza delivery guy", "term": null}
+{"t": "let me grab the cards with my mouse and move them into a new order", "term": "drag and drop"}
+{"t": "the file wont upload when i drag it into gmail", "term": null}
+{"t": "on mobile the filters should slide up as a panel from the bottom", "term": "bottom sheet"}
+{"t": "add a totals row at the bottom of the sheet", "term": null}
+{"t": "looks great on my laptop and completely broken on phones", "term": "responsive layout"}
+{"t": "my professor isnt responsive, draft a polite nudge", "term": null}
+{"t": "we have the same blues and spacing values hardcoded everywhere, all slightly off", "term": "design tokens"}
+{"t": "how many tokens is this essay roughly", "term": null}
+{"t": "the play triangle is mathematically centered but still looks off to one side", "term": "optical alignment"}
+{"t": "align the text in my table to the right", "term": null}
+{"t": "we somehow have like nine random font sizes across the app", "term": "type scale"}
+{"t": "how do i calibrate my kitchen scale", "term": null}
+{"t": "the paragraphs stretch across the whole monitor and are tiring to read", "term": "line length"}
+{"t": "keep each line of the poem under eight syllables", "term": null}
+{"t": "make a figure showing rainfall by month from this table", "term": null}
+{"t": "that pale grey text on white is really hard to read", "term": "contrast ratio"}
+{"t": "compare and contrast these two poems", "term": null}
+{"t": "give me a bento box lunch idea for my kid", "term": null}
+{"t": "the top of our landing page says nothing about what we actually do", "term": "hero section"}
+{"t": "who is the hero in beowulf", "term": null}
+{"t": "people finish reading the page and have no idea what to click next", "term": "call to action"}
+{"t": "call the dentist and move my appointment", "term": null}
+{"t": "nothing on our site shows that real companies actually use us", "term": "social proof"}
+{"t": "write a proof that root two is irrational", "term": null}
+{"t": "our link labels are so vague people cant guess whats behind them", "term": "information scent"}
+{"t": "recommend a unisex scent for a birthday gift", "term": null}
+{"t": "nobody can find anything because the menus and sections are organized so weirdly", "term": "information architecture"}
+{"t": "what gpa do i need for architecture school", "term": null}
+{"t": "we hid the cancel button to trap people and i want that gone", "term": "dark pattern"}
+{"t": "i need a sewing pattern for dark denim shorts", "term": null}
+{"t": "the upload speed is fixed, just make waiting feel less painful", "term": "perceived performance"}
+{"t": "how did my team perceive my performance review, read this feedback", "term": null}
+{"t": "a blind user told us she cant use the app at all with voiceover", "term": "screen reader support"}
+{"t": "my kindle screen is frozen on one page", "term": null}
+{"t": "you should be able to do every single thing without ever touching a mouse", "term": "keyboard navigation"}
+{"t": "some keys on my keyboard stopped working after i spilled coffee", "term": null}
+{"t": "when i tab through the form i cant tell which field im on", "term": "focus state"}
+{"t": "i cant focus on studying, make me a schedule", "term": null}
+{"t": "how do i clean cloudy drinking glasses", "term": null}
+{"t": "what skin care routine should i try", "term": null}
+{"t": "give me brutal honest feedback on my haircut", "term": null}
+{"t": "how much does masonry repair cost for a chimney", "term": null}
+{"t": "it looks like every other ai generated site out there, pick a real visual identity first", "term": "art direction"}
+{"t": "which direction should the art face on my wall", "term": null}
+{"t": "why does the page freeze when i click the blue button", "term": null}
+{"t": "the loading screen art looks boring can you redo it", "term": null}
+{"t": "my birds fly straight through the trees in level two", "term": null}
+{"t": "can you search the web for cheap flights to tokyo in april", "term": null}

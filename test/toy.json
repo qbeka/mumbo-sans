@@ -1,0 +1,3 @@
+{"T":5,"passes":[8,7,6,5],"blockers":["also","plus"],
+"terms":[{"term":"coyote time","say":"Add coyote time."},{"term":"hitstop","say":"Add hitstop."},{"term":"restate","say":"Restate my goals and the problem in your own words."}],
+"words":{"jump":[[0,2]],"ledge":[[0,3]],"edge":[[0,3]],"still":[[0,1]],"freeze":[[1,3]],"hit":[[1,2],[0,1]],"heavy":[[1,2]],"frames":[[1,2]],"make":[[2,1]],"sense":[[2,4]]}}

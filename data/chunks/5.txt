@@ -1,0 +1,36 @@
+least privilege | everything has admin access to everything
+encryption at rest | if someone steals the database they can read it all
+observability | when it breaks in production we have no clue what happened
+structured logging | the logs are a mess and I can't search them
+profiling | it's slow and nobody knows which part
+load testing | what happens when ten thousand people show up at once
+horizontal scaling | one server can't handle it, add more of them
+CDN | slow for people in other countries far away from the server
+offline-first | should still work with no internet and sync later
+conflict resolution | two people edit the same thing at the same time and one gets overwritten
+regression test | this bug keeps coming back after we fix it
+end-to-end test | a robot clicks through the whole app like a real user
+property-based test | throw thousands of random inputs at it to find what breaks
+edge cases | weird stuff like empty names, emojis or negative numbers
+flaky test | tests pass sometimes and fail sometimes with no changes
+root cause | you keep patching over it instead of fixing the actual reason
+minimal reproduction | find the smallest thing that still shows the bug
+bisect | it worked last week, find which change broke it
+continuous integration | check everything automatically each time someone pushes
+linter | everybody writes code in a different style, make it consistent automatically
+refactor | clean the code up but it must still do exactly the same
+monorepo | all our projects are in different places, put them in one
+vertical slice | get one tiny thing working all the way through before the rest
+backward compatibility | don't break it for people on the old version
+deadlock | two things wait for each other forever and it freezes
+off the main thread | the whole screen freezes while it's thinking
+virtualization | a list with ten thousand rows makes scrolling laggy
+streaming | show the words as they come in rather than waiting for all of it
+full-text search | search inside all the documents and find words anywhere
+fuzzy search | should find it even when I spell it wrong
+semantic search | find by meaning, not the exact words
+soft delete | deleted stuff should be hidden and recoverable, not actually gone
+audit log | see who changed what and when
+single sign-on | people log in with their work account
+magic link | no password, just email me a link to get in
+webhook retry | messages get lost when the other side is down

@@ -1,0 +1,420 @@
+{"t": "customers got billed twice because they mashed the pay button, that cant happen", "term": "idempotency"}
+{"t": "it charged order 4412 twice, can you refund the second one", "term": null}
+{"t": "if stripe sends the same event again we create a second invoice, running it twice should be harmless", "term": "idempotency"}
+{"t": "why does the pay button submit twice on safari only", "term": null}
+{"t": "the whole dashboard freezes while it crunches the csv, ui thread is stuck doing it", "term": "off the main thread"}
+{"t": "the whole dashboard froze after the last deploy, whats in the logs", "term": null}
+{"t": "two workers each hold a lock the other one wants and both just sit there forever", "term": "deadlock"}
+{"t": "postgres says deadlock detected on the inventory table, show me the two queries", "term": null}
+{"t": "the job hangs forever when the vendor api never answers us", "term": "timeout"}
+{"t": "bump the gateway timeout to 60s in nginx.conf", "term": null}
+{"t": "the freeze only happens sometimes depending on whether auth or config loads first", "term": "race condition"}
+{"t": "the freeze happens every time i open settings, fix it", "term": null}
+{"t": "search misses results when people mistype a product name by a letter or two", "term": "fuzzy search"}
+{"t": "search is returning archived products, filter those out", "term": null}
+{"t": "users type couch and want sofa to show up too, match on what they mean", "term": "semantic search"}
+{"t": "semantic search results are bad since we swapped the embedding model", "term": null}
+{"t": "people need to find a word anywhere inside any uploaded doc, not just the titles", "term": "full-text search"}
+{"t": "the full text search index is 40gb now, can we shrink it", "term": null}
+{"t": "the search box hits the api on every keystroke, make it wait till they stop typing", "term": "debounce"}
+{"t": "the debounce on the search box is 800ms which feels sluggish, make it 250", "term": null}
+{"t": "looking up a user by email scans the whole table and takes ages", "term": "database index"}
+{"t": "drop the unused index on orders.created_at", "term": null}
+{"t": "the orders page runs one query for the list then one more per order for the customer", "term": "n+1 query"}
+{"t": "the orders page shows the wrong customer name on some rows", "term": null}
+{"t": "we recompute the exact same monthly report from scratch every time someone opens it, save the answer", "term": "caching"}
+{"t": "the cache is serving stale prices after an update, invalidate it properly", "term": null}
+{"t": "this pure selector reruns the same heavy math on every render with identical inputs", "term": "memoization"}
+{"t": "the useMemo here has a missing dependency, add it", "term": null}
+{"t": "all the images at the bottom of the page download immediately even if nobody scrolls there", "term": "lazy loading"}
+{"t": "lazy loaded images never appear in the print view", "term": null}
+{"t": "main bundle is 4mb of js and first paint takes forever because of it", "term": "code splitting"}
+{"t": "split utils.ts into dates.ts and money.ts", "term": null}
+{"t": "grey boxes shaped like the content would be nicer than that spinner while it loads", "term": "skeleton screen"}
+{"t": "the loading spinner never goes away on the billing page", "term": null}
+{"t": "stuff jumps down when the banner loads in and i end up clicking the wrong link", "term": "layout shift"}
+{"t": "the page jumps to the top whenever i close the dialog", "term": null}
+{"t": "heart icon should fill the instant i tap it instead of waiting for the server to answer", "term": "optimistic UI"}
+{"t": "the like count is off by one after you unlike, check the reducer", "term": null}
+{"t": "the table with 20k rows stutters like crazy when you scroll it", "term": "virtualization"}
+{"t": "the table loses its scroll position when you go back to it", "term": null}
+{"t": "we cant make the export any faster but it should at least feel quicker to the user", "term": "perceived performance"}
+{"t": "the export got way slower since tuesday, why", "term": null}
+{"t": "nobody knows which part of the pipeline is eating the time, measure before we touch anything", "term": "profiling"}
+{"t": "the pipeline is slow, can you move it to polars", "term": null}
+{"t": "i want to know if checkout survives black friday levels of traffic before black friday", "term": "load testing"}
+{"t": "run the load test script in scripts/k6 against staging", "term": null}
+{"t": "one box cant keep up anymore, we need to run more copies behind the balancer", "term": "horizontal scaling"}
+{"t": "add two more replicas to the staging deployment yaml", "term": null}
+{"t": "users in australia wait forever for our images since the server is in virginia", "term": "CDN"}
+{"t": "purge the cdn cache for the new logo", "term": null}
+{"t": "signup makes people sit there while we send the welcome email, do that afterwards", "term": "background job"}
+{"t": "the background job for welcome emails is failing with a smtp auth error", "term": null}
+{"t": "we ask their api every 5 seconds if the render is done, they should just call us when it is", "term": "webhook"}
+{"t": "their webhook signature check is failing since they rotated the key", "term": null}
+{"t": "when their server is down the events we send just vanish", "term": "webhook retry"}
+{"t": "the webhook handler returns 500 on the refund event", "term": null}
+{"t": "chat messages should pop up right away without anyone refreshing the page", "term": "websocket"}
+{"t": "the websocket disconnects after exactly 60 seconds behind the load balancer", "term": null}
+{"t": "just have the page check every few seconds whether the import finished, nothing fancy", "term": "polling"}
+{"t": "stop the polling when the tab is hidden, its at useJobStatus line 40", "term": null}
+{"t": "when an order ships billing, email and analytics all need to know and orders shouldnt call each one", "term": "pub/sub"}
+{"t": "pubsub subscription backlog is at 2 million, drain it", "term": null}
+{"t": "if the recommendations service dies the product page should still load without that box", "term": "graceful degradation"}
+{"t": "if the recommendations service dies page the on call person", "term": null}
+{"t": "stop hammering the shipping api once its obviously down and give it a breather", "term": "circuit breaker"}
+{"t": "the shipping api is down again, is it us or them", "term": null}
+{"t": "retries fire instantly in a tight loop and make the outage worse, space them out more each time", "term": "exponential backoff"}
+{"t": "set max retries to 3 in the client config", "term": null}
+{"t": "one guy is calling our endpoint 500 times a second, cap how much anyone can send", "term": "rate limiting"}
+{"t": "we're getting rate limited by github in the sync script, use the token from env", "term": null}
+{"t": "if creating the invoice fails halfway we end up with an order but no invoice, all or nothing please", "term": "transaction"}
+{"t": "the transaction history page shows amounts in the wrong currency", "term": null}
+{"t": "rename the column without losing any of the data thats already in there", "term": "migration"}
+{"t": "migration 0042 failed on prod, the column already exists", "term": null}
+{"t": "i want to switch the new checkout on for like five users and kill it without a redeploy", "term": "feature flag"}
+{"t": "remove the new_checkout feature flag now that its at 100 percent", "term": null}
+{"t": "send the new api to 1 percent of traffic first and watch if errors spike", "term": "canary release"}
+{"t": "the canary is throwing 502s, check what changed", "term": null}
+{"t": "when a deploy goes bad it takes us an hour to get the old one back, needs to be one click", "term": "rollback"}
+{"t": "roll back to v2.3.1 right now", "term": null}
+{"t": "mobile apps from last year still call the old response shape, dont break them", "term": "backward compatibility"}
+{"t": "is python 3.8 still supported by this library", "term": null}
+{"t": "this login bug has come back three times now, make sure it cant sneak in again", "term": "regression test"}
+{"t": "add a test for parse_date with a leap day", "term": null}
+{"t": "have a bot go through signup, add to cart and pay in a real browser like a customer would", "term": "end-to-end test"}
+{"t": "the e2e suite takes 40 minutes, run only smoke tests on prs", "term": null}
+{"t": "generate thousands of random inputs for the parser and see what makes it blow up", "term": "property-based test"}
+{"t": "generate 1000 fake users for the seed script", "term": null}
+{"t": "what about empty strings, emoji names, negative quantities, we never checked any of that", "term": "edge cases"}
+{"t": "names with emoji show up as question marks in the pdf", "term": null}
+{"t": "the same test goes green then red on identical code and i just keep rerunning it", "term": "flaky test"}
+{"t": "test_refund_flow fails with expected 200 got 403", "term": null}
+{"t": "you keep adding try excepts around it, go find out why its actually happening", "term": "root cause"}
+{"t": "whats the root cause of the sev2 on friday, write it up from the logs", "term": null}
+{"t": "boil this crash down to the tiniest script that still triggers it", "term": "minimal reproduction"}
+{"t": "reproduce the crash from ticket 881 on your machine", "term": null}
+{"t": "this worked on monday and doesnt now, find which commit did it", "term": "bisect"}
+{"t": "this worked on monday, did someone change the env vars", "term": null}
+{"t": "tests only run when someone remembers to, make every push run them automatically", "term": "continuous integration"}
+{"t": "the ci is red on main because of a node version mismatch", "term": null}
+{"t": "half the team uses tabs and half spaces and it keeps drifting, enforce it automatically", "term": "linter"}
+{"t": "fix the 14 eslint warnings in checkout.tsx", "term": null}
+{"t": "tidy up this mess of a module but it has to behave exactly like before", "term": "refactor"}
+{"t": "refactor this to use async await and add a retry while youre in there", "term": null}
+{"t": "the same validation logic is pasted into six handlers", "term": "DRY"}
+{"t": "two handlers validate zip codes differently, which one is right", "term": null}
+{"t": "half this folder is old stuff nothing imports anymore, get rid of it", "term": "dead code"}
+{"t": "delete the legacy_users table from the schema", "term": null}
+{"t": "i touched the email code and somehow reports broke, they shouldnt be tied together", "term": "decoupling"}
+{"t": "reports broke after the email change, fix the import", "term": null}
+{"t": "this one file does routing, sql, html and business rules all at once", "term": "separation of concerns"}
+{"t": "this one file is 3000 lines and the ide lags, is that normal", "term": null}
+{"t": "prices are defined in the db and again in the frontend and they disagree", "term": "single source of truth"}
+{"t": "the price in the email says $12 but it should say $15", "term": null}
+{"t": "isLoading isDone and isError are all true at once somehow, too many booleans", "term": "state machine"}
+{"t": "isLoading stays true when the request is cancelled", "term": null}
+{"t": "keep getting undefined is not a function because anything can be anything, catch wrong types before runtime", "term": "type safety"}
+{"t": "getting undefined is not a function at cart.js:88", "term": null}
+{"t": "one bad response from the api takes down the entire app, catch failures and recover", "term": "error handling"}
+{"t": "the error message has a typo, says recieved", "term": null}
+{"t": "what stops someone typing sql into the search field and dropping our tables", "term": "input sanitization"}
+{"t": "trim whitespace from the email field before saving", "term": null}
+{"t": "the stripe key is hardcoded right in the repo, get it out of there", "term": "secrets management"}
+{"t": "rotate the stripe key and update it in vercel", "term": null}
+{"t": "tenant a can read tenant b's rows if they just change the id in the request", "term": "row-level security"}
+{"t": "the row level security policy on invoices is blocking our own admin export", "term": null}
+{"t": "every service connects to the database as superuser, give each only what it needs", "term": "least privilege"}
+{"t": "give priya admin access on the staging project", "term": null}
+{"t": "if someone walks off with a copy of the db they shouldnt be able to read any of it", "term": "encryption at rest"}
+{"t": "the backup decrypt step fails with bad key", "term": null}
+{"t": "prod broke last night and we had zero idea what happened or where", "term": "observability"}
+{"t": "prod broke last night, check sentry for the trace", "term": null}
+{"t": "our logs are random print statements you cant filter or search by request id", "term": "structured logging"}
+{"t": "turn the log level down to warn, its way too noisy", "term": null}
+{"t": "we need to know who edited each record and when, legal is asking", "term": "audit log"}
+{"t": "who changed the pricing config last week", "term": null}
+{"t": "deleting a project should just hide it so we can bring it back if they panic", "term": "soft delete"}
+{"t": "hard delete everything for user 2291, its a gdpr request", "term": null}
+{"t": "enterprise customers want to log in with their company google or okta account", "term": "single sign-on"}
+{"t": "sso users are getting a redirect loop since the cert update", "term": null}
+{"t": "ditch passwords, just email people a link that signs them in", "term": "magic link"}
+{"t": "the magic link emails are landing in spam", "term": null}
+{"t": "two people edit the same note offline and whoever syncs last silently wipes the other", "term": "conflict resolution"}
+{"t": "there are merge conflicts in package-lock.json, resolve them", "term": null}
+{"t": "field techs have no signal in basements, the app has to work anyway and sync after", "term": "offline-first"}
+{"t": "the service worker is caching an old build, bump the version", "term": null}
+{"t": "tokens should show up as the model writes them instead of one blob after 20 seconds", "term": "streaming"}
+{"t": "the streaming response cuts off the last few words", "term": null}
+{"t": "the list just dumps 5000 results, give it pages with next and prev", "term": "pagination"}
+{"t": "pagination skips a record between page 2 and 3", "term": null}
+{"t": "feed should keep loading more as they reach the bottom, lose the page buttons", "term": "infinite scroll"}
+{"t": "infinite scroll fires twice and duplicates posts", "term": null}
+{"t": "suggest matching city names while theyre still typing", "term": "autocomplete"}
+{"t": "autocomplete dropdown is hidden behind the map", "term": null}
+{"t": "power users want to hit cmd k and jump anywhere or run any action", "term": "command palette"}
+{"t": "add an export to pdf action to the command palette", "term": null}
+{"t": "people submit the whole form then find out the email was wrong, tell them as they type", "term": "inline validation"}
+{"t": "the validation rejects emails with a plus sign", "term": null}
+{"t": "dont let them even pick an end date before the start date instead of erroring after", "term": "error prevention"}
+{"t": "booking api accepts end dates before start dates, return a 422", "term": null}
+{"t": "replace the annoying are you sure popup with a way to take it back after", "term": "undo"}
+{"t": "undo in the editor reverts two steps instead of one", "term": null}
+{"t": "new accounts land on a totally blank screen with no hint what to do", "term": "empty state"}
+{"t": "new accounts get a blank screen, console shows a 401", "term": null}
+{"t": "header should stay pinned at the top while you scroll the long table", "term": "sticky header"}
+{"t": "the sticky header covers the first row on mobile", "term": null}
+{"t": "devs on the team dont have mice, everything has to be doable from the keyboard", "term": "keyboard navigation"}
+{"t": "the keyboard covers the input on ios", "term": null}
+{"t": "tabbing through the form i cant tell which field im on", "term": "focus state"}
+{"t": "the focus ring is blue, make it our brand green", "term": null}
+{"t": "a blind user says voiceover reads nothing useful on our app, it needs to work for them", "term": "screen reader support"}
+{"t": "take a screen recording of the bug and attach it to the pr", "term": null}
+{"t": "the grey on grey helper text is basically unreadable", "term": "contrast ratio"}
+{"t": "change the helper text to say passwords need 8 characters", "term": null}
+{"t": "it looks fine on desktop but everything overflows on a phone", "term": "responsive layout"}
+{"t": "the api is really unresponsive on phones today", "term": null}
+{"t": "the white admin panel is blinding at 2am, give us a dark theme", "term": "dark mode"}
+{"t": "dark mode toggle doesnt persist after reload", "term": null}
+{"t": "same blue is typed as five slightly different hex codes all over the css", "term": "design tokens"}
+{"t": "the design tokens build step errors on the new json file", "term": null}
+{"t": "revenue numbers jiggle every time they update because the digits are different widths", "term": "tabular figures"}
+{"t": "revenue numbers are off by a factor of 100, cents vs dollars", "term": null}
+{"t": "ppl on phones keep missing the tiny x with their thumb", "term": "touch target"}
+{"t": "the tiny x doesnt close the drawer on android", "term": null}
+{"t": "the settings screen dumps forty options at you, show basics and tuck the rest away", "term": "progressive disclosure"}
+{"t": "add the new retention option to the settings screen", "term": null}
+{"t": "we can only see four rows without scrolling, ops wants way more on screen", "term": "information density"}
+{"t": "only four rows come back from the endpoint, there should be hundreds", "term": null}
+{"t": "everything on the dashboard shouts the same amount, i dont know where to look", "term": "visual hierarchy"}
+{"t": "the dashboard chart has no axis labels, add them", "term": null}
+{"t": "users dont realise those cards are clickable at all", "term": "affordance"}
+{"t": "clicking the cards does nothing in firefox", "term": null}
+{"t": "page is blank for a sec between routes then flashes in, blend the two pages", "term": "view transition"}
+{"t": "page is blank after routing to /reports, what broke", "term": null}
+{"t": "i cant follow this race condition, walk me through step by step what happens", "term": "rubber duck"}
+{"t": "talk to the dba before we touch the replication settings", "term": null}
+{"t": "before writing any code tell me how youre going to approach it", "term": "plan first"}
+{"t": "whats the plan for upgrading to postgres 17", "term": null}
+{"t": "you say the migration works but did you actually run it, show me output", "term": "verification"}
+{"t": "verify the jwt on the server not just in the client", "term": null}
+{"t": "dont just change stuff, open the files and see how it works before answering", "term": "context"}
+{"t": "read the csv and tell me how many rows have null emails", "term": null}
+{"t": "if youre not sure that config option exists say so, stop inventing flags", "term": "no fabrication"}
+{"t": "that flag doesnt exist in our version, use --force instead", "term": null}
+{"t": "i asked about the date bug only, leave the rest of the files alone", "term": "scope"}
+{"t": "the date scope on the report query is wrong, it includes next month", "term": null}
+{"t": "you rewrote the whole module for a typo, just change what needs changing", "term": "smallest change"}
+{"t": "change the font size on the invoice footer to 10", "term": null}
+{"t": "dont stop to ask me after each file, work through all 60 until theyre all converted", "term": "persistence"}
+{"t": "the session keeps timing out and logging me out, make it persist", "term": null}
+{"t": "write up where we are so tomorrows session can pick this up cold", "term": "handoff"}
+{"t": "write up the api docs for the payments endpoints", "term": null}
+{"t": "get a second model to try and tear this auth design apart", "term": "adversarial review"}
+{"t": "can you review pr 214 before i merge", "term": null}
+{"t": "i know i want some kind of reporting thing but not what, quiz me on it first", "term": "clarifying questions"}
+{"t": "ask me before you run anything against the prod db", "term": null}
+{"t": "split this up and have several agents chew through the folders at once", "term": "parallel agents"}
+{"t": "run the tests in parallel with -n 4", "term": null}
+{"t": "we never agreed what finished means for this ticket, pin that down before you start", "term": "definition of done"}
+{"t": "mark ticket PAY-231 as done in the tracker", "term": null}
+{"t": "say back to me what you think im asking, i may have explained it badly", "term": "restate"}
+{"t": "rename the function back to what i had before", "term": null}
+{"t": "dont agree with me just because i said it, tell me when my schema idea is bad", "term": "pushback"}
+{"t": "git push got rejected, non fast forward", "term": null}
+{"t": "ok now look at your own diff like you hate it and fix whats weak", "term": "self-critique"}
+{"t": "look at the diff on main and summarize the changes", "term": null}
+{"t": "explain the oauth flow like i just started yesterday, no acronyms", "term": "plain language"}
+{"t": "explain why this regex matches trailing spaces", "term": null}
+{"t": "redis or rabbitmq, give me the good and bad of each", "term": "trade-offs"}
+{"t": "use redis for the queue, rabbitmq is overkill", "term": null}
+{"t": "my director has ten seconds, boil the postmortem down for her", "term": "stakeholder summary"}
+{"t": "send the postmortem doc to my director", "term": null}
+{"t": "this plan is huge, whats the smallest version we could actually ship to users", "term": "MVP"}
+{"t": "ship the small fix to users today", "term": null}
+{"t": "hack together a rough throwaway version so we know if the idea even works", "term": "prototype"}
+{"t": "the prototype branch has secrets in it, scrub the history", "term": null}
+{"t": "how have other teams already solved multi region writes, look before we invent something", "term": "prior art"}
+{"t": "what did we do last time the disk filled up", "term": null}
+{"t": "if we change this enum what else downstream could blow up later", "term": "second-order effects"}
+{"t": "add a cancelled value to the status enum", "term": null}
+{"t": "forget how orms usually do it, what does this app actually need", "term": "first principles"}
+{"t": "the orm is generating a weird left join here", "term": null}
+{"t": "give me three really different schema designs to choose between", "term": "divergent options"}
+{"t": "give me three sample rows from the orders table", "term": null}
+{"t": "return it in the exact same json shape every time so my script can parse it", "term": "structured output"}
+{"t": "the script cant parse the json because of a trailing comma", "term": null}
+{"t": "heres two commit messages i like, write the rest just like these", "term": "few-shot examples"}
+{"t": "heres the stack trace from the examples folder, thoughts", "term": null}
+{"t": "the birds in the loading animation flash white, swap the gif", "term": null}
+{"t": "the flock service in our repo wont start, port 5000 is taken", "term": null}
+{"t": "flock() on the cron lockfile isnt releasing after a crash", "term": null}
+{"t": "jump to the definition of handleSubmit for me", "term": null}
+{"t": "the ids jump from 1001 to 2000 after restart, is that a problem", "term": null}
+{"t": "latency jumps at midnight every night", "term": null}
+{"t": "freeze the dependencies into requirements.txt", "term": null}
+{"t": "we're in a code freeze until monday so just open a draft pr", "term": null}
+{"t": "slow query log is filling the disk, rotate it", "term": null}
+{"t": "why is it so slow today", "term": null}
+{"t": "the page is broken again", "term": null}
+{"t": "pager went off at 3am for the search cluster", "term": null}
+{"t": "the landing page needs our new pricing table with three tiers", "term": null}
+{"t": "light theme logo is missing from the public folder", "term": null}
+{"t": "loading the yaml config throws a parse error on line 12", "term": null}
+{"t": "dont share the session token in the url when you paste logs", "term": null}
+{"t": "share button on the report should copy a link to the clipboard", "term": null}
+{"t": "the share drive is full, clean up old exports", "term": null}
+{"t": "add a column for last login to the users table", "term": null}
+{"t": "build me a little cli that syncs our s3 bucket to local", "term": null}
+{"t": "make the chart look nicer", "term": null}
+{"t": "its ugly, redo it", "term": null}
+{"t": "fix it pls its still broken", "term": null}
+{"t": "ok thanks that worked, commit it", "term": null}
+{"t": "lgtm merge when green", "term": null}
+{"t": "hey are you still there", "term": null}
+{"t": "can you check the logs and also update the readme", "term": null}
+{"t": "add dark mode and also fix the login redirect", "term": null}
+{"t": "the webhook is slow and the tests are failing", "term": null}
+{"t": "whats the difference between a left join and inner join", "term": null}
+{"t": "how many files changed since yesterday", "term": null}
+{"t": "deploy the staging branch to the preview env", "term": null}
+{"t": "the nightly etl wrote nulls into the region column", "term": null}
+{"t": "numbers in the finance export dont match the dashboard", "term": null}
+{"t": "the queue consumer crashed with out of memory, restart it", "term": null}
+{"t": "memory on the api pod climbs all day until it gets killed, something isnt being freed", "term": "memory leak"}
+{"t": "logs are not showing up in datadog since the agent upgrade", "term": null}
+{"t": "connection pool exhausted errors on the reporting service", "term": null}
+{"t": "use connection string from .env.staging not the prod one", "term": null}
+{"t": "rename getUsr to getUser everywhere", "term": null}
+{"t": "bump react to 19 and see what breaks", "term": null}
+{"t": "the docker build fails copying the lockfile", "term": null}
+{"t": "write a sql query for revenue by week for q3", "term": null}
+{"t": "the dataframe merge is duplicating rows, check the join keys", "term": null}
+{"t": "my notebook kernel dies when i load the parquet file", "term": null}
+{"t": "schedule the backfill for sunday night", "term": null}
+{"t": "players swear they pressed jump right as they ran off the ledge and fell anyway", "term": "coyote time"}
+{"t": "jump stopped working after i moved the player controller to fixedupdate", "term": null}
+{"t": "if you hit jump a hair before landing it just gets ignored, should still fire on touchdown", "term": "input buffering"}
+{"t": "jump fires twice when you press space once", "term": null}
+{"t": "tapping the button should hop and holding it should jump higher, right now every jump is identical", "term": "variable jump height"}
+{"t": "make the jump height 4.5 instead of 3", "term": null}
+{"t": "let the player kick off walls to climb higher up the shaft", "term": "wall jump"}
+{"t": "the player sticks to walls when jumping into them", "term": null}
+{"t": "big hits feel weightless, stop the game for a few frames when they connect", "term": "hitstop"}
+{"t": "the game freezes for two seconds when the first enemy spawns", "term": null}
+{"t": "enemies should get shoved backwards when the sword connects", "term": "knockback"}
+{"t": "knockback sends the boss through the floor, cap it at 5", "term": null}
+{"t": "getting hit once by the spikes drains all health because damage ticks every frame, give a grace window", "term": "i-frames"}
+{"t": "dodge roll animation plays backwards when facing left", "term": null}
+{"t": "attacks come out of nowhere, enemies should visibly wind up first", "term": "telegraphing"}
+{"t": "the windup sound is missing on the ogre attack", "term": null}
+{"t": "my sword clearly touched it and nothing registered, the collision shapes are way off", "term": "hitbox"}
+{"t": "show the hitboxes when i press f3", "term": null}
+{"t": "birds in the sky should move as a flock without overlapping each other", "term": "flocking"}
+{"t": "the bird enemy drops the wrong item", "term": null}
+{"t": "enemies keep walking into the fence and getting stuck instead of going around", "term": "pathfinding"}
+{"t": "log the pathfinding grid to a file so i can inspect it", "term": null}
+{"t": "enemies spot you from across the whole map, they should only notice when youre close", "term": "aggro range"}
+{"t": "set the archers detection radius to 12", "term": null}
+{"t": "dying at the boss sends you back to level one and testers are furious, save progress midway", "term": "checkpoint"}
+{"t": "the checkpoint flag sprite is upside down", "term": null}
+{"t": "players drop 200 pulls without a legendary and quit, guarantee one eventually", "term": "pity timer"}
+{"t": "the pity counter resets when you rejoin, thats a bug in the save code", "term": null}
+{"t": "i need to control how often commons versus rares drop from chests", "term": "loot table"}
+{"t": "chests drop nothing on the second floor", "term": null}
+{"t": "every run has the same map, build a new one automatically each time", "term": "procedural generation"}
+{"t": "the procedural generator crashes when seed is zero", "term": null}
+{"t": "the third level goes from trivial to brutal with nothing in between", "term": "difficulty curve"}
+{"t": "rename hard mode to nightmare in the menu", "term": null}
+{"t": "whoever is in last has no chance, give trailing racers a hidden boost", "term": "rubber banding"}
+{"t": "players rubber band back a few studs every time they move", "term": null}
+{"t": "controller players cant hit anything, help the reticle stick a little", "term": "aim assist"}
+{"t": "the crosshair is off center on ultrawide monitors", "term": null}
+{"t": "rookies keep getting dumped into lobbies with veterans", "term": "matchmaking"}
+{"t": "matchmaking is stuck at searching and never finds a lobby", "term": null}
+{"t": "someone is editing their coin count in memory and the server just believes it", "term": "anti-cheat"}
+{"t": "ban user 5512 for cheating", "term": null}
+{"t": "online fights feel mushy at 100ms, predict locally and rewind when the guess was wrong", "term": "netcode rollback"}
+{"t": "online matches disconnect after five minutes", "term": null}
+{"t": "camera is welded to the player and jerks on every step, let it trail softly", "term": "camera lag"}
+{"t": "the camera clips inside the cave ceiling", "term": null}
+{"t": "explosions feel flat, rattle the camera when they go off", "term": "screen shake"}
+{"t": "screen shake is way too strong, halve it", "term": null}
+{"t": "show a number popping off the enemy for each hit so people can see their damage", "term": "damage numbers"}
+{"t": "damage numbers show NaN after a crit", "term": null}
+{"t": "running and swinging forever makes combat trivial, make it tire you out", "term": "stamina"}
+{"t": "stamina bar is drawn behind the health bar", "term": null}
+{"t": "the fireball can be spammed every frame, make them wait between casts", "term": "cooldown"}
+{"t": "the cooldown icon doesnt reset on respawn", "term": null}
+{"t": "everything feels samey to fight, we need a tank, a sniper and a fast little guy", "term": "enemy variety"}
+{"t": "add a flying enemy called the wasp that spits acid", "term": null}
+{"t": "cards in the grid should appear one after another instead of all popping at once", "term": "stagger"}
+{"t": "cards in the grid are different heights on safari", "term": null}
+{"t": "the drawer snaps open and shut like a robot, ease it in and out", "term": "easing"}
+{"t": "the drawer opens on the wrong side", "term": null}
+{"t": "if you click the toggle mid animation it waits to finish before turning around", "term": "interruptible animation"}
+{"t": "clicking the toggle mid animation throws a null ref", "term": null}
+{"t": "the thumbnail should grow into the detail page header when you tap it", "term": "shared element transition"}
+{"t": "the thumbnail on the detail page is the wrong product", "term": null}
+{"t": "background layers should drift slower than the foreground so the scene has depth", "term": "parallax"}
+{"t": "the background image 404s on prod", "term": null}
+{"t": "everything looks like its floating, put soft shadows where objects meet the floor", "term": "ambient occlusion"}
+{"t": "shadows are completely missing in the webgl build", "term": null}
+{"t": "edges of the models look like staircases, smooth them out", "term": "anti-aliasing"}
+{"t": "the edge of the modal is cut off on small screens", "term": null}
+{"t": "the two floor planes flicker against each other whenever the camera moves", "term": "z-fighting"}
+{"t": "the torch light flickers even when the flicker script is disabled", "term": null}
+{"t": "the cape goes straight through the characters legs when running", "term": "clipping"}
+{"t": "the audio is clipping when too many explosions play", "term": null}
+{"t": "the grass is obviously one square repeated across the whole field", "term": "texture tiling"}
+{"t": "the texture atlas fails to load on ios", "term": null}
+{"t": "distant trees are full detail and killing frame rate, swap in simpler ones far away", "term": "level of detail"}
+{"t": "what level of detail do you want in the changelog", "term": null}
+{"t": "pins are hard to find on the map, stuff jumps around while tiles load and people misclick", "term": "layout shift"}
+{"t": "map pins jump to africa when lat and lng are swapped", "term": null}
+{"t": "let people reorder their playlist by grabbing rows and moving them", "term": "drag and drop"}
+{"t": "drag and drop upload rejects heic files", "term": null}
+{"t": "people have no idea what those toolbar icons do, show a label on hover", "term": "tooltip"}
+{"t": "the tooltip renders underneath the dropdown", "term": null}
+{"t": "after saving nothing happens, flash a little corner message that fades away", "term": "toast"}
+{"t": "the toast says saved even when the request failed", "term": null}
+{"t": "the whole app is blocked by a popup just to change a filter, put it inline on the page", "term": "modal"}
+{"t": "the modal close button does nothing", "term": null}
+{"t": "nested folders are deep and users cant tell where they are or get back up", "term": "breadcrumbs"}
+{"t": "breadcrumbs show the raw uuid instead of the project name", "term": null}
+{"t": "people bounce off the pricing page because nothing tells them what to press next", "term": "call to action"}
+{"t": "change the signup button text to start free", "term": null}
+{"t": "the checkout makes cancelling nearly invisible on purpose, stop tricking people", "term": "dark pattern"}
+{"t": "the cancel button returns a 500", "term": null}
+{"t": "paragraphs stretch the full width of my monitor and my eyes lose their place", "term": "line length"}
+{"t": "line length limit in prettier should be 100", "term": null}
+{"t": "we have like eleven font sizes across the app, settle on a proper set", "term": "type scale"}
+{"t": "bump the heading font size to 32px", "term": null}
+{"t": "let speed runners cut the recovery of a swing by rolling out of it early", "term": "animation canceling"}
+{"t": "the attack animation plays at double speed after respawn", "term": null}
+{"t": "dead guards just freeze upright, let them flop like real bodies", "term": "ragdoll"}
+{"t": "ragdoll bodies are tanking the server frame rate", "term": null}
+{"t": "players get lost in the desert, put something huge on the horizon to walk toward", "term": "visual weenie"}
+{"t": "the lighthouse model is rotated 90 degrees", "term": null}
+{"t": "you should be able to tell which direction footsteps are coming from", "term": "spatial audio"}
+{"t": "footstep sounds keep playing after the enemy dies", "term": null}
+{"t": "the music should ramp up when a fight starts and chill out after", "term": "adaptive music"}
+{"t": "the music doesnt loop on android", "term": null}
+{"t": "make the headlights cut visible shafts through the fog", "term": "volumetric lighting"}
+{"t": "the light probes in the cave are baking black", "term": null}
+{"t": "the hero blends into the dark background, give him a bright edge so he pops", "term": "rim light"}
+{"t": "the character rim is z sorted wrong in the portrait view", "term": null}
+{"t": "list jumps into place with a dead stop, give it a springy settle", "term": "spring animation"}
+{"t": "the spring boot service wont start, bean conflict", "term": null}
+{"t": "the ball looks like a rigid rock when it bounces, deform it on impact", "term": "squash and stretch"}
+{"t": "squash the last three commits into one", "term": null}
+{"t": "his ponytail stops dead the instant he does, let it keep swinging a bit", "term": "follow-through"}
+{"t": "follow up with the designer about the ponytail asset", "term": null}
+{"t": "chop the dead air and ums out of my talking head clip", "term": "jump cut"}
+{"t": "the jump cut at 0:42 is in the wrong place, move it two seconds", "term": null}
+{"t": "the outro should flow straight back into the intro so nobody can tell it restarted", "term": "seamless loop"}
+{"t": "the retry loop never exits when the response is empty", "term": null}
+{"t": "show screen capture footage over the parts where im just talking to camera", "term": "b-roll"}
+{"t": "export the b-roll folder as prores", "term": null}
+{"t": "when i scroll down the features page the diagram should assemble itself in step", "term": "scroll-driven animation"}
+{"t": "scrolling is broken on the features page", "term": null}

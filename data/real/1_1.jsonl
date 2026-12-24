@@ -1,0 +1,420 @@
+{"t": "if someone hits the buy button twice they get charged twice", "term": "idempotency"}
+{"t": "the buy button charges 20 dollars but the price says 15", "term": null}
+{"t": "the page keeps jumping while images load and i tap the wrong thing", "term": "layout shift"}
+{"t": "can you make the page jump to the pricing part when i click pricing", "term": null}
+{"t": "sometimes both jobs sit waiting on eachother and the whole thing just freezes", "term": "deadlock"}
+{"t": "my site froze yesterday at like 3pm and i dont know why", "term": null}
+{"t": "the whole screen locks up while its crunching the csv file", "term": "off the main thread"}
+{"t": "freeze the top row of the orders table so it stays put", "term": null}
+{"t": "the search fires a request on every single keystroke, wait till they stop typing", "term": "debounce"}
+{"t": "the search button doesnt do anything when i press it", "term": null}
+{"t": "people type the product name slightly wrong and get zero results, it should still find it", "term": "fuzzy search"}
+{"t": "add a search bar to the header next to the cart", "term": null}
+{"t": "i want people to find words that are inside any of the documents, not just titles", "term": "full-text search"}
+{"t": "let customers search by order number and email", "term": null}
+{"t": "search should understand what they mean even if they use totally different words than we did", "term": "semantic search"}
+{"t": "the search results page needs a nicer heading that says what they searched", "term": null}
+{"t": "suggest stuff while they're still typing in the box", "term": "autocomplete"}
+{"t": "chrome keeps autofilling my admin password into the coupon field", "term": null}
+{"t": "every visit redoes the exact same heavy calculation, just remember the result", "term": "caching"}
+{"t": "i changed the logo but people still see the old one", "term": null}
+{"t": "dont load the pictures until someone actually scrolls down to them", "term": "lazy loading"}
+{"t": "the pictures on the about page arent loading at all", "term": null}
+{"t": "show grey placeholder boxes while stuff loads instead of that spinning circle", "term": "skeleton screen"}
+{"t": "can the loading spinner be our orange color", "term": null}
+{"t": "we cant make it any faster so at least make the wait feel shorter", "term": "perceived performance"}
+{"t": "why does the dashboard take 8 seconds to load", "term": null}
+{"t": "the first visit downloads one giant js file and takes ages to show anything", "term": "code splitting"}
+{"t": "split the signup into two files so my cofounder can edit one", "term": null}
+{"t": "the orders page asks the database again for every single order in the list", "term": "n+1 query"}
+{"t": "how many queries can the free database plan handle a month", "term": null}
+{"t": "looking up a customer by email is crawling now that the table is huge", "term": "database index"}
+{"t": "add a phone number column to the customers table", "term": null}
+{"t": "scrolling our product table with 20000 rows is super choppy", "term": "virtualization"}
+{"t": "the list of products is in the wrong order, newest should be first", "term": null}
+{"t": "split the reviews into pages with next and back buttons", "term": "pagination"}
+{"t": "the next button on page 2 takes me back to page 1", "term": null}
+{"t": "i want more posts to just keep loading when you reach the bottom, no buttons", "term": "infinite scroll"}
+{"t": "the page scrolls sideways a little on my phone", "term": null}
+{"t": "keep the top menu visible while people scroll down", "term": "sticky header"}
+{"t": "the header is covering the first line of every page", "term": null}
+{"t": "as they scroll down the page the pieces should animate along with the scrolling", "term": "scroll-driven animation"}
+{"t": "scrolling feels weird and floaty on the landing page", "term": null}
+{"t": "have the background move slower than the text when scrolling so it feels deep", "term": "parallax"}
+{"t": "change the background photo to the one of our storefront", "term": null}
+{"t": "the cards should pop in one after the other instead of all at once", "term": "stagger"}
+{"t": "the cards are all different heights and i want them equal", "term": null}
+{"t": "my photos are all different heights, pack them together like pinterest does", "term": "masonry layout"}
+{"t": "add pinterest to the share buttons at the bottom", "term": null}
+{"t": "arrange the features in those different sized rounded boxes like apple does", "term": "bento grid"}
+{"t": "put the three features in a grid with icons", "term": null}
+{"t": "the bright white screen kills my eyes at night, give people a dark option", "term": "dark mode"}
+{"t": "the photo section looks too dark, brighten the images", "term": null}
+{"t": "the pale grey text is really hard to read", "term": "contrast ratio"}
+{"t": "the text on the contact page has the wrong address", "term": null}
+{"t": "on a big monitor the paragraphs stretch all the way across and its hard to read", "term": "line length"}
+{"t": "shorten the about us paragraph to two sentences", "term": null}
+{"t": "everything is squished together, give it some room to breathe", "term": "whitespace"}
+{"t": "theres a weird blank space under the footer on the cart page", "term": null}
+{"t": "theres so much empty space i can only see 4 orders without scrolling, show more", "term": "information density"}
+{"t": "show the customers city on each order row", "term": null}
+{"t": "everything on the page shouts equally and i dont know where to look first", "term": "visual hierarchy"}
+{"t": "make the title bigger and put the date under it", "term": null}
+{"t": "people get to the bottom and have no idea what theyre supposed to click next", "term": "call to action"}
+{"t": "change the button text from submit to book my table", "term": null}
+{"t": "the top of our landing page doesnt tell anyone what we actually do", "term": "hero section"}
+{"t": "write a headline for my dog grooming shop", "term": null}
+{"t": "visitors dont trust us yet, show them other people actually buy from us", "term": "social proof"}
+{"t": "add a share to facebook button on each product", "term": null}
+{"t": "people get lost three levels deep, show the trail of where they are so they can go back up", "term": "breadcrumbs"}
+{"t": "the back button in my app goes to the home screen every time", "term": null}
+{"t": "nobody can find anything because the menus and sections are a mess", "term": "information architecture"}
+{"t": "add a returns page to the menu", "term": null}
+{"t": "our links are so vague people dont know what theyll get when they click", "term": "information scent"}
+{"t": "the link to our menu pdf is broken", "term": null}
+{"t": "nobody realizes those cards can be clicked", "term": "affordance"}
+{"t": "clicking the card does nothing on safari", "term": null}
+{"t": "the little x and arrows are impossible to tap with a thumb", "term": "touch target"}
+{"t": "add swipe to the photo gallery and a close x", "term": null}
+{"t": "great on my macbook but its all squashed and broken on phones", "term": "responsive layout"}
+{"t": "can we make an iphone app version of the website", "term": null}
+{"t": "on mobile the filters should slide up from the bottom as a panel", "term": "bottom sheet"}
+{"t": "move the filters to the left side on desktop", "term": null}
+{"t": "that popup blocks the whole page and everyone hates it", "term": "modal"}
+{"t": "add a popup that gives 10 percent off for emails", "term": null}
+{"t": "after saving just flash a small message in the corner that goes away", "term": "toast"}
+{"t": "the saved message says succesfully, fix the spelling", "term": null}
+{"t": "people dont know what the little icons mean, explain them on hover", "term": "tooltip"}
+{"t": "swap the trash icon for a pencil icon", "term": null}
+{"t": "tell them the email is wrong while theyre typing it, not after they hit submit", "term": "inline validation"}
+{"t": "the form accepts my email but never sends me anything", "term": null}
+{"t": "people keep booking dates in the past, stop them from even being able to", "term": "error prevention"}
+{"t": "the error message is in red on red and i cant see it", "term": null}
+{"t": "instead of asking are you sure every time, just let them take it back after", "term": "undo"}
+{"t": "the delete button deletes the wrong item from the list", "term": null}
+{"t": "when someone deletes a listing keep it hidden so we can bring it back later", "term": "soft delete"}
+{"t": "delete all the test orders from last week", "term": null}
+{"t": "i need a record of who changed which price and when", "term": "audit log"}
+{"t": "where do i find the server logs", "term": null}
+{"t": "the heart should fill in the second they tap it, dont wait for the server", "term": "optimistic UI"}
+{"t": "the like count is showing negative numbers", "term": null}
+{"t": "chat messages should appear right away without anyone hitting refresh", "term": "websocket"}
+{"t": "add a chat bubble in the bottom corner", "term": null}
+{"t": "just have it check the status every few seconds and update if theres something new", "term": "polling"}
+{"t": "add a poll where customers vote on next months flavor", "term": null}
+{"t": "we keep asking stripe if the payment finished, it should just tell us", "term": "webhook"}
+{"t": "stripe says my webhook secret is wrong", "term": null}
+{"t": "when the other shop system is down the order notices just vanish, save and resend them", "term": "webhook retry"}
+{"t": "send the owner an email when an order comes in", "term": null}
+{"t": "users sit there waiting while we resize their uploads, do that afterwards behind the scenes", "term": "background job"}
+{"t": "change the background color behind the signup box", "term": null}
+{"t": "when the api call fails retry it, waiting a bit longer each time", "term": "exponential backoff"}
+{"t": "the api key stopped working this morning", "term": null}
+{"t": "sometimes the request just hangs forever because the other side never answers", "term": "timeout"}
+{"t": "my session times out after 5 minutes and i want it to last a week", "term": null}
+{"t": "some bot is hammering our signup endpoint thousands of times a minute", "term": "rate limiting"}
+{"t": "resend says ive hit my rate limit, what plan do i need", "term": null}
+{"t": "if the reviews widget dies the rest of the shop should keep working", "term": "graceful degradation"}
+{"t": "the reviews widget shows 3 stars when it should show 5", "term": null}
+{"t": "when their service is obviously down we should stop calling it for a while", "term": "circuit breaker"}
+{"t": "the shipping service is down, what do i tell customers", "term": null}
+{"t": "if saving the order works but the stock update fails i want none of it saved", "term": "transaction"}
+{"t": "show a list of past transactions on the account page", "term": null}
+{"t": "i need to change how the tables are laid out without losing any customer data", "term": "migration"}
+{"t": "move my domain from godaddy over to vercel", "term": null}
+{"t": "two people can grab the last ticket if they click at nearly the same moment", "term": "race condition"}
+{"t": "the ticket counter shows 0 even though we have some left", "term": null}
+{"t": "the longer the tab stays open the more ram it eats until it crawls", "term": "memory leak"}
+{"t": "the tab title still says react app", "term": null}
+{"t": "you keep slapping patches on that login bug, go fix whats actually causing it", "term": "root cause"}
+{"t": "the login bug is back on the admin page", "term": null}
+{"t": "strip it down to the smallest example that still breaks so we can see whats going on", "term": "minimal reproduction"}
+{"t": "make a minimal version of the pricing table", "term": null}
+{"t": "checkout worked last week, go through the changes and find which one broke it", "term": "bisect"}
+{"t": "undo the last change you made to checkout", "term": null}
+{"t": "that coupon bug keeps coming back every time we fix it, stop it sneaking in again", "term": "regression test"}
+{"t": "the coupon code SUMMER isnt working", "term": null}
+{"t": "have a robot click through signup to checkout like a real customer would", "term": "end-to-end test"}
+{"t": "can you test the contact form and tell me if it works", "term": null}
+{"t": "what if the name is empty or full of emojis or the quantity is negative, handle all that", "term": "edge cases"}
+{"t": "let people put emojis in their shop description", "term": null}
+{"t": "the tests pass one run and fail the next without anyone touching anything", "term": "flaky test"}
+{"t": "the tests are failing since i renamed the cart file", "term": null}
+{"t": "run all the checks automatically every time anyone pushes code", "term": "continuous integration"}
+{"t": "how do i push my code to github", "term": null}
+{"t": "the three of us all write code differently, make something force one style automatically", "term": "linter"}
+{"t": "clean up the fonts so headings all match", "term": null}
+{"t": "tidy up this messy code but it has to behave exactly the same as before", "term": "refactor"}
+{"t": "clean up the cart page, it looks cluttered", "term": null}
+{"t": "one enormous file handles the ui the database and the emails all at once", "term": "separation of concerns"}
+{"t": "move the newsletter signup to its own page", "term": null}
+{"t": "i want to switch the new checkout on for a few people and off again without redeploying", "term": "feature flag"}
+{"t": "add a little flag icon to pick the language", "term": null}
+{"t": "give the update to like 1 percent of users first and see if anything blows up", "term": "canary release"}
+{"t": "our logo has a canary in it, make it bigger", "term": null}
+{"t": "if a deploy goes bad i want to get back to the old version with one click", "term": "rollback"}
+{"t": "go back to the blue buttons we had before", "term": null}
+{"t": "people still on the old app version cant break when we change the api", "term": "backward compatibility"}
+{"t": "does this work on old internet explorer", "term": null}
+{"t": "the website the app and the api live in separate repos, put them all in one", "term": "monorepo"}
+{"t": "rename the github repo to bakery-site", "term": null}
+{"t": "get one single thing working from the button all the way to the database before building the rest", "term": "vertical slice"}
+{"t": "slice the hero image so it loads in two parts", "term": null}
+{"t": "skip passwords, just email them a link that logs them in", "term": "magic link"}
+{"t": "the link in the welcome email goes to localhost", "term": null}
+{"t": "our staff should log in with their company work account", "term": "single sign-on"}
+{"t": "add a sign in with apple button under the email one", "term": null}
+{"t": "switching pages flashes white, id like them to blend into each other", "term": "view transition"}
+{"t": "the homepage flashes the old price for a second", "term": null}
+{"t": "when you tap a product thumbnail it should grow smoothly into the product page", "term": "shared element transition"}
+{"t": "the thumbnails are blurry on the product page", "term": null}
+{"t": "the hamburger icon should smoothly turn into the x", "term": "morph"}
+{"t": "replace the hamburger with the word menu", "term": null}
+{"t": "the drawer starts and stops super abruptly like a robot, soften the speed", "term": "easing"}
+{"t": "the drawer opens from the wrong side", "term": null}
+{"t": "when the panel opens let it bounce a tiny bit and settle", "term": "spring animation"}
+{"t": "add a spring sale banner at the top", "term": null}
+{"t": "i want tiny satisfying reactions when you toggle or hover or tap things", "term": "micro-interactions"}
+{"t": "the toggle for email notifications doesnt save", "term": null}
+{"t": "if i click the menu again mid animation it makes me wait, it should just reverse right away", "term": "interruptible animation"}
+{"t": "the menu animation is too slow, make it 200ms", "term": null}
+{"t": "for the promo video have the words themselves fly around in time with the song", "term": "kinetic typography"}
+{"t": "use a different font for the headings", "term": null}
+{"t": "the background video visibly restarts, i dont want to see where it loops", "term": "seamless loop"}
+{"t": "the video doesnt autoplay on iphone", "term": null}
+{"t": "the settings page dumps 40 options on people, show the basics and tuck away the advanced ones", "term": "progressive disclosure"}
+{"t": "add a dark theme option and a language option to settings", "term": null}
+{"t": "a new user with no projects just sees a blank screen", "term": "empty state"}
+{"t": "the screen is completely blank after i log in", "term": null}
+{"t": "when i tab through with the keyboard i cant see which thing is selected", "term": "focus state"}
+{"t": "the pictures look out of focus on retina screens", "term": null}
+{"t": "you should be able to do the whole thing without ever touching a mouse", "term": "keyboard navigation"}
+{"t": "the phone keyboard covers the input field when i type", "term": null}
+{"t": "blind customers need to be able to use the store", "term": "screen reader support"}
+{"t": "the text is too small to read on my screen", "term": null}
+{"t": "let me hit a shortcut and type to jump anywhere or run anything", "term": "command palette"}
+{"t": "whats the shortcut to open dev tools", "term": null}
+{"t": "let me grab the tasks with the mouse and move them into a new order", "term": "drag and drop"}
+{"t": "let users drop a comment under each recipe", "term": null}
+{"t": "the digits jiggle left and right every time the total updates", "term": "tabular figures"}
+{"t": "the total is off by a few cents at checkout", "term": null}
+{"t": "we've got like a dozen random text sizes all over, sort them into a proper set", "term": "type scale"}
+{"t": "make the price text bigger on mobile", "term": null}
+{"t": "the same blue and padding are hardcoded everywhere and theyre all slightly different", "term": "design tokens"}
+{"t": "whats the hex code of the blue in the header", "term": null}
+{"t": "the play icon is mathematically centered but still looks shoved to one side", "term": "optical alignment"}
+{"t": "the icons in the footer arent lined up with the text", "term": null}
+{"t": "cancelling is hidden on purpose and it feels scammy, stop tricking people", "term": "dark pattern"}
+{"t": "where is the cancel button for my vercel plan", "term": null}
+{"t": "make the nav a see through blurry panel like on iphone", "term": "glassmorphism"}
+{"t": "the hero photo is too blurry, use a sharper one", "term": null}
+{"t": "i want it raw and ugly on purpose with thick black borders and plain default fonts", "term": "brutalism"}
+{"t": "add a thick border around the sale items", "term": null}
+{"t": "make the controls look like real physical knobs and stitched leather", "term": "skeuomorphism"}
+{"t": "we sell leather wallets so write copy about the stitching", "term": null}
+{"t": "it looks like every other ai generated site, it needs a real visual point of view first", "term": "art direction"}
+{"t": "make it look nicer please", "term": null}
+{"t": "light the product render like its just before sunset, warm and low", "term": "golden hour"}
+{"t": "add our happy hour times from 4 to 6", "term": null}
+{"t": "the product shot looks flat, add a main light a softer fill and one from behind", "term": "three-point lighting"}
+{"t": "make the page lighter overall", "term": null}
+{"t": "blur whats behind the product so only the product is sharp", "term": "depth of field"}
+{"t": "remove the background from my product photos", "term": null}
+{"t": "give all the site photos the same moody film like tint", "term": "color grading"}
+{"t": "change the button color to forest green", "term": null}
+{"t": "put a bit of fine noise over the video so it feels shot on film", "term": "film grain"}
+{"t": "add some texture to the background", "term": null}
+{"t": "the neon sign in the header should glow and bleed light around it", "term": "bloom"}
+{"t": "our flower shop needs a tagline with the word bloom", "term": null}
+{"t": "start the promo straight in the action before any logo or intro", "term": "cold open"}
+{"t": "add an intro screen with our logo before the video", "term": null}
+{"t": "chop all the ums and dead pauses out of the founder video", "term": "jump cut"}
+{"t": "the founder video should go above the pricing", "term": null}
+{"t": "the whole video is just my face, put other footage over the talking", "term": "b-roll"}
+{"t": "upload my intro video to the about page", "term": null}
+{"t": "the cuts in our reel should land right on the music", "term": "beat sync"}
+{"t": "add background music that people can mute", "term": null}
+{"t": "before anything tell me in your own words what you think im trying to fix, make sense?", "term": "restate"}
+{"t": "write our mission statement for the about page", "term": null}
+{"t": "i havent figured out exactly what i want, ask me questions first", "term": "clarifying questions"}
+{"t": "add a questions section at the bottom of the page", "term": null}
+{"t": "dont write any code yet, walk me through what youre going to do", "term": "plan first"}
+{"t": "add a monthly plan and a yearly plan to pricing", "term": null}
+{"t": "you keep saying its finished when it isnt, lets agree what finished even means", "term": "definition of done"}
+{"t": "mark an order as done when i tick the box", "term": null}
+{"t": "stop telling me it works, actually run it and show me", "term": "verification"}
+{"t": "add email verification when people sign up", "term": null}
+{"t": "look hard at what you just made, say whats bad about it and fix that", "term": "self-critique"}
+{"t": "add a section where customers can leave criticism", "term": null}
+{"t": "give me a few totally different looks for the homepage so i can pick", "term": "divergent options"}
+{"t": "give customers three size options for each shirt", "term": null}
+{"t": "check how other people have already solved this before you build it", "term": "prior art"}
+{"t": "add an art gallery page for my prints", "term": null}
+{"t": "make it look like the screenshot im attaching", "term": "reference images"}
+{"t": "put a reference number on each invoice", "term": null}
+{"t": "only change the thing i asked about, leave everything else alone", "term": "scope"}
+{"t": "what is the scope of the google login permission", "term": null}
+{"t": "you rewrote half the site for a tiny typo, change as little as possible", "term": "smallest change"}
+{"t": "make the smallest plan cost 9 dollars", "term": null}
+{"t": "send a bunch of you at it at the same time so its faster", "term": "parallel agents"}
+{"t": "show the two plans side by side", "term": null}
+{"t": "stop checking in every two minutes and just finish the whole thing", "term": "persistence"}
+{"t": "keep me logged in even after i close the browser", "term": null}
+{"t": "have another ai try to tear this apart and find the holes", "term": "adversarial review"}
+{"t": "add star reviews under each product", "term": null}
+{"t": "write down where we got to so a fresh chat can pick it up", "term": "handoff"}
+{"t": "hand off the booking to our front desk email", "term": null}
+{"t": "youre just guessing, go actually open the files before answering", "term": "context"}
+{"t": "the files i upload dont show up in the list", "term": null}
+{"t": "you keep inventing things, back it up or admit you dont know", "term": "no fabrication"}
+{"t": "add a source link under the statistic on the homepage", "term": null}
+{"t": "i dont speak developer, explain what went wrong like im five", "term": "plain language"}
+{"t": "change the language of the site to french", "term": null}
+{"t": "for stripe versus paypal tell me whats good and bad about each", "term": "trade-offs"}
+{"t": "we offer free trade ins, mention that on the homepage", "term": null}
+{"t": "throw together a rough quick version first so i can see if the idea is any good", "term": "prototype"}
+{"t": "add a sketch style illustration to the signup page", "term": null}
+{"t": "this is way too big, whats the least we could launch with", "term": "MVP"}
+{"t": "add an mvp of the month badge to our team page", "term": null}
+{"t": "this is so mid, go way harder and blow my mind", "term": "ambition"}
+{"t": "boil it down so my non technical boss gets it in ten seconds", "term": "stakeholder summary"}
+{"t": "show an order summary before the pay button", "term": null}
+{"t": "dont just agree with whatever i say, tell me when im wrong", "term": "pushback"}
+{"t": "the sign says push but the door on the map says pull", "term": null}
+{"t": "here are three product blurbs i love, write the rest just like them", "term": "few-shot examples"}
+{"t": "show some examples under the empty text box", "term": null}
+{"t": "give it back in the exact same shape every time so my script can parse it", "term": "structured output"}
+{"t": "format the phone numbers with dashes", "term": null}
+{"t": "im lost, walk me step by step through what happens when someone orders", "term": "rubber duck"}
+{"t": "add an order tracking page with steps", "term": null}
+{"t": "before we change this, what else could it break further down the line", "term": "second-order effects"}
+{"t": "add a second shipping option for overnight", "term": null}
+{"t": "forget how everyone does checkouts, reason out what actually makes sense", "term": "first principles"}
+{"t": "who was the first customer in the database", "term": null}
+{"t": "i want the little birds in the header to move together as a flock without bumping", "term": "flocking"}
+{"t": "make me a game where you are a bird", "term": null}
+{"t": "add more birds to the sky on our landing page", "term": null}
+{"t": "in my web game a tap should hop a little and holding should jump higher", "term": "variable jump height"}
+{"t": "the character jumps too high on the second level", "term": null}
+{"t": "let players still jump for a split second after running off the edge", "term": "coyote time"}
+{"t": "players fall through the floor when they land from a jump", "term": null}
+{"t": "if they press jump a hair before landing it should still count", "term": "input buffering"}
+{"t": "the space bar scrolls the page instead of jumping", "term": null}
+{"t": "freeze the game for a couple frames when a punch lands so it feels heavy", "term": "hitstop"}
+{"t": "the game freezes when the second boss shows up", "term": null}
+{"t": "rattle the camera when something explodes", "term": "screen shake"}
+{"t": "the screen shakes when i scroll on my old android", "term": null}
+{"t": "far away buildings in the 3d store should be simpler so it runs faster", "term": "level of detail"}
+{"t": "show more detail when someone opens a listing", "term": null}
+{"t": "the edges of the 3d model look like little staircases, smooth them", "term": "anti-aliasing"}
+{"t": "the logo is pixelated in the header", "term": null}
+{"t": "add bits of dust and sparks flying around the hero", "term": "particle effects"}
+{"t": "the sparkle emoji doesnt show on windows", "term": null}
+{"t": "in the room preview light should bounce off the walls and tint nearby stuff", "term": "global illumination"}
+{"t": "turn the lights off button doesnt work", "term": null}
+{"t": "the furniture looks like its floating, add soft shading in corners and where it touches the floor", "term": "ambient occlusion"}
+{"t": "the shadow under the navbar is too harsh", "term": null}
+{"t": "i want visible beams of light coming through the haze in the 3d scene", "term": "volumetric lighting"}
+{"t": "we sell lamps, make a lighting category", "term": null}
+{"t": "give the bottle a glowing edge so it pops off the dark background", "term": "rim light"}
+{"t": "add a light grey border to the cards", "term": null}
+{"t": "make the promo footage feel like someone is actually holding the camera, a bit shaky", "term": "handheld camera"}
+{"t": "the photo upload wont open the camera on phones", "term": null}
+{"t": "open the video wide on our street so people see where we are", "term": "establishing shot"}
+{"t": "add a shot of espresso to the drink options", "term": null}
+{"t": "the camera should walk along with the barista as she moves down the counter", "term": "tracking shot"}
+{"t": "add order tracking with the courier link", "term": null}
+{"t": "cut from the spinning plate to the spinning wheel so the shapes line up", "term": "match cut"}
+{"t": "the new password doesnt match message shows even when they match", "term": null}
+{"t": "go slow mo right as the dough flips then snap back fast", "term": "speed ramp"}
+{"t": "speed up the site for people on slow wifi", "term": null}
+{"t": "whip the camera super fast over to the next thing with a blur", "term": "whip pan"}
+{"t": "the pan photo on the menu is stretched", "term": null}
+{"t": "that vertigo effect where the background stretches but the person stays the same size", "term": "dolly zoom"}
+{"t": "let people zoom in on product photos", "term": null}
+{"t": "we should hear the next scene a second before we see it", "term": "j-cut"}
+{"t": "cut the video down to 30 seconds", "term": null}
+{"t": "the bouncing logo should flatten when it lands and stretch when its moving fast", "term": "squash and stretch"}
+{"t": "the logo looks stretched on the login screen", "term": null}
+{"t": "have the mascot crouch back a little before he leaps", "term": "anticipation"}
+{"t": "add a countdown to build excitement for the launch", "term": null}
+{"t": "the ribbon should keep swinging a bit after the box stops moving", "term": "follow-through"}
+{"t": "send a follow up email three days after purchase", "term": null}
+{"t": "fast moving things in the animation should smear across the frame", "term": "motion blur"}
+{"t": "the text goes blurry while the animation runs", "term": null}
+{"t": "the game music should get intense during fights and chill out after", "term": "adaptive music"}
+{"t": "add a mute button for the music", "term": null}
+{"t": "in the 3d tour you should hear which direction a sound is coming from", "term": "spatial audio"}
+{"t": "the sound doesnt play on the first click", "term": null}
+{"t": "keep the parts of the map they havent visited hidden in darkness", "term": "fog of war"}
+{"t": "the map on the contact page is just grey", "term": null}
+{"t": "dying in the game shouldnt throw you all the way back to the start", "term": "checkpoint"}
+{"t": "save the form so a refresh doesnt wipe it", "term": null}
+{"t": "the quiz game is way too easy then suddenly impossible, smooth that out", "term": "difficulty curve"}
+{"t": "add a hard mode toggle to the quiz", "term": null}
+{"t": "after a bunch of bad spins the wheel should guarantee a good prize", "term": "pity timer"}
+{"t": "limit the spin wheel to once per day per email", "term": null}
+{"t": "the final boss does the same thing the whole fight, make him change moves and get angrier as hes hurt", "term": "boss phases"}
+{"t": "make the boss a giant angry toaster", "term": null}
+{"t": "enemies hit you out of nowhere, give a visible wind up first", "term": "telegraphing"}
+{"t": "add a dragon enemy to the cave level", "term": null}
+{"t": "right after getting hit you should be untouchable for a moment", "term": "i-frames"}
+{"t": "the player dies instantly when they touch water", "term": null}
+{"t": "the zombies keep walking into walls and cant get around them to reach me", "term": "pathfinding"}
+{"t": "draw a path on the map from the station to our shop", "term": null}
+{"t": "hits should send enemies flying backwards a bit", "term": "knockback"}
+{"t": "add a knock sound when a message arrives", "term": null}
+{"t": "i need to control how often the rare items drop versus the common ones", "term": "loot table"}
+{"t": "make a table of all the prizes and their prices", "term": null}
+{"t": "teach people the controls by playing instead of that wall of tutorial text", "term": "onboarding level"}
+{"t": "the onboarding asks for my birthday twice", "term": null}
+{"t": "let the rooms and objects tell what happened, no cutscenes or text boxes", "term": "environmental storytelling"}
+{"t": "write the story of how we started the bakery", "term": null}
+{"t": "new players keep getting crushed by pros, pair people of similar skill", "term": "matchmaking"}
+{"t": "add a matching game for kids to the site", "term": null}
+{"t": "people are editing their score in the browser to top the leaderboard, dont trust it", "term": "anti-cheat"}
+{"t": "hide the leaderboard until the contest ends", "term": null}
+{"t": "online fights feel laggy, predict the inputs and rewind when the guess was wrong", "term": "netcode rollback"}
+{"t": "why is my online store so slow today", "term": null}
+{"t": "my site is slow", "term": null}
+{"t": "the search is broken", "term": null}
+{"t": "the page is blank on my moms ipad", "term": null}
+{"t": "can you make the light mode match the brand colors", "term": null}
+{"t": "add a loading bar to the top", "term": null}
+{"t": "share my shop link in the group chat for me", "term": null}
+{"t": "how do i share this preview with my business partner", "term": null}
+{"t": "add a share button under every blog post", "term": null}
+{"t": "the share image shows the wrong title", "term": null}
+{"t": "make the header jump out more", "term": null}
+{"t": "the freezer section of our menu is missing two items", "term": null}
+{"t": "search engines cant find my site, what do i do", "term": null}
+{"t": "i want our page to show up first on google", "term": null}
+{"t": "change the page title to Rosa's Flowers", "term": null}
+{"t": "the light switch icon should be on the right", "term": null}
+{"t": "loading my csv says invalid file", "term": null}
+{"t": "is it safe to share my api key with you", "term": null}
+{"t": "the flock of seagulls photo should be the background", "term": null}
+{"t": "it freezes and also the total comes out wrong", "term": null}
+{"t": "make the search faster and add filters for size", "term": null}
+{"t": "fix the checkout and add apple pay", "term": null}
+{"t": "thanks that looks great", "term": null}
+{"t": "ok can you keep going with the next one", "term": null}
+{"t": "hmm not sure i like it", "term": null}
+{"t": "why did it do that", "term": null}
+{"t": "the menu is weird on mobile", "term": null}
+{"t": "make the signup better", "term": null}
+{"t": "add stripe so people can pay for the yearly plan", "term": null}
+{"t": "the discount applies to shipping and it shouldnt", "term": null}
+{"t": "i need a waitlist form with name and email", "term": null}
+{"t": "change free shipping banner to say over 50 dollars", "term": null}
+{"t": "can students get a cheaper price automatically", "term": null}
+{"t": "put my instagram feed on the homepage", "term": null}
+{"t": "the calendar shows the wrong month when i open it", "term": null}
+{"t": "add our opening hours above the map", "term": null}
+{"t": "why cant customers see the new menu yet", "term": null}
+{"t": "the dropdown for t shirt sizes is missing xl", "term": null}
+{"t": "write a friendly email for people who abandon their cart", "term": null}
+{"t": "lets use the second photo as the main one", "term": null}
+{"t": "how much will this cost me to run every month", "term": null}
+{"t": "the receipt email goes to spam for some people", "term": null}
+{"t": "delete the testimonials section for now", "term": null}

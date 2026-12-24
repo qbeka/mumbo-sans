@@ -1,0 +1,420 @@
+{"t": "make me a short video of a fox walking through snow", "term": null}
+{"t": "can you make it look better", "term": null}
+{"t": "change his jacket to red", "term": null}
+{"t": "the second shot is way too long", "term": null}
+{"t": "make the robot taller and give him one big eye", "term": null}
+{"t": "add a dragon flying over the castle at the end", "term": null}
+{"t": "why is the render taking forever", "term": null}
+{"t": "ok thats actually sick", "term": null}
+{"t": "can u redo the hands they look weird", "term": null}
+{"t": "make the intro shorter", "term": null}
+{"t": "the music is too loud over her voice", "term": null}
+{"t": "just fix it please", "term": null}
+{"t": "give the cat a tiny wizard hat", "term": null}
+{"t": "i need a 10 second loop of rain on a neon street for my stream", "term": null}
+{"t": "her face changes between shots, keep it the same girl", "term": null}
+{"t": "more blue less orange", "term": null}
+{"t": "lol what is that thing in the corner", "term": null}
+{"t": "export it in 4k vertical", "term": null}
+{"t": "turn this sketch into a 3d model", "term": null}
+{"t": "make shot 3 a closeup of her eyes", "term": null}
+{"t": "the sword is floating next to his hand instead of in it", "term": null}
+{"t": "i dont like the voice, try a deeper older one", "term": null}
+{"t": "make a logo animation for my channel called nightowl", "term": null}
+{"t": "can we do this but in space", "term": null}
+{"t": "the lighting is weird", "term": null}
+{"t": "add subtitles in yellow", "term": null}
+{"t": "make the monster scarier", "term": null}
+{"t": "undo that last change", "term": null}
+{"t": "whats a good length for a tiktok", "term": null}
+{"t": "i wanna hear the next scene a second before we actually see it", "term": "j-cut"}
+{"t": "his legs bend backwards when he runs", "term": null}
+{"t": "put the title at 0:03 not at the start", "term": null}
+{"t": "render the turntable again with a white background", "term": null}
+{"t": "i want something like a pixar movie about a lost sock", "term": null}
+{"t": "the walk cycle looks off", "term": null}
+{"t": "swap the order of the beach shot and the car shot", "term": null}
+{"t": "who voices the narrator", "term": null}
+{"t": "go for that simple chunky look with really few triangles", "term": "low poly"}
+{"t": "make the trees sway in the wind", "term": null}
+{"t": "no no the other guy, the one with the beard", "term": null}
+{"t": "thumbnail for this video pls, big shocked face", "term": null}
+{"t": "camera is too close", "term": null}
+{"t": "can you animate this photo of my dog so he blinks", "term": null}
+{"t": "the eyes are two different colors and they shouldnt be", "term": null}
+{"t": "make the whole video 30 seconds", "term": null}
+{"t": "ok start over please", "term": null}
+{"t": "objects look like theyre floating, need soft darkness where stuff touches and in corners", "term": "ambient occlusion"}
+{"t": "hmm not quite what i meant", "term": null}
+{"t": "make the water look more like water", "term": null}
+{"t": "delete the last two scenes", "term": null}
+{"t": "add a whoosh sound when the logo appears", "term": null}
+{"t": "the text is spelled wrong on the sign", "term": null}
+{"t": "the face is almost realistic but not quite and its creeping me out", "term": "uncanny valley"}
+{"t": "make it darker and more moody", "term": null}
+{"t": "how do i download this", "term": null}
+{"t": "give me a 3d coffee mug with my name on it", "term": null}
+{"t": "the dragon wing is clipping through the tower in shot 4", "term": null}
+{"t": "slow down the zoom on the second image", "term": null}
+{"t": "stuff keeps poking through other stuff, meshes just going into each other", "term": "clipping"}
+{"t": "make her smile at the end", "term": null}
+{"t": "i hate the font", "term": null}
+{"t": "can the background be a library instead", "term": null}
+{"t": "render is black", "term": null}
+{"t": "add 2 more birds", "term": null}
+{"t": "dont start with the title, throw us straight into the action first", "term": "cold open"}
+{"t": "the lip sync is off in the middle part", "term": null}
+{"t": "make a storyboard for a heist scene with 4 characters", "term": null}
+{"t": "the subject is lit flat and boring, give me a key fill and back light", "term": "three-point lighting"}
+{"t": "that transition was ugly", "term": null}
+{"t": "turn the knight into a girl knight", "term": null}
+{"t": "two surfaces are flickering and fighting in the exact same spot", "term": "z-fighting"}
+{"t": "make the explosion bigger", "term": null}
+{"t": "the background should scroll slower than the front so it feels deep", "term": "parallax"}
+{"t": "her arm disappears halfway through the clip", "term": null}
+{"t": "whats the difference between cycles and eevee", "term": null}
+{"t": "the ground is obviously the same square repeated over and over", "term": "texture tiling"}
+{"t": "use the voice from the last video", "term": null}
+{"t": "make the spaceship look more beat up", "term": null}
+{"t": "you cant tell who is who from just their shape, they all read the same", "term": "silhouette"}
+{"t": "try the same shot at night", "term": null}
+{"t": "match the style of this picture im attaching", "term": "reference images"}
+{"t": "the clouds move too fast", "term": null}
+{"t": "give me a few totally different versions so i can pick one", "term": "divergent options"}
+{"t": "make it pop", "term": null}
+{"t": "is it done yet", "term": null}
+{"t": "the skin looks like plastic, light should glow through it a bit like ears in sun", "term": "subsurface scattering"}
+{"t": "crop it square for instagram", "term": null}
+{"t": "dont render anything yet, tell me what youre gonna do first", "term": "plan first"}
+{"t": "the penguin needs to waddle not slide", "term": null}
+{"t": "add fireworks behind the bride and groom", "term": null}
+{"t": "all the edges are jagged like little stairs", "term": "anti-aliasing"}
+{"t": "can you make him dance to this song", "term": null}
+{"t": "that one was better, go back to it", "term": null}
+{"t": "light should bounce off the walls and tint the stuff next to them", "term": "global illumination"}
+{"t": "i need the character in a t pose for rigging", "term": null}
+{"t": "i dont really know what i want yet, ask me stuff before you make it", "term": "clarifying questions"}
+{"t": "remove the watermark thing in the corner", "term": null}
+{"t": "make the eyes follow the camera", "term": null}
+{"t": "when the guy gets hit he should flop around limp with physics not play a canned fall", "term": "ragdoll"}
+{"t": "zoom into the map then show the route from paris to rome", "term": null}
+{"t": "only change the sky, do not touch anything else in the shot", "term": "scope"}
+{"t": "why does he have six fingers", "term": null}
+{"t": "i want it like old 8 bit blocky retro graphics", "term": "pixel art"}
+{"t": "add a narrator saying welcome to the deep", "term": null}
+{"t": "make it less shiny", "term": null}
+{"t": "this is so mid, go way crazier and blow my mind", "term": "ambition"}
+{"t": "the pacing drags", "term": null}
+{"t": "the icons all appear at once, bring them in one after another", "term": "stagger"}
+{"t": "loop the background music", "term": null}
+{"t": "make an animation explaining how vaccines work for kids", "term": null}
+{"t": "her dress should be green in every shot", "term": null}
+{"t": "have the circle smoothly turn into the play button shape", "term": "morph"}
+{"t": "the second character is too small next to the first", "term": null}
+{"t": "can you sharpen it", "term": null}
+{"t": "the popups should bounce a bit and settle like theyre on a spring", "term": "spring animation"}
+{"t": "cut the part where he trips", "term": null}
+{"t": "what prompt did you use for that", "term": null}
+{"t": "make the brick wall look bumpy and detailed without adding more geometry", "term": "normal maps"}
+{"t": "make a low poly island with three palm trees and a shack", "term": null}
+{"t": "the shadows are pointing the wrong way", "term": null}
+{"t": "the camera should rattle when the giant stomps, hits feel weightless", "term": "screen shake"}
+{"t": "add my name in the credits", "term": null}
+{"t": "how much credits does this cost", "term": null}
+{"t": "look at your render, tell me whats bad about it and then fix it", "term": "self-critique"}
+{"t": "shot 5 should be from behind", "term": null}
+{"t": "the fire looks fake", "term": null}
+{"t": "make him look more tired", "term": null}
+{"t": "freeze for a few frames when the punch lands so it feels heavy", "term": "hitstop"}
+{"t": "can you do a voice like a movie trailer guy", "term": null}
+{"t": "the mouth doesnt move at all", "term": null}
+{"t": "you redid the whole scene when i just asked for one tiny fix", "term": "smallest change"}
+{"t": "add some snow outside", "term": null}
+{"t": "i want the alien to be cute not gross", "term": null}
+{"t": "the distant buildings dont need all that detail, simplify far stuff so it runs faster", "term": "level of detail"}
+{"t": "where did the dog go", "term": null}
+{"t": "the colors look washed out on my phone", "term": null}
+{"t": "turn my script into scenes, its about a baker who robs a bank", "term": null}
+{"t": "the soundtrack should ramp up in the fight and chill out after", "term": "adaptive music"}
+{"t": "the fight is boring", "term": null}
+{"t": "you keep saying its fixed, actually render it and show me", "term": "verification"}
+{"t": "speed up the middle", "term": null}
+{"t": "you should be able to hear which direction the footsteps come from", "term": "spatial audio"}
+{"t": "make the chair match the table", "term": null}
+{"t": "not like that", "term": null}
+{"t": "let the sun go down over time until it gets dark", "term": "day-night cycle"}
+{"t": "use the second take", "term": null}
+{"t": "make it vertical for shorts", "term": null}
+{"t": "you keep calling it finished when its not, lets agree what done means", "term": "definition of done"}
+{"t": "can you rig this character", "term": null}
+{"t": "hair looks like a helmet", "term": null}
+{"t": "add rain drops on the lens", "term": null}
+{"t": "look up how other people have already done this kind of intro before making ours", "term": "prior art"}
+{"t": "make the planet rotate slowly", "term": null}
+{"t": "i need a sound of a creaky door", "term": null}
+{"t": "same character but 20 years older", "term": null}
+{"t": "whats good and bad about doing it in 2d vs 3d", "term": "trade-offs"}
+{"t": "the girl runs left but should run right", "term": null}
+{"t": "yeah keep going like that", "term": null}
+{"t": "stop asking me after every shot, just finish the whole video", "term": "persistence"}
+{"t": "add a flash before the reveal", "term": null}
+{"t": "the smoke covers her face", "term": null}
+{"t": "after i go down show a replay of how i got taken out", "term": "kill cam"}
+{"t": "make it feel like a wes anderson movie", "term": null}
+{"t": "the zoom is making me dizzy", "term": null}
+{"t": "youre guessing whats in my project, go open the files before you answer", "term": "context"}
+{"t": "replace the guitar with a violin", "term": null}
+{"t": "why does the loop jump", "term": null}
+{"t": "the boss just hits out of nowhere, it needs a visible windup first", "term": "telegraphing"}
+{"t": "remove the second narrator line", "term": null}
+{"t": "give the van some stickers", "term": null}
+{"t": "explain what rigging is like im five no jargon", "term": "plain language"}
+{"t": "can u make the background transparent", "term": null}
+{"t": "the outro needs a subscribe button", "term": null}
+{"t": "send a bunch of you to render all the shots at the same time", "term": "parallel agents"}
+{"t": "her walk is too stiff", "term": null}
+{"t": "write down where we got to so a new chat can pick it up", "term": "handoff"}
+{"t": "wrong aspect ratio", "term": null}
+{"t": "make it more epic", "term": null}
+{"t": "keep the parts of the map we havent explored hidden in darkness", "term": "fog of war"}
+{"t": "i like shot 2 but the rest is meh", "term": null}
+{"t": "animate the graph going up to 2 million", "term": null}
+{"t": "can the camera orbit the statue once", "term": null}
+{"t": "before anything tell me what you think im asking for, make sure we get each other", "term": "restate"}
+{"t": "the gif is too big to send", "term": null}
+{"t": "make the villain laugh", "term": null}
+{"t": "you keep making stuff up, if you dont know just say so", "term": "no fabrication"}
+{"t": "that sound doesnt fit", "term": null}
+{"t": "add dust to the old books", "term": null}
+{"t": "enemies just stand there when hit, they should get shoved backwards", "term": "knockback"}
+{"t": "change the season to autumn", "term": null}
+{"t": "the reflection is missing in the mirror", "term": null}
+{"t": "way too many sliders at once, show the basics and hide the advanced ones", "term": "progressive disclosure"}
+{"t": "fade out at the end", "term": null}
+{"t": "make the baby elephant sneeze", "term": null}
+{"t": "dont just agree with every idea i have, tell me when its bad", "term": "pushback"}
+{"t": "i want a different ending", "term": null}
+{"t": "can you color this black and white drawing", "term": null}
+{"t": "do a quick rough version first so we can see if the idea even works", "term": "prototype"}
+{"t": "the car wheels dont spin", "term": null}
+{"t": "pop numbers off the enemy every time it gets hit", "term": "damage numbers"}
+{"t": "shorten the pause after the joke", "term": null}
+{"t": "make his voice sound like hes underwater", "term": null}
+{"t": "add cute little reactions when buttons get tapped or hovered", "term": "micro-interactions"}
+{"t": "the horse looks like a dog", "term": null}
+{"t": "put a moon in the top left", "term": null}
+{"t": "this whole film idea is too big, whats the least we can make and still ship", "term": "MVP"}
+{"t": "fix the teeth", "term": null}
+{"t": "i want more contrast between them", "term": null}
+{"t": "everything on the title card screams equally, no idea where to look first", "term": "visual hierarchy"}
+{"t": "the crowd looks copy pasted", "term": null}
+{"t": "make a music video for my song about summer", "term": null}
+{"t": "if we change his height what else is gonna break later", "term": "second-order effects"}
+{"t": "why is it so blurry", "term": null}
+{"t": "no text please", "term": null}
+{"t": "the end screen is crammed, give everything room to breathe", "term": "whitespace"}
+{"t": "redo the last frame", "term": null}
+{"t": "the bird should land on her shoulder not her head", "term": null}
+{"t": "sum up the edit changes short so my boss gets it in ten seconds", "term": "stakeholder summary"}
+{"t": "add a 3 2 1 countdown", "term": null}
+{"t": "ok now do the same for the second video", "term": null}
+{"t": "forget how everyone does explainer videos, what would actually make sense here", "term": "first principles"}
+{"t": "his shoes are melting into the floor", "term": null}
+{"t": "can i get it as an mp4", "term": null}
+{"t": "im lost in this node setup, walk me through step by step what happens", "term": "rubber duck"}
+{"t": "less camera movement", "term": null}
+{"t": "make the candle flicker", "term": null}
+{"t": "have another ai tear this cut apart and find the problems", "term": "adversarial review"}
+{"t": "the snow should pile up on the roof", "term": null}
+{"t": "im bored of this style", "term": null}
+{"t": "here are three thumbnails i like, make more just like those", "term": "few-shot examples"}
+{"t": "the astronaut is breathing with no helmet", "term": null}
+{"t": "if i click again halfway it should turn around instead of waiting to finish", "term": "interruptible animation"}
+{"t": "hey can you help me with a video", "term": null}
+{"t": "make the sunset look nicer", "term": null}
+{"t": "can you animate my grandmas photo waving", "term": null}
+{"t": "the whale is way too fast for something that big", "term": null}
+{"t": "fast stuff looks like a slideshow, smear it across the frame", "term": "motion blur"}
+{"t": "add a lens flare when the door opens", "term": null}
+{"t": "make the narrator sound less robotic", "term": null}
+{"t": "the frog should be wearing rain boots", "term": null}
+{"t": "cut to black right after she says goodbye", "term": null}
+{"t": "whats taking so long", "term": null}
+{"t": "everything is equally sharp and flat, soften whats behind the subject", "term": "depth of field"}
+{"t": "my character keeps changing outfits between clips", "term": null}
+{"t": "whats the best frame rate for anime", "term": null}
+{"t": "give him a scar over the left eye", "term": null}
+{"t": "the camera move just starts and stops instantly, ease it in and out", "term": "easing"}
+{"t": "make a 3d render of a sneaker floating in clouds", "term": null}
+{"t": "the clip freezes at second 7", "term": null}
+{"t": "put the lighthouse on the other side", "term": null}
+{"t": "try again but weirder", "term": null}
+{"t": "hes getting lost against the dark wall, outline him with a thin light from behind", "term": "rim light"}
+{"t": "the piano doesnt match the hands", "term": null}
+{"t": "more fog in the forest", "term": null}
+{"t": "her voice sounds too young for this", "term": null}
+{"t": "can the text type out letter by letter", "term": null}
+{"t": "make every cut hit right on the drum", "term": "beat sync"}
+{"t": "the sky is boring", "term": null}
+{"t": "add a little bounce to the logo and a ding sound", "term": null}
+{"t": "i need three versions of the intro line in spanish", "term": null}
+{"t": "i need it by tonight", "term": null}
+{"t": "make the witch fly across the moon", "term": null}
+{"t": "show me what it looks like from above", "term": null}
+{"t": "the throw comes out of nowhere, he needs to wind back first", "term": "anticipation"}
+{"t": "the chase scene needs to be longer", "term": null}
+{"t": "the leaves should be orange and red", "term": null}
+{"t": "voice over should start after the music", "term": null}
+{"t": "is this copyright free", "term": null}
+{"t": "make the floor reflective", "term": null}
+{"t": "why does the car drive sideways", "term": null}
+{"t": "make the lights actually glow instead of looking like flat white shapes", "term": "bloom"}
+{"t": "zoom in on the letter so we can read it", "term": null}
+{"t": "the two characters should be looking at each other", "term": null}
+{"t": "animate her waving then walking off screen", "term": null}
+{"t": "make the wizard hat fall off when he sneezes", "term": null}
+{"t": "add beams of light through the fog in the cathedral", "term": "volumetric lighting"}
+{"t": "why did you remove the tree", "term": null}
+{"t": "way too saturated", "term": null}
+{"t": "can you make a sequel to this", "term": null}
+{"t": "send me the last render again", "term": null}
+{"t": "i want it to loop forever without a visible seam", "term": "seamless loop"}
+{"t": "give the trailer a title at the end that says iron tide", "term": null}
+{"t": "the puppet strings are showing", "term": null}
+{"t": "make the lava move", "term": null}
+{"t": "the colors dont match between shot 2 and 3", "term": null}
+{"t": "when she lands the cape just stops instantly, let it keep going a bit", "term": "follow-through"}
+{"t": "who is that supposed to be", "term": null}
+{"t": "the ending feels rushed", "term": null}
+{"t": "make the robot voice glitchy", "term": null}
+{"t": "add a countdown timer in the top right", "term": null}
+{"t": "add chapter markers", "term": null}
+{"t": "cut all the ums and gaps out of my talking clip so its snappy", "term": "jump cut"}
+{"t": "the perspective on the road is wrong", "term": null}
+{"t": "i want her hair longer", "term": null}
+{"t": "turn my selfie into a claymation character", "term": null}
+{"t": "render only frames 40 to 80", "term": null}
+{"t": "add some fine film noise so it doesnt look so clean and digital", "term": "film grain"}
+{"t": "make the dinosaur feathered", "term": null}
+{"t": "the shot of the city should come before the shot of the office", "term": null}
+{"t": "no make the other one blue", "term": null}
+{"t": "sound is out of sync", "term": null}
+{"t": "make it funnier", "term": null}
+{"t": "the bouncing blob keeps the same shape, squish it on impact and stretch it in the air", "term": "squash and stretch"}
+{"t": "export without music", "term": null}
+{"t": "the bear looks sad and he should be happy", "term": null}
+{"t": "the kid looks like an adult", "term": null}
+{"t": "grade it so it feels cold and cinematic like a thriller", "term": "color grading"}
+{"t": "a teapot shaped like an octopus", "term": null}
+{"t": "that looks nothing like the reference", "term": null}
+{"t": "can you add bird sounds in the morning part", "term": null}
+{"t": "make the arrows point at the right parts", "term": null}
+{"t": "can you add my logo bottom right", "term": null}
+{"t": "show some cutaway footage while the interview audio keeps going", "term": "b-roll"}
+{"t": "the headlights should turn on when the engine starts", "term": null}
+{"t": "i hate how the eyes look", "term": null}
+{"t": "a bit more pls", "term": null}
+{"t": "yes do that", "term": null}
+{"t": "the camera is too perfectly smooth, i want that shaky documentary handheld feel", "term": "handheld camera"}
+{"t": "make the ghost see through", "term": null}
+{"t": "make a 15 second ad for my candle shop", "term": null}
+{"t": "add thunder after the lightning", "term": null}
+{"t": "the statue blinks for some reason", "term": null}
+{"t": "keep the camera moving with the runner instead of just sitting there", "term": "tracking shot"}
+{"t": "make the door creak open slowly", "term": null}
+{"t": "the rocket needs to leave a trail", "term": null}
+{"t": "shot 1 and shot 6 look like different movies", "term": null}
+{"t": "how long is the whole thing now", "term": null}
+{"t": "the spell cast needs sparkles and little bits flying everywhere", "term": "particle effects"}
+{"t": "make the font bigger on the lower third", "term": null}
+{"t": "where can i change the voice", "term": null}
+{"t": "the soup should be steaming", "term": null}
+{"t": "render a transparent png of just the helmet", "term": null}
+{"t": "we jump right into the room, show the outside of the place wide first", "term": "establishing shot"}
+{"t": "make the samurai slower and more calm", "term": null}
+{"t": "remove the guy walking past in the back", "term": null}
+{"t": "the fish are swimming in the air lol", "term": null}
+{"t": "can you do claymation", "term": null}
+{"t": "make it claymation but keep the same scene", "term": null}
+{"t": "render it with hard flat toon shadows and ink outlines", "term": "cel shading"}
+{"t": "it still looks wrong to me", "term": null}
+{"t": "the mountain looks like a pile of cheese", "term": null}
+{"t": "add a second moon and make the grass purple", "term": null}
+{"t": "i cant see anything its too dark", "term": null}
+{"t": "i want that orange just before sunset glow on everything", "term": "golden hour"}
+{"t": "add the lyrics at the bottom", "term": null}
+{"t": "did you even watch it", "term": null}
+{"t": "the timing on the punchline is off", "term": null}
+{"t": "the birds move like clones, make them move like a real flock without bumping", "term": "flocking"}
+{"t": "make her cry a single tear", "term": null}
+{"t": "the elephant should be in the room not outside", "term": null}
+{"t": "add a map animation showing our three stores", "term": null}
+{"t": "this is perfect dont touch it", "term": null}
+{"t": "three takes is not the same idea recolored, show me really different directions", "term": "divergent options"}
+{"t": "use a female narrator", "term": null}
+{"t": "make her jacket leather", "term": null}
+{"t": "the logo spins too many times", "term": null}
+{"t": "in shadow the characters are just blobs, shape them so you know who is who", "term": "silhouette"}
+{"t": "make the books fall off the shelf one by one", "term": null}
+{"t": "why is there text in japanese", "term": null}
+{"t": "start the song at the chorus", "term": null}
+{"t": "before you touch the timeline lay out your plan for me", "term": "plan first"}
+{"t": "the kitten should pounce on the yarn", "term": null}
+{"t": "give me the blender file", "term": null}
+{"t": "make it look like the frame i just uploaded", "term": "reference images"}
+{"t": "the tree grows too fast in the timelapse", "term": null}
+{"t": "turn the lights off in the last shot", "term": null}
+{"t": "the desert needs a cactus or two", "term": null}
+{"t": "you can see the brick pattern repeating like a grid everywhere", "term": "texture tiling"}
+{"t": "add a dramatic pause before the drop", "term": null}
+{"t": "draw me a map of the fantasy kingdom", "term": null}
+{"t": "can the hero wear glasses", "term": null}
+{"t": "the poster and the wall flicker against each other when the camera moves", "term": "z-fighting"}
+{"t": "make it shorter and punchier", "term": null}
+{"t": "this looks like every ai video, go insane with it", "term": "ambition"}
+{"t": "the two shots of the kitchen dont feel connected", "term": null}
+{"t": "the river flows uphill", "term": null}
+{"t": "i want bigger ears on the rabbit", "term": null}
+{"t": "just fix the audio, leave the visuals exactly how they are", "term": "scope"}
+{"t": "whats a match cut", "term": null}
+{"t": "give the logo a metallic finish", "term": null}
+{"t": "the avatar should nod when i talk", "term": null}
+{"t": "add a glow to her necklace only", "term": null}
+{"t": "objects snap from still to full speed, accelerate and slow them naturally", "term": "easing"}
+{"t": "make this into a children's book style", "term": null}
+{"t": "zoom out so we see the whole dragon", "term": null}
+{"t": "the glass should shatter when the ball hits it", "term": null}
+{"t": "idk something cool", "term": null}
+{"t": "the clock hands need to show midnight", "term": null}
+{"t": "line up the eye shape with the planet shape so one cuts into the other", "term": "match cut"}
+{"t": "did you save the project", "term": null}
+{"t": "change background music to lofi", "term": null}
+{"t": "the guy in the back is staring at the camera", "term": null}
+{"t": "snap the camera sideways really fast to jump to the next place", "term": "whip pan"}
+{"t": "make the robot dog wag its tail", "term": null}
+{"t": "his glasses keep disappearing between frames", "term": null}
+{"t": "same thing but at 60 fps", "term": null}
+{"t": "can you upscale the old clip", "term": null}
+{"t": "push in while zooming out so the hallway warps but he stays same size", "term": "dolly zoom"}
+{"t": "the explosion should be on the left side", "term": null}
+{"t": "one more time but slower", "term": null}
+{"t": "put the characters name under his face", "term": null}
+{"t": "the red carpet should cast some red bounce light onto the white walls around it", "term": "global illumination"}
+{"t": "his shadow is missing", "term": null}
+{"t": "slow it way down at the peak of the jump then speed back up", "term": "speed ramp"}
+{"t": "make the pizza cheese stretchier", "term": null}
+{"t": "end on the product with our slogan", "term": null}
+{"t": "no intro card, open right in the middle of the chase", "term": "cold open"}
+{"t": "does it have sound", "term": null}
+{"t": "the alien planet needs two suns", "term": null}
+{"t": "make the quote words slam in and move around with the voice", "term": "kinetic typography"}
+{"t": "the narrator mispronounced gnocchi", "term": null}
+{"t": "add a tiny flag on the sandcastle", "term": null}
+{"t": "layer the scene so near things slide faster than far mountains", "term": "parallax"}
+{"t": "make the knight kneel", "term": null}
+{"t": "i dont get it", "term": null}
+{"t": "interview me about the film before you start making anything", "term": "clarifying questions"}
+{"t": "the teacup is huge compared to her", "term": null}
+{"t": "add a cricket sound at night", "term": null}
+{"t": "be honest about whats weak in your own animation and improve it", "term": "self-critique"}
+{"t": "could the logo be made of water", "term": null}

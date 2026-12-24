@@ -1,0 +1,37 @@
+@font-face{font-family:"Mumbo Sans";src:url("MumboSans-Regular.woff2") format("woff2");font-display:block}
+:root{--ink:#0b0b0c;--quiet:#77777d;--hot:#ff3d00;--pad:clamp(20px,3.2vw,52px)}
+*{box-sizing:border-box;margin:0}
+html{background:#fff;color:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+/* the page's own text is the same font with its rules switched off */
+body{font:400 17px/1.45 "Mumbo Sans",sans-serif;font-feature-settings:"calt" 0}
+.mumbo{font-feature-settings:"calt" 1}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+button{font:inherit;font-feature-settings:"calt" 0;color:inherit;background:none;border:0;padding:12px 0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover,button:hover{color:var(--hot)}
+:focus-visible{outline:2px solid var(--hot);outline-offset:4px}
+#hero{min-height:100svh;padding:var(--pad);display:grid;grid-template-rows:auto 1fr auto auto;gap:24px}
+header{display:flex;justify-content:space-between;align-items:baseline}
+h1{font-size:17px;font-weight:400}
+nav{display:flex;gap:24px}nav a{text-decoration:none}
+#box{position:relative;min-height:42svh}
+#glow{position:absolute;inset:0;overflow:hidden;white-space:pre-wrap;overflow-wrap:break-word;color:transparent;pointer-events:none;font-feature-settings:"calt" 0;font-size:calc(clamp(20px,5.3vw,112px)*var(--fit,1));line-height:1.04}
+mark{color:transparent;background:var(--hot);animation:wash .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes wash{from{opacity:.55}to{opacity:0}}
+#say{position:relative;width:100%;height:100%;border:0;outline:0;resize:none;background:none;color:inherit;caret-color:var(--hot);padding:0;font-family:"Mumbo Sans",sans-serif;font-size:calc(clamp(20px,5.3vw,112px)*var(--fit,1));line-height:1.04;letter-spacing:normal}
+#raw{color:var(--quiet);font-size:clamp(17px,1.75vw,28px);line-height:2.5;min-height:7.5em;max-width:64ch;align-self:end}
+#raw span{display:inline-block;white-space:pre;transition:transform .5s cubic-bezier(.2,1.5,.4,1),color .25s;transform:translateY(calc(var(--q,0)*-.13em))}
+#raw .on{color:var(--hot)}
+#hero footer{display:flex;gap:28px}
+section:not(#hero){padding:clamp(72px,11vw,180px) var(--pad) 0}
+h2{font-weight:400;font-size:clamp(34px,5vw,84px);line-height:1.02;max-width:16ch;text-wrap:balance}
+#words>p{margin:20px 0 clamp(32px,5vw,72px);color:var(--quiet)}
+ol{list-style:none;padding:0;columns:3;column-gap:var(--pad)}
+li{break-inside:avoid;font-size:clamp(17px,1.5vw,23px);line-height:1.25;padding:7px 0;min-height:calc(1.25em + 14px);cursor:default}
+li:hover,li:focus{font-feature-settings:"calt" 0;color:var(--hot);outline:0}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--pad);margin-top:clamp(32px,5vw,72px);max-width:1500px}
+.cols>*{max-width:44ch}h3{font-size:17px;font-weight:400;color:var(--quiet);margin-bottom:10px}
+pre{font:14px/1.6 ui-monospace,Menlo,monospace;margin-top:14px;white-space:pre-wrap}
+#end{padding:clamp(80px,12vw,180px) var(--pad) var(--pad);display:flex;flex-wrap:wrap;gap:8px 40px;color:var(--quiet);font-size:15px}
+@media(max-width:900px){ol{columns:1}.cols{grid-template-columns:1fr}#raw{line-height:2.2}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#say:not(.live){font-feature-settings:"calt" 0}

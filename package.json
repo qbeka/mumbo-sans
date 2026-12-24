@@ -1,0 +1,1 @@
+{"name":"mumbo-sans","version":"1.0.0","description":"A font that turns mumbo jumbo into the good word","type":"module","bin":{"mumbo":"cli/mumbo.mjs"},"dependencies":{"harfbuzzjs":"*"},"license":"OFL-1.1"}

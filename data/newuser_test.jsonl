@@ -1,0 +1,400 @@
+{"t": "make me a game where you are a bird and you have to dodge planes", "term": null}
+{"t": "ok cool but the bird goes way too fast", "term": null}
+{"t": "can you make the planes red instead of grey", "term": null}
+{"t": "when i die it sends me all the way back to the very start, thats so annoying", "term": "checkpoint"}
+{"t": "i need a website for my moms bakery in leeds", "term": null}
+{"t": "the pictures of the cakes are stretched", "term": null}
+{"t": "put the phone number at the top right", "term": null}
+{"t": "it looks terrible on my phone but fine on my laptop", "term": "responsive layout"}
+{"t": "write a cover letter for a barista job at a local cafe", "term": null}
+{"t": "too formal, i sound like a robot", "term": null}
+{"t": "mention i worked at a pizza place for 2 years", "term": null}
+{"t": "can you make it fit on one page", "term": null}
+{"t": "build a habit tracker app with streaks", "term": null}
+{"t": "the streak resets at the wrong time, i think its timezone", "term": null}
+{"t": "add a button to delete a habit", "term": null}
+{"t": "the white background is killing my eyes at night", "term": "dark mode"}
+{"t": "make a zombie shooter in the browser", "term": null}
+{"t": "zombies keep getting stuck on the walls and cant get to me", "term": "pathfinding"}
+{"t": "the gun sound is super annoying", "term": null}
+{"t": "add a shotgun that costs 500 points", "term": null}
+{"t": "make a birthday video for my dad turning 60 with these 20 photos", "term": null}
+{"t": "the music is too loud over my voice", "term": null}
+{"t": "photos change way too fast", "term": null}
+{"t": "can the photo changes hit with the beat of the song", "term": "beat sync"}
+{"t": "i want a landing page for my dog walking business", "term": null}
+{"t": "idk it just looks like every other ai website", "term": "art direction"}
+{"t": "change the green to something darker", "term": null}
+{"t": "where do people's messages go when they fill out the form", "term": null}
+{"t": "help me write my wedding speech im the best man", "term": null}
+{"t": "its good but add the story about the canoe", "term": null}
+{"t": "make it shorter, like 3 minutes", "term": null}
+{"t": "is the joke about his ex too much", "term": null}
+{"t": "make a simple platformer with a frog", "term": null}
+{"t": "the jump feels really bad", "term": null}
+{"t": "i want to be able to tap for a small jump and hold for a big one", "term": "variable jump height"}
+{"t": "add flies you can eat for points", "term": null}
+{"t": "build me a budget spreadsheet for a couple", "term": null}
+{"t": "split rent 60 40 between us", "term": null}
+{"t": "why does the total say #REF", "term": null}
+{"t": "add a tab for savings goals", "term": null}
+{"t": "create a chat app for me and my friends", "term": null}
+{"t": "i have to refresh the page to see new messages, should just show up", "term": "websocket"}
+{"t": "let us send gifs", "term": null}
+{"t": "can we have different colors for each person", "term": null}
+{"t": "make a tower defense game with cats", "term": null}
+{"t": "the first 5 levels are super easy and then level 6 is basically impossible", "term": "difficulty curve"}
+{"t": "cats should cost fish not coins", "term": null}
+{"t": "nothing happens when i click start", "term": null}
+{"t": "i need a presentation on photosynthesis for 8th grade", "term": null}
+{"t": "way too much text on slide 4", "term": null}
+{"t": "add a diagram of a leaf", "term": null}
+{"t": "can u explain the calvin cycle to me in really simple words", "term": null}
+{"t": "build an online store for my candles", "term": null}
+{"t": "if someone double clicks the pay button they get charged twice", "term": "idempotency"}
+{"t": "add a scent called rainy day for 18 dollars", "term": null}
+{"t": "do i need to pay for stripe", "term": null}
+{"t": "make a flappy bird clone but with a submarine", "term": null}
+{"t": "its kinda boring after like a minute", "term": null}
+{"t": "the pipes should be coral", "term": null}
+{"t": "add a high score that saves", "term": null}
+{"t": "help me plan a 5 day trip to portugal", "term": null}
+{"t": "we dont want to rent a car", "term": null}
+{"t": "thats too many museums", "term": null}
+{"t": "give me a few completely different versions of the trip to choose from", "term": "divergent options"}
+{"t": "make a recipe site where i can save recipes from links", "term": null}
+{"t": "some recipes come in without the ingredients", "term": null}
+{"t": "i want to search by whats in my fridge", "term": null}
+{"t": "if i spell chicken wrong it finds nothing, should still work with typos", "term": "fuzzy search"}
+{"t": "make a racing game with shopping carts", "term": null}
+{"t": "once youre behind theres no way to catch up, races should stay close till the end", "term": "rubber banding"}
+{"t": "the drifting feels off", "term": null}
+{"t": "add a level in a parking lot", "term": null}
+{"t": "i want an intro for my youtube channel about fishing", "term": null}
+{"t": "the text is hard to read over the water", "term": null}
+{"t": "make my logo bigger", "term": null}
+{"t": "can it start with the big catch right away before the title shows", "term": null}
+{"t": "make a quiz app for my nursing exam", "term": null}
+{"t": "it marked my answer wrong but it was right", "term": null}
+{"t": "add 50 more questions on pharmacology", "term": null}
+{"t": "show me why the answer is right after each one", "term": null}
+{"t": "build a portfolio site for my photography", "term": null}
+{"t": "the photos take forever to load", "term": null}
+{"t": "i want them to load only when you scroll down to them", "term": "lazy loading"}
+{"t": "get rid of the weird gradient", "term": null}
+{"t": "write a short horror story set in a laundromat", "term": null}
+{"t": "the ending is predictable", "term": null}
+{"t": "make the main character a woman in her 50s", "term": null}
+{"t": "dont explain what the monster is", "term": null}
+{"t": "make a todo app in react", "term": null}
+{"t": "the add button doesnt do anything", "term": null}
+{"t": "let me drag tasks around to change the order", "term": "drag and drop"}
+{"t": "now can you put it online somewhere", "term": null}
+{"t": "make a space game like asteroids", "term": null}
+{"t": "hitting an asteroid should freeze the game for a tiny moment so it feels heavy", "term": "hitstop"}
+{"t": "the ship is too small", "term": null}
+{"t": "add an alien boss every 10 levels", "term": null}
+{"t": "can you make a resume from my linkedin text", "term": null}
+{"t": "i dont have any experience to put there", "term": null}
+{"t": "remove the photo", "term": null}
+{"t": "make the dates line up on the right side", "term": null}
+{"t": "build a booking page for my barber shop", "term": null}
+{"t": "two people booked 3pm on saturday, that shouldnt be possible", "term": null}
+{"t": "send them a text the day before", "term": null}
+{"t": "mondays we are closed", "term": null}
+{"t": "i have an idea for an app but not sure what it should do exactly, ask me stuff first", "term": "clarifying questions"}
+{"t": "its for people who forget to water plants", "term": null}
+{"t": "no not a calendar, more like a pet", "term": null}
+{"t": "yeah thats way better lets do that one", "term": null}
+{"t": "make a trailer for my indie game from these clips", "term": null}
+{"t": "its boring until like 0:20", "term": null}
+{"t": "use the clip where the dragon lands at the end", "term": null}
+{"t": "the text on screen needs a different font", "term": null}
+{"t": "make a game for my 4 year old where she pops balloons", "term": null}
+{"t": "the balloons are too small for her to tap with her finger", "term": "touch target"}
+{"t": "play a silly sound when it pops", "term": null}
+{"t": "she wants a unicorn in it", "term": null}
+{"t": "help me fix this python script, it says list index out of range", "term": null}
+{"t": "nope same error", "term": null}
+{"t": "wait it works now but the csv is empty", "term": null}
+{"t": "can you just explain whats going on step by step, im lost", "term": "rubber duck"}
+{"t": "make a site for my band called wet socks", "term": null}
+{"t": "i want it to look ugly on purpose, like raw and thick borders and default fonts", "term": "brutalism"}
+{"t": "add our tour dates, 3 of them are in ohio", "term": null}
+{"t": "the spotify player isnt showing up", "term": null}
+{"t": "create a fitness app that counts pushups with the camera", "term": null}
+{"t": "it counted 40 when i did 12", "term": null}
+{"t": "make the numbers huge so i can see from the floor", "term": null}
+{"t": "thx thats perfect", "term": null}
+{"t": "build a dashboard for my shopify sales", "term": null}
+{"t": "the numbers are different from what shopify says", "term": null}
+{"t": "too much blank space, i want way more on one screen", "term": "information density"}
+{"t": "can it show last month vs this month", "term": null}
+{"t": "make a fantasy rpg where i can pick a class", "term": null}
+{"t": "the warrior is way stronger than the mage", "term": null}
+{"t": "i want skills i unlock with points that branch out like a tree", "term": "skill tree"}
+{"t": "name the first town oakhollow", "term": null}
+{"t": "write an email to my landlord about the broken heater", "term": null}
+{"t": "make it angrier but still polite", "term": null}
+{"t": "he said next week, what do i say back", "term": null}
+{"t": "is he legally allowed to do that", "term": null}
+{"t": "make an app to split bills with roommates", "term": null}
+{"t": "jake moved out, how do i remove him", "term": null}
+{"t": "its still not working", "term": null}
+{"t": "you said it was fixed but you didnt even test it, run it and show me", "term": "verification"}
+{"t": "make a snake game but in 3d", "term": null}
+{"t": "the camera makes me dizzy", "term": null}
+{"t": "the snake should get longer when it eats apples", "term": null}
+{"t": "it runs super slow on my laptop", "term": null}
+{"t": "i need a poster for the school bake sale on friday", "term": null}
+{"t": "the title isnt centered", "term": null}
+{"t": "use the school colors blue and gold", "term": null}
+{"t": "can you make it a4 so i can print it", "term": null}
+{"t": "make me a website where people vote on the best taco in town", "term": null}
+{"t": "someone voted 300 times lol", "term": null}
+{"t": "add a map", "term": null}
+{"t": "show the top 3 in bigger boxes", "term": null}
+{"t": "animate my logo for an instagram post", "term": null}
+{"t": "it moves too stiff, starts and stops like a robot", "term": "easing"}
+{"t": "make it 5 seconds", "term": null}
+{"t": "export it as a gif please", "term": null}
+{"t": "make a language learning app for my grandma, she speaks albanian", "term": null}
+{"t": "she cant read the light grey text", "term": "contrast ratio"}
+{"t": "buttons in albanian too", "term": null}
+{"t": "the audio for the word water is wrong", "term": null}
+{"t": "write a business plan for a food truck", "term": null}
+{"t": "my numbers are in this file", "term": null}
+{"t": "too long nobody is gonna read 30 pages", "term": null}
+{"t": "give me a super short version my boss would get in ten seconds", "term": "stakeholder summary"}
+{"t": "make a pokemon style game with bugs", "term": null}
+{"t": "i keep getting the same common beetle, how rare is the gold one", "term": null}
+{"t": "if you dont get a rare one after 50 tries just give one for sure", "term": null}
+{"t": "walking back to the first town every time takes ages, let me teleport to places ive been", "term": "fast travel"}
+{"t": "create a notes app like notion but simpler", "term": null}
+{"t": "my notes disappeared after i refreshed", "term": null}
+{"t": "i deleted one by accident and cant get it back", "term": null}
+{"t": "i want to use it on the plane with no wifi and have it sync after", "term": "offline-first"}
+{"t": "make a music visualizer for my song", "term": null}
+{"t": "the colors are ugly", "term": null}
+{"t": "bars should be a circle", "term": null}
+{"t": "it stops halfway through the track", "term": null}
+{"t": "can you make a discord bot that posts memes", "term": null}
+{"t": "it posted the same meme 5 times", "term": null}
+{"t": "only in the memes channel", "term": null}
+{"t": "where do i put the token thing", "term": null}
+{"t": "help me write a college essay about moving to a new country", "term": null}
+{"t": "i dont want it to be a sob story", "term": null}
+{"t": "the first line is cringe", "term": null}
+{"t": "is 700 words too many if the limit is 650", "term": null}
+{"t": "build a flashcards site for my kanji", "term": null}
+{"t": "only show cards i got wrong", "term": null}
+{"t": "let me do everything with the keyboard, no mouse", "term": "keyboard navigation"}
+{"t": "import from this anki file", "term": null}
+{"t": "make a video explaining how my app works", "term": null}
+{"t": "its just my face talking the whole time, show other footage over it", "term": "b-roll"}
+{"t": "cut all the ums and silences", "term": "jump cut"}
+{"t": "the subtitles are 1 second late", "term": null}
+{"t": "make a farm game where you grow weird vegetables", "term": null}
+{"t": "what do i do after i plant the first one, theres nothing to do", "term": null}
+{"t": "make the carrots have faces", "term": null}
+{"t": "the grass looks like the same square repeated over and over", "term": "texture tiling"}
+{"t": "make a weather app with a cute duck", "term": null}
+{"t": "the duck should wear a raincoat when it rains", "term": null}
+{"t": "its showing fahrenheit i want celsius", "term": null}
+{"t": "when its loading its just white, put those grey boxes there", "term": "skeleton screen"}
+{"t": "make me an invoice template for freelance design", "term": null}
+{"t": "add vat 20 percent", "term": null}
+{"t": "my name is spelled with one L", "term": null}
+{"t": "can clients pay from the pdf", "term": null}
+{"t": "i want a website for my nonprofit that saves turtles", "term": null}
+{"t": "people land on it and dont know where to donate", "term": null}
+{"t": "use the turtle photo for the background", "term": null}
+{"t": "the top part doesnt even say what we do", "term": "hero section"}
+{"t": "build an app where my students hand in homework", "term": null}
+{"t": "students can see each others grades, that cant happen", "term": "row-level security"}
+{"t": "i want a due date on each one", "term": null}
+{"t": "can parents log in too", "term": null}
+{"t": "write product descriptions for 12 handmade soaps", "term": null}
+{"t": "they all start the same way", "term": null}
+{"t": "dont say luxurious ever again", "term": null}
+{"t": "make number 7 funnier", "term": null}
+{"t": "make an expense tracker for my small company", "term": null}
+{"t": "i need to see who changed an amount and when they did it", "term": "audit log"}
+{"t": "receipts from my camera should fill in the amount", "term": null}
+{"t": "let my accountant see it but not edit", "term": null}
+{"t": "make a browser game where you run a lemonade stand", "term": null}
+{"t": "i dont get what the sliders do", "term": null}
+{"t": "weather should change how many people come", "term": null}
+{"t": "save my game when i close the tab", "term": null}
+{"t": "can you clean up this code its a mess", "term": null}
+{"t": "no you broke the login", "term": null}
+{"t": "it has to work exactly the same as before, just cleaner", "term": "refactor"}
+{"t": "ok put it back how it was", "term": null}
+{"t": "make a wedding invite website for us", "term": null}
+{"t": "the countdown is off by one day", "term": null}
+{"t": "rsvp should ask about allergies", "term": null}
+{"t": "our song should play when you open it", "term": null}
+{"t": "i want to make a roguelike in the sewers", "term": null}
+{"t": "every run is the same rooms, i want new ones made each time", "term": "procedural generation"}
+{"t": "when you die you should lose everything and start over", "term": "permadeath"}
+{"t": "rats need to be scarier", "term": null}
+{"t": "make an ad for my car wash for tiktok", "term": null}
+{"t": "nobody would watch this past 2 seconds", "term": null}
+{"t": "the car should be wet then suddenly clean", "term": null}
+{"t": "put our address at the end", "term": null}
+{"t": "make a reading list app where i scan the book barcode", "term": null}
+{"t": "it doesnt recognize half of my books", "term": null}
+{"t": "let me rate with half stars", "term": null}
+{"t": "load more as i scroll instead of the page buttons", "term": "infinite scroll"}
+{"t": "make a chess game i can play against the computer", "term": null}
+{"t": "the computer is way too good", "term": null}
+{"t": "it let me move my king into check", "term": null}
+{"t": "whole page freezes while its thinking", "term": "off the main thread"}
+{"t": "build a site for our apartment building to post notices", "term": null}
+{"t": "old people live here so make it easy", "term": null}
+{"t": "let me pin one at the top", "term": null}
+{"t": "i want to log in with just an email link, no password", "term": "magic link"}
+{"t": "make a horse racing betting game with fake money", "term": null}
+{"t": "the horses all finish at the same time", "term": null}
+{"t": "let me name my horse", "term": null}
+{"t": "the horses legs are not moving", "term": null}
+{"t": "make me a logo for a coffee cart called slow drip", "term": null}
+{"t": "hmm not feeling any of these", "term": null}
+{"t": "the third one but without the cup", "term": null}
+{"t": "can i get it with a see through background", "term": null}
+{"t": "make a survival game on a tiny island", "term": null}
+{"t": "let me chop trees", "term": null}
+{"t": "running forever is too easy, i should get tired", "term": "stamina"}
+{"t": "water looks like blue plastic", "term": null}
+{"t": "build a crm for my real estate stuff", "term": null}
+{"t": "i have 4000 contacts in excel", "term": null}
+{"t": "its really laggy when i scroll the full list of thousands of people", "term": "virtualization"}
+{"t": "remind me to call people back", "term": null}
+{"t": "make an explainer about how vaccines work for kids", "term": null}
+{"t": "where did you get that number, you made it up", "term": "no fabrication"}
+{"t": "dont invent facts, tell me if you dont know", "term": "no fabrication"}
+{"t": "use a castle and soldiers as the comparison", "term": null}
+{"t": "make a mystery game in a hotel", "term": null}
+{"t": "the killer is obvious from the start", "term": null}
+{"t": "tell the story through the rooms and stuff lying around instead of text", "term": "environmental storytelling"}
+{"t": "the lobby needs a creepy painting", "term": null}
+{"t": "create a job board for nurses in toronto", "term": null}
+{"t": "search runs on every letter i type, make it wait till im done", "term": "debounce"}
+{"t": "jobs older than 30 days should go away", "term": null}
+{"t": "add salary range to each post", "term": null}
+{"t": "make a basketball game with just one button", "term": null}
+{"t": "the ball should squish when it hits the floor", "term": "squash and stretch"}
+{"t": "i can never score from far", "term": null}
+{"t": "dunks need to feel insane", "term": null}
+{"t": "make my thesis intro sound better", "term": null}
+{"t": "you changed my meaning in paragraph two", "term": null}
+{"t": "only fix the grammar i asked about and leave everything else alone", "term": "scope"}
+{"t": "is this apa 7 or 6", "term": null}
+{"t": "make a pixel art city builder", "term": null}
+{"t": "roads dont connect at corners", "term": null}
+{"t": "people should complain when theres no park", "term": null}
+{"t": "how do i make more money in the game", "term": null}
+{"t": "make a dating app but for dogs", "term": null}
+{"t": "swipe should feel more fun", "term": null}
+{"t": "the dogs card should tilt when i drag it", "term": null}
+{"t": "if both like each other show a big match screen", "term": null}
+{"t": "make a 3d model viewer for my furniture", "term": null}
+{"t": "the chair is floating above the floor", "term": null}
+{"t": "make the corners and where stuff touches a bit darker so it looks real", "term": "ambient occlusion"}
+{"t": "edges of the table look jagged like little stairs", "term": "anti-aliasing"}
+{"t": "i want an app that tells me what to cook", "term": null}
+{"t": "stop asking me questions and just finish the whole thing", "term": "persistence"}
+{"t": "no pork in any of them", "term": null}
+{"t": "how much would this cost to run every month", "term": null}
+{"t": "make a site to track my kids allowance", "term": null}
+{"t": "two kids, mia and leo", "term": null}
+{"t": "let them request money", "term": null}
+{"t": "it says NaN next to leo", "term": null}
+{"t": "make a game where you are a ghost scaring people", "term": null}
+{"t": "people just stand there when i scare them", "term": null}
+{"t": "when i walk off the edge i want a tiny bit of time where i can still jump", "term": "coyote time"}
+{"t": "my nephew said its mid", "term": null}
+{"t": "make a slideshow for my grandpas funeral", "term": null}
+{"t": "slower please and softer", "term": null}
+{"t": "the photo of him in the navy should be last", "term": null}
+{"t": "is there a way to play it on the tv", "term": null}
+{"t": "build a helpdesk for my it team", "term": null}
+{"t": "everyone should sign in with their work account", "term": "single sign-on"}
+{"t": "tickets need a priority high medium low", "term": null}
+{"t": "email me when a new one comes", "term": null}
+{"t": "make a parkour game on rooftops", "term": null}
+{"t": "i wanna jump off walls to get higher", "term": "wall jump"}
+{"t": "i fall through the third roof", "term": null}
+{"t": "the wind sound is nice but too loud", "term": null}
+{"t": "make a comparison of electric bikes under 2000", "term": null}
+{"t": "just tell me the good and bad of each one", "term": "trade-offs"}
+{"t": "does the second one fold", "term": null}
+{"t": "put it in a table", "term": null}
+{"t": "make a menu for my thai restaurant", "term": null}
+{"t": "prices are wrong on the curries", "term": null}
+{"t": "add little chili icons for spicy", "term": null}
+{"t": "can people open it with a qr code", "term": null}
+{"t": "make a tycoon game about a museum", "term": null}
+{"t": "visitors should give money when they see a dinosaur", "term": null}
+{"t": "too many buttons at once, hide the advanced stuff till later", "term": "progressive disclosure"}
+{"t": "rename it to dusty bones", "term": null}
+{"t": "i want to redesign my blog", "term": null}
+{"t": "everything is squished together, needs room to breathe", "term": "whitespace"}
+{"t": "keep the old links working", "term": null}
+{"t": "the menu should stay on top when i scroll down", "term": "sticky header"}
+{"t": "make a script that renames all my photos by date", "term": null}
+{"t": "it skipped the ones from my old phone", "term": null}
+{"t": "dont delete the originals", "term": null}
+{"t": "before you do anything tell me your plan", "term": "plan first"}
+{"t": "make a multiplayer tag game", "term": null}
+{"t": "someone was cheating and set their speed to 9999", "term": "anti-cheat"}
+{"t": "it lags when more than 4 people join", "term": null}
+{"t": "new players get destroyed by the good ones, match people the same level", "term": "matchmaking"}
+{"t": "can you make this 3d character look like an anime cartoon with outlines", "term": "cel shading"}
+{"t": "the hair is clipping through her shoulder", "term": "clipping"}
+{"t": "her eyes are too far apart", "term": null}
+{"t": "make her wave at the camera", "term": null}
+{"t": "make an inventory app for my garage shop", "term": null}
+{"t": "i typed minus 5 and it let me", "term": null}
+{"t": "its slow every time i open the parts page", "term": null}
+{"t": "the api key is just sitting in the code, is that bad", "term": null}
+{"t": "make a landing page for my course on excel", "term": null}
+{"t": "the button says submit, that sounds dumb", "term": null}
+{"t": "move the price lower down", "term": null}
+{"t": "theres 6 different buttons and people dont know which one to press", "term": "call to action"}
+{"t": "fix the bug where login fails sometimes", "term": null}
+{"t": "it only happens like 1 in 10 times, depends which request finishes first", "term": "race condition"}
+{"t": "it also logs me out after like a minute", "term": null}
+{"t": "ok i think its good now, whats next", "term": null}
+{"t": "make a travel blog with a map of where ive been", "term": null}
+{"t": "only 11 countries so far", "term": null}
+{"t": "clicking a photo should make it grow into the full page", "term": "shared element transition"}
+{"t": "the pin for japan is in the ocean", "term": null}
+{"t": "help me launch my app next week", "term": null}
+{"t": "its way too much for a week, whats the smallest version we can launch", "term": "MVP"}
+{"t": "who should i tell first", "term": null}
+{"t": "write me a tweet about it", "term": null}
+{"t": "make a boss fight against a giant crab", "term": null}
+{"t": "he should get angrier and use new attacks when his health gets low", "term": "boss phases"}
+{"t": "i cant tell when hes about to hit me", "term": "telegraphing"}
+{"t": "crab claws should break off", "term": null}
+{"t": "make a form for summer camp signups", "term": null}
+{"t": "it only tells me the phone is wrong after i press submit, tell me while im typing", "term": "inline validation"}
+{"t": "add tshirt sizes", "term": null}
+{"t": "parents need to sign it", "term": null}
+{"t": "turn my essay into a short video script", "term": null}
+{"t": "use simple words", "term": null}
+{"t": "the hook is weak", "term": null}
+{"t": "this is too safe, go way crazier with it", "term": "ambition"}
+{"t": "make a clothing store site", "term": null}
+{"t": "when i click add to cart stuff jumps around and i hit the wrong thing", "term": "layout shift"}
+{"t": "size chart please", "term": null}
+{"t": "photos should be packed like pinterest", "term": "masonry layout"}
+{"t": "make a haunted house walkthrough in 3d", "term": null}
+{"t": "i want beams of light coming through the windows with dust", "term": "volumetric lighting"}
+{"t": "two walls keep flickering where they overlap", "term": "z-fighting"}
+{"t": "the door creaks every single time, too much", "term": null}
+{"t": "make a workout timer", "term": null}
+{"t": "beep at 3 2 1", "term": null}
+{"t": "start button is hidden behind the keyboard", "term": null}
+{"t": "write down where we are so i can continue in a new chat", "term": "handoff"}

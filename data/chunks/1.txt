@@ -1,0 +1,24 @@
+cel shading | 3d that looks like a cartoon or anime with flat shadows and outlines
+low poly | simple chunky 3d shapes with few triangles
+pixel art | old school blocky retro 8 bit graphics
+global illumination | light should bounce off walls and color nearby things
+ambient occlusion | soft dark shadows in corners and where things touch
+volumetric lighting | visible beams of light through dust or fog, god rays
+rim light | a glowing edge of light around the character so they stand out from the background
+bloom | bright things glow and bleed light
+motion blur | fast things smear across the frame
+depth of field | the background goes blurry and only the subject is sharp
+color grading | give the whole picture a mood or movie tint
+film grain | tiny noise so it looks like an old movie shot on film
+particle effects | sparks, dust, smoke and debris flying around
+normal maps | make flat surfaces look bumpy and detailed without more geometry
+level of detail | far away things should be simpler so it runs faster
+z-fighting | two surfaces flicker and fight in the same spot
+clipping | things poke through each other, like a cape or sword going through the body
+texture tiling | the ground looks like the same square repeated over and over
+anti-aliasing | edges look jagged like stairs
+subsurface scattering | skin looks like plastic, should glow through a bit like ears against the sun
+silhouette | you can tell who a character is just from the outline or shadow
+uncanny valley | the face looks almost real but creepy
+three-point lighting | the subject is lit flat and boring, want main light, fill, and back light
+golden hour | warm orange low sun just before sunset

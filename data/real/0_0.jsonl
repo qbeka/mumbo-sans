@@ -1,0 +1,420 @@
+{"t": "it needs more color", "term": null}
+{"t": "can you make it smoother", "term": null}
+{"t": "it wont let me click the start button", "term": null}
+{"t": "chat says add a tax collector boss, do it", "term": null}
+{"t": "can you make the sword bigger", "term": null}
+{"t": "why does my guy float a little above the ground", "term": null}
+{"t": "the pirate ship should actually sail", "term": null}
+{"t": "add a map so i know where i am", "term": null}
+{"t": "add a car you can actually drive", "term": null}
+{"t": "when the bad guys die they should flop over all floppy instead of just disappearing", "term": "ragdoll"}
+{"t": "can you make the logo say snack attack in big letters", "term": null}
+{"t": "can you explain what you just did", "term": null}
+{"t": "my arrows dont do damage", "term": null}
+{"t": "put my name on the trophy", "term": null}
+{"t": "is that gonna cost me money", "term": null}
+{"t": "did you save it", "term": null}
+{"t": "make the volcano erupt every two minutes", "term": null}
+{"t": "my viewers say its too easy", "term": null}
+{"t": "my characters skin looks like shiny plastic", "term": "subsurface scattering"}
+{"t": "i want a secret code on the piano", "term": null}
+{"t": "add a health bar", "term": null}
+{"t": "i want a level made of cheese", "term": null}
+{"t": "the score numbers jiggle side to side every time they change", "term": "tabular figures"}
+{"t": "what does the blue potion do", "term": null}
+{"t": "the timer goes negative", "term": null}
+{"t": "can you write the description for my game page", "term": null}
+{"t": "hello are you there", "term": null}
+{"t": "ok chat voted, the villain is a goose", "term": null}
+{"t": "this bug came back again for the third time, make sure it never sneaks back", "term": "regression test"}
+{"t": "can the parrot only talk sometimes", "term": null}
+{"t": "make it look like a warm sunset", "term": "golden hour"}
+{"t": "the game starts before i press play", "term": null}
+{"t": "looking up a player in the big save list takes way too long", "term": "database index"}
+{"t": "let me dig with my hands too", "term": null}
+{"t": "finish the whole game without asking me stuff every two seconds", "term": "persistence"}
+{"t": "make the water look real", "term": null}
+{"t": "make a horror game in a school at night", "term": null}
+{"t": "cannonballs go through the other ship", "term": null}
+{"t": "make everything look more 3d", "term": null}
+{"t": "theres no way to tell when the knight is about to swing, he just hits me out of nowhere", "term": "telegraphing"}
+{"t": "the end of my loading animation jumps, it should connect back to the start", "term": "seamless loop"}
+{"t": "you didnt do what i asked", "term": null}
+{"t": "make it multiplayer so my friend can play", "term": null}
+{"t": "it says error line 42", "term": null}
+{"t": "it takes forever to load", "term": null}
+{"t": "chat wants a boss fight right now", "term": null}
+{"t": "can you add a unicorn", "term": null}
+{"t": "change jump to the spacebar", "term": null}
+{"t": "whats the code to open the vault", "term": null}
+{"t": "how many achievements should i have", "term": null}
+{"t": "its so laggy when there are lots of enemies", "term": null}
+{"t": "what do you think of the game so far", "term": null}
+{"t": "the list of all 20000 player scores makes scrolling super choppy", "term": "virtualization"}
+{"t": "can players trade pets", "term": null}
+{"t": "look at my script and tell me why the door wont open", "term": null}
+{"t": "use chunky simple shapes with not many triangles", "term": "low poly"}
+{"t": "the pizza falls off too easy", "term": null}
+{"t": "online it feels so delayed when we punch each other", "term": "netcode rollback"}
+{"t": "dont just start coding, tell me your plan first", "term": "plan first"}
+{"t": "i want stuff like fire spreading to grass and wind pushing it so players come up with crazy tricks", "term": "emergent gameplay"}
+{"t": "can you change the font to something spooky", "term": null}
+{"t": "my friend says the link doesnt work", "term": null}
+{"t": "the score doesnt go up", "term": null}
+{"t": "do i have to pay to publish this", "term": null}
+{"t": "add a lives counter with little hearts", "term": null}
+{"t": "when you touch the flag go to level 2", "term": null}
+{"t": "add a speedrun clock in the corner", "term": null}
+{"t": "can the ghost be friendly", "term": null}
+{"t": "can you do it in spanish", "term": null}
+{"t": "i want a jetpack that runs out of fuel", "term": null}
+{"t": "the daily reward is broken", "term": null}
+{"t": "perfect dont touch it", "term": null}
+{"t": "add a mini game inside the game", "term": null}
+{"t": "let viewers spawn monsters by typing in chat", "term": null}
+{"t": "write a story for my game about a lost astronaut", "term": null}
+{"t": "can you explain what a variable is like im five", "term": "plain language"}
+{"t": "the controls feel weird", "term": null}
+{"t": "make the map way bigger", "term": null}
+{"t": "let me lock onto one enemy so the camera stays on him while i circle around", "term": "lock-on"}
+{"t": "can i be the alien", "term": null}
+{"t": "make a trailer for it", "term": null}
+{"t": "my wifi is bad today", "term": null}
+{"t": "the camera is so jerky when it follows me, make it glide after me smoothly", "term": "camera lag"}
+{"t": "white text on the yellow sky is impossible to read", "term": "contrast ratio"}
+{"t": "new chat messages should just show up without me refreshing the page", "term": "websocket"}
+{"t": "the drawbridge wont go down", "term": null}
+{"t": "the shop should sell three hats and a sword", "term": null}
+{"t": "i wanna sell tickets at the front gate", "term": null}
+{"t": "why are you taking so long", "term": null}
+{"t": "the play button should be way bigger", "term": null}
+{"t": "the screen should shake when the bomb goes off", "term": "screen shake"}
+{"t": "how much is a ticket supposed to be", "term": null}
+{"t": "nah that aint it", "term": null}
+{"t": "it only happens sometimes and i cant figure out when", "term": null}
+{"t": "can the coins be purple instead", "term": null}
+{"t": "you just broke the jumping when you added the shop", "term": null}
+{"t": "ok what about a game where you dig to the center of the earth", "term": null}
+{"t": "write down where we are so i can paste it into a new chat tomorrow", "term": "handoff"}
+{"t": "move the score to the left side", "term": null}
+{"t": "ok thats enough for today bye", "term": null}
+{"t": "whats better for my game, coins or gems, and whats good and bad about each", "term": "trade-offs"}
+{"t": "ok so how does the coin thing actually work, walk me through it one step at a time cause im lost", "term": "rubber duck"}
+{"t": "make the eggs cost 100 coins", "term": null}
+{"t": "my screen is all blurry", "term": null}
+{"t": "the fireball goes the wrong direction", "term": null}
+{"t": "the planet isnt spinning", "term": null}
+{"t": "can we add a second floor to my house", "term": null}
+{"t": "idk its just kinda boring", "term": null}
+{"t": "make the npcs walk around the town", "term": null}
+{"t": "in the replay go slow motion on the hit then speed back up", "term": "speed ramp"}
+{"t": "who wins if we both get the last cow", "term": null}
+{"t": "you rewrote my whole game just to change one number, only change the tiny thing", "term": "smallest change"}
+{"t": "every 10 coins should give you an extra life", "term": null}
+{"t": "why is my horse upside down", "term": null}
+{"t": "make the grass move in the wind", "term": null}
+{"t": "can we have a winning screen with confetti", "term": null}
+{"t": "the money counter is wrong", "term": null}
+{"t": "add an invisible wall around the edge", "term": null}
+{"t": "here are three levels i made, make more in exactly that style", "term": "few-shot examples"}
+{"t": "where do i put the dangerous path", "term": null}
+{"t": "can you put my face on the billboard", "term": null}
+{"t": "slow down the enemy bullets", "term": null}
+{"t": "can the newbies not get matched with the sweaty players", "term": "matchmaking"}
+{"t": "how do i save my game", "term": null}
+{"t": "the snail should be super slow as a joke", "term": null}
+{"t": "the gravity is too floaty", "term": null}
+{"t": "add some sparks and dust when i drift", "term": null}
+{"t": "the door to the trophy room is locked forever", "term": null}
+{"t": "thats sick keep going", "term": null}
+{"t": "you said it works but did you even try it, run it and show me", "term": "verification"}
+{"t": "i pressed jump right before landing and nothing happened, it should still count", "term": "input buffering"}
+{"t": "whats all the stuff that could mess up if we change the gravity now", "term": "second-order effects"}
+{"t": "make the snow look snowy", "term": null}
+{"t": "when you beat the boss it should play a little dance", "term": null}
+{"t": "the wizard is standing on his own table", "term": null}
+{"t": "my mom says i have 10 more minutes", "term": null}
+{"t": "so like a snake game but multiplayer", "term": null}
+{"t": "you figure out the same enemy path over and over, save it and reuse it", "term": "caching"}
+{"t": "add more levels", "term": null}
+{"t": "we both edited the same level and my stuff got erased by hers", "term": "conflict resolution"}
+{"t": "make the next boss harder for the speedrunners", "term": null}
+{"t": "if i close the menu while its still opening it should just reverse instead of finishing first", "term": "interruptible animation"}
+{"t": "the volcano never erupts", "term": null}
+{"t": "when you hover over a potion it should say what it does", "term": "tooltip"}
+{"t": "i wanna make a racing game with shopping carts", "term": null}
+{"t": "the whole game is in one giant script and its a mess", "term": "separation of concerns"}
+{"t": "the rocket flies into the camera", "term": null}
+{"t": "i want an obby but the floor is jelly", "term": null}
+{"t": "whats your favorite game", "term": null}
+{"t": "there is a bunch of leftover stuff from the old shop that nothing uses anymore", "term": "dead code"}
+{"t": "dont change anything else, just the color of the hat", "term": "scope"}
+{"t": "that looks so bad lol", "term": null}
+{"t": "the trees look like the same tree copy pasted", "term": null}
+{"t": "start the video right in the middle of the action before any title", "term": "cold open"}
+{"t": "thanks that worked", "term": null}
+{"t": "make the cuts in the trailer hit on the beat", "term": "beat sync"}
+{"t": "wait what did you just change", "term": null}
+{"t": "why does digging take so long", "term": null}
+{"t": "is my idea good", "term": null}
+{"t": "why did you delete my castle", "term": null}
+{"t": "make the spikes kill you instantly", "term": null}
+{"t": "my respawn puts me in the water", "term": null}
+{"t": "let people sign in with just a link sent to their email, no password", "term": "magic link"}
+{"t": "show gray placeholder boxes while the levels list is loading instead of that spinny thing", "term": "skeleton screen"}
+{"t": "yo make me a tycoon game about a lemonade stand", "term": null}
+{"t": "make it so there are different kinds of zombies, some fast some big and slow, theyre all the same rn", "term": "enemy variety"}
+{"t": "get one level fully working start to finish before making the other nine", "term": "vertical slice"}
+{"t": "no not like that", "term": null}
+{"t": "my viewers are spamming the spawn button a million times a second", "term": "rate limiting"}
+{"t": "brb chat is asking something", "term": null}
+{"t": "i want it to look like minecraft but with cats", "term": null}
+{"t": "the game wont open on my tablet", "term": null}
+{"t": "make a level with lava and moving platforms", "term": null}
+{"t": "bro the door is upside down", "term": null}
+{"t": "play a trumpet when you win", "term": null}
+{"t": "the heart button is in a weird spot", "term": null}
+{"t": "i need a pause menu", "term": null}
+{"t": "the game gets slower and slower the longer i leave it open", "term": "memory leak"}
+{"t": "the zoom is too close", "term": null}
+{"t": "the text is too small", "term": null}
+{"t": "the hamster wheel spins the wrong way", "term": null}
+{"t": "i dug at the x and got nothing", "term": null}
+{"t": "add a leaderboard so chat can see whos winning", "term": null}
+{"t": "can we have a volcano that erupts sometimes", "term": null}
+{"t": "my horse is inside the wall again", "term": null}
+{"t": "i want to spend my points on upgrades that branch out into different paths", "term": "skill tree"}
+{"t": "the game crashes when i type my name", "term": null}
+{"t": "can the lemonade price go up if its hot outside", "term": null}
+{"t": "the jump animation looks stiff, he should squish when he lands and stretch when he goes up", "term": "squash and stretch"}
+{"t": "the ai helper in my game makes you wait ages, show the words as they come in", "term": "streaming"}
+{"t": "can you put the clock somewhere else", "term": null}
+{"t": "let me climb ladders", "term": null}
+{"t": "ok cool what now", "term": null}
+{"t": "how long did that take you", "term": null}
+{"t": "make the words bigger for my grandpa", "term": null}
+{"t": "the parrot wont shut up", "term": null}
+{"t": "there are like a hundred settings on the first screen, hide the extra ones until someone wants them", "term": "progressive disclosure"}
+{"t": "can you make the guy jump higher", "term": null}
+{"t": "the alien ship should beam up cows", "term": null}
+{"t": "can you undo that last thing", "term": null}
+{"t": "make the gun shoot faster", "term": null}
+{"t": "can it be underwater instead", "term": null}
+{"t": "make the lava hurt you", "term": null}
+{"t": "whoever is in last place in the race should secretly get a little speed boost so its closer", "term": "rubber banding"}
+{"t": "go back to before the volcano", "term": null}
+{"t": "make a button that resets the level", "term": null}
+{"t": "i got stuck in the chair", "term": null}
+{"t": "how do i invite my cousin", "term": null}
+{"t": "it looks fine on the computer but on my phone half the buttons are off the screen", "term": "responsive layout"}
+{"t": "i dont like the sound when you die", "term": null}
+{"t": "make the chicken explode into feathers", "term": null}
+{"t": "make me a game where you are a cat that knocks stuff off tables", "term": null}
+{"t": "i want the gummy bears to be the bad guys", "term": null}
+{"t": "turn the shark into a whale", "term": null}
+{"t": "this is so good i love it", "term": null}
+{"t": "the ship leaves without me", "term": null}
+{"t": "my score goes back to zero when i close the game", "term": null}
+{"t": "hold on im eating", "term": null}
+{"t": "add a trophy room", "term": null}
+{"t": "put a glowing edge around my guy so he doesnt blend into the dark cave", "term": "rim light"}
+{"t": "when i buy the skin it takes my coins but i dont get the skin", "term": null}
+{"t": "can you add sound effects when you collect stuff", "term": null}
+{"t": "ok that snail is perfect", "term": null}
+{"t": "its missing something but idk what", "term": null}
+{"t": "it just looks like every other ai game, give it its own style", "term": "art direction"}
+{"t": "the whole screen freezes while it makes the new world", "term": "off the main thread"}
+{"t": "make the blue potion turn you tiny", "term": null}
+{"t": "i keep bouncing out of the map", "term": null}
+{"t": "can there be weather like rain and snow", "term": null}
+{"t": "can you make me admin", "term": null}
+{"t": "how will we know when the game is actually finished, you keep saying done and it isnt", "term": "definition of done"}
+{"t": "ok now add a shop", "term": null}
+{"t": "add a dog that follows you around", "term": null}
+{"t": "change the title to super frog bros", "term": null}
+{"t": "my little brother keeps winning because he has the fast car, make it fair", "term": null}
+{"t": "let me pick my characters color at the start", "term": null}
+{"t": "draw me a cooler looking sword", "term": null}
+{"t": "the game should save while i keep playing instead of making me wait", "term": "background job"}
+{"t": "the arrow keys and wasd are swapped", "term": null}
+{"t": "i want a boss that is a giant angry toaster", "term": null}
+{"t": "my guy is stuck in the swing pose", "term": null}
+{"t": "remind me what we did yesterday", "term": null}
+{"t": "what if two people grab the same sword at the exact same time and both get it", "term": "race condition"}
+{"t": "look at what you made and be honest about what sucks then fix it", "term": "self-critique"}
+{"t": "why did my candy turn into cubes", "term": null}
+{"t": "my cousin is blind, can the menus work with his screen reader", "term": "screen reader support"}
+{"t": "the health bar is stuck at full even when i get hit", "term": null}
+{"t": "the customers should get mad if they wait too long", "term": null}
+{"t": "add a mount you can ride like a giant snail", "term": null}
+{"t": "the boss just does the same one attack the whole fight, i want him to get crazier when hes low", "term": "boss phases"}
+{"t": "add a daily reward thing", "term": null}
+{"t": "the mouse in the cheese level is scary", "term": null}
+{"t": "its too dark i cant see anything", "term": null}
+{"t": "make a level editor where you drag the blocks around with your mouse", "term": null}
+{"t": "can you make the text say you win instead", "term": null}
+{"t": "can u add a wizard that sells potions", "term": null}
+{"t": "i cant tell what things i can actually click on", "term": "affordance"}
+{"t": "can the new update only go to a few players first to see if it breaks", "term": "canary release"}
+{"t": "there should be more zombies", "term": null}
+{"t": "it searches every single letter while im still typing, wait till i stop", "term": "debounce"}
+{"t": "make the boss health 500", "term": null}
+{"t": "make the cheese bouncy", "term": null}
+{"t": "the you win screen shows up when i lose", "term": null}
+{"t": "lol the frog is huge", "term": null}
+{"t": "whats a script", "term": null}
+{"t": "now im tiny forever help", "term": null}
+{"t": "what if someones name is all emojis or really really long or blank", "term": "edge cases"}
+{"t": "the settings button is missing", "term": null}
+{"t": "whats the biggest map you can make", "term": null}
+{"t": "the dragon should breathe ice not fire", "term": null}
+{"t": "the guy is facing backwards when he walks", "term": null}
+{"t": "the chests give me legendary stuff way too much, i wanna control how rare things are", "term": "loot table"}
+{"t": "the other player is invisible to me", "term": null}
+{"t": "can you do a tower defense with vegetables", "term": null}
+{"t": "the car goes through the wall", "term": null}
+{"t": "now theres an invisible wall in the middle", "term": null}
+{"t": "my mouse is moving the wrong way", "term": null}
+{"t": "can it look like anime, with the black outlines and flat shading", "term": "cel shading"}
+{"t": "put the chest next to the big rock", "term": null}
+{"t": "will this work on xbox", "term": null}
+{"t": "after like five minutes my friends get bored and quit, theres nothing to make them keep going", "term": "core loop"}
+{"t": "what happens if like a thousand viewers join at once", "term": "load testing"}
+{"t": "it was working yesterday and now its not", "term": null}
+{"t": "tell me what youre gonna do before you touch my game", "term": "plan first"}
+{"t": "nothing happens when i press e", "term": null}
+{"t": "add a discord link", "term": null}
+{"t": "i liked it better yesterday", "term": null}
+{"t": "make the treasure map show an x", "term": null}
+{"t": "block swear words in the name box", "term": null}
+{"t": "add penguins to the zoo", "term": null}
+{"t": "cut out all the ums and dead pauses in my video", "term": "jump cut"}
+{"t": "when the inventory is empty it just looks broken, its a blank box", "term": "empty state"}
+{"t": "make everything candy themed", "term": null}
+{"t": "what should the thumbnail look like", "term": null}
+{"t": "keep going until the whole level is done, dont stop to check with me", "term": "persistence"}
+{"t": "chat is that supposed to happen", "term": null}
+{"t": "level 3 is broken", "term": null}
+{"t": "keep the coin counter bar stuck at the top when i scroll the shop", "term": "sticky header"}
+{"t": "put a little rocket flying around the title", "term": null}
+{"t": "the dance animation is broken", "term": null}
+{"t": "that popup keeps blocking the whole game and its so annoying", "term": "modal"}
+{"t": "can you make the enemies chase me only when i get close instead of from across the whole map", "term": "aggro range"}
+{"t": "the chat box is covering my character", "term": null}
+{"t": "the penguins are too big for the pool", "term": null}
+{"t": "can u fix the thing from before", "term": null}
+{"t": "add a tutorial with an arrow pointing at the door", "term": null}
+{"t": "make the giraffe say hi when you walk up", "term": null}
+{"t": "make a game where you run a zoo", "term": null}
+{"t": "do it again but better", "term": null}
+{"t": "my inventory is empty even though i picked stuff up", "term": null}
+{"t": "is the code messy", "term": null}
+{"t": "the face on my character is almost real but it creeps me out", "term": "uncanny valley"}
+{"t": "chat wants the snail to have a top hat", "term": null}
+{"t": "i didnt ask for a shop", "term": null}
+{"t": "i want it to feel like a real game", "term": null}
+{"t": "hmm can you try something else", "term": null}
+{"t": "people visit my game page and never know what button to press to play", "term": "call to action"}
+{"t": "add more stuff to do on the island", "term": null}
+{"t": "make the sky green for aliens", "term": null}
+{"t": "add a parrot that repeats what i type", "term": null}
+{"t": "i want the map to be different every single time you play", "term": "procedural generation"}
+{"t": "when someone gets me i want to see the replay of how they did it", "term": "kill cam"}
+{"t": "the loading screen is boring", "term": null}
+{"t": "my guy fell through the floor", "term": null}
+{"t": "i got hit like five times in one second and just instantly died, thats not fair", "term": null}
+{"t": "player two cant move", "term": null}
+{"t": "if i spam click buy it charges me like four times", "term": "idempotency"}
+{"t": "are you a real person", "term": null}
+{"t": "add a grappling hook please", "term": null}
+{"t": "make the key glittery and gold", "term": null}
+{"t": "give me ideas for what to add next", "term": null}
+{"t": "the clock keeps going after i finish", "term": null}
+{"t": "give me double jump", "term": null}
+{"t": "why is there two of me", "term": null}
+{"t": "the cow floats forever and never goes in", "term": null}
+{"t": "give my dad a super short version of what we made, he wont read a lot", "term": "stakeholder summary"}
+{"t": "the elevator only goes up", "term": null}
+{"t": "people just hold the attack button forever, make them get tired", "term": "stamina"}
+{"t": "let me name my penguins", "term": null}
+{"t": "the piano plays the wrong notes", "term": null}
+{"t": "my password is just written right there in the code, thats not good right", "term": "secrets management"}
+{"t": "make it more fun", "term": null}
+{"t": "i want the start menu to have a spinning planet", "term": null}
+{"t": "my friends and i all look the same from far away, i cant tell whos who by shape", "term": "silhouette"}
+{"t": "the footsteps sound weird", "term": null}
+{"t": "the camera is inside my head", "term": null}
+{"t": "make it halloween themed", "term": null}
+{"t": "i have an idea for a game about a pizza delivery guy on a skateboard", "term": null}
+{"t": "the fonts are ugly", "term": null}
+{"t": "the reset button doesnt do anything", "term": null}
+{"t": "i opened like 50 eggs and never got the gold one, after enough bad ones it should just give it", "term": "pity timer"}
+{"t": "make a website for my game", "term": null}
+{"t": "the title words should fly in and move to the music", "term": "kinetic typography"}
+{"t": "make the unicorn go faster please", "term": null}
+{"t": "if you block right when they swing it should bounce them back and stun them", "term": "parry"}
+{"t": "it broke again", "term": null}
+{"t": "the enemies are just standing there", "term": null}
+{"t": "i want to kick off the wall to get up to the high part", "term": "wall jump"}
+{"t": "how do i publish it so people can play", "term": null}
+{"t": "i picked up the key but it says i dont have it", "term": null}
+{"t": "the mute button only mutes the music", "term": null}
+{"t": "before you do anything say back to me what you think i want", "term": "restate"}
+{"t": "i want a castle with a moat and a drawbridge", "term": null}
+{"t": "i should be able to hear if the monster is behind me or to the side", "term": "spatial audio"}
+{"t": "i cant move at all now", "term": null}
+{"t": "the floor keeps flickering between two colors when i move", "term": "z-fighting"}
+{"t": "can you make a 3d model of a frog with a sword", "term": null}
+{"t": "you copied the same coin code into like twelve places", "term": "DRY"}
+{"t": "the zombies spawn inside the house", "term": null}
+{"t": "are you sure it works, actually play it yourself and prove it", "term": "verification"}
+{"t": "add a day streak so people come back", "term": null}
+{"t": "the trailer is too long", "term": null}
+{"t": "put a secret room behind the waterfall", "term": null}
+{"t": "the shark keeps eating me at spawn", "term": null}
+{"t": "lets make flappy bird but its my dog", "term": null}
+{"t": "movement feels slippery like ice", "term": null}
+{"t": "when i press like the heart should fill right away not two seconds later", "term": "optimistic UI"}
+{"t": "the music is too loud", "term": null}
+{"t": "the coins spin way too fast", "term": null}
+{"t": "make it way scarier", "term": null}
+{"t": "where is the key supposed to be", "term": null}
+{"t": "i want the sun to go down and everything gets dark while you play", "term": "day-night cycle"}
+{"t": "i want my friend to join with a code", "term": null}
+{"t": "the buttons should do a little bounce wobble and settle when they appear", "term": "spring animation"}
+{"t": "only fix the door dont mess with my map at all", "term": "scope"}
+{"t": "everyone in the stream thinks the jump sound is annoying", "term": null}
+{"t": "the shovel is invisible", "term": null}
+{"t": "have a second ai try to break my game and find all the problems", "term": "adversarial review"}
+{"t": "its super easy and then level 3 is literally impossible", "term": "difficulty curve"}
+{"t": "the lights are flickering", "term": null}
+{"t": "when you click play the screen flashes white before the level shows up", "term": "view transition"}
+{"t": "the play icon should smoothly turn into the pause icon", "term": "morph"}
+{"t": "can i make money from this game", "term": null}
+{"t": "there is a red message at the bottom what does it mean", "term": null}
+{"t": "is this gonna work on my phone", "term": null}
+{"t": "let me zoom out", "term": null}
+{"t": "when bad guys die they dont disappear", "term": null}
+{"t": "make it less scary my sister is crying", "term": null}
+{"t": "W that actually goes hard", "term": null}
+{"t": "i like the old one better, go back", "term": null}
+{"t": "rip the game froze on stream", "term": null}
+{"t": "did you delete the volcano", "term": null}
+{"t": "make the background a city at night", "term": null}
+{"t": "add an inventory with 9 slots like minecraft", "term": null}
+{"t": "explain what the code does without all the big words", "term": "plain language"}
+{"t": "no i meant the other tree", "term": null}
+{"t": "i sent a picture can you see it", "term": null}
+{"t": "the parts of the map i havent been to yet should be all dark", "term": "fog of war"}
+{"t": "you forgot the music", "term": null}
+{"t": "the npc says the same line twice", "term": null}
+{"t": "when you die you should lose all your stuff and start totally over", "term": "permadeath"}
+{"t": "add a mute button", "term": null}
+{"t": "the island feels empty", "term": null}
+{"t": "the chicken is too fast to catch", "term": null}
+{"t": "put a timer at the top", "term": null}
+{"t": "why is everything pink", "term": null}
+{"t": "can i have a pet dragon", "term": null}
+{"t": "make it look like the screenshot i sent", "term": "reference images"}
+{"t": "make it two player on one keyboard", "term": null}
+{"t": "can we name the main guy bob", "term": null}

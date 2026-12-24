@@ -1,0 +1,29 @@
+restate | know what I mean? make sense? tell me what you think I'm asking for
+clarifying questions | I don't know exactly what I want, ask me questions
+plan first | don't just start, tell me what you're going to do first
+definition of done | you say it's finished but it isn't, how do we know it's done
+verification | stop saying it works, actually run it and show me
+self-critique | look at what you made, tell me what's bad about it and fix it
+divergent options | give me a bunch of totally different versions to pick from
+prior art | see how other people have already done this before making it
+reference images | make it look like this picture I'm showing you
+scope | only change what I asked, don't touch the other stuff
+smallest change | you rewrote everything for a one line fix
+parallel agents | send a bunch of you to do it all at the same time
+persistence | don't stop and ask me every two minutes, just finish the whole thing
+adversarial review | have another ai try to tear it apart and find problems
+handoff | write down where we are so a new chat can continue
+context | you're guessing, go look at the files before you answer
+no fabrication | you keep making stuff up
+plain language | explain like I'm five, no jargon
+trade-offs | what's good and bad about each choice
+prototype | make a quick ugly version to see if it's even fun
+MVP | too big, what's the least we can launch with
+ambition | this is mid, go way crazier, blow my mind
+stakeholder summary | make it short so my boss gets it in ten seconds
+pushback | don't just agree with everything I say
+few-shot examples | here are some I like, make more just like them
+structured output | give it back in the exact same format each time so my code can read it
+rubber duck | I'm confused, walk through step by step what happens
+second-order effects | what else could this mess up later on
+first principles | forget how everybody does it, what actually makes sense

@@ -1,0 +1,420 @@
+{"t": "can you run the tests again", "term": null}
+{"t": "it charged the card twice when they double clicked pay", "term": "idempotency"}
+{"t": "why is the build failing on main", "term": null}
+{"t": "bump node to 22 in the dockerfile", "term": null}
+{"t": "this test passes locally then fails in ci like one time in five, nothing changed", "term": "flaky test"}
+{"t": "add a column called deleted_at to users", "term": null}
+{"t": "the app eats more ram the longer it stays open, eventually dies", "term": "memory leak"}
+{"t": "rename getUser to fetchUser everywhere", "term": null}
+{"t": "what does this regex even do", "term": null}
+{"t": "you keep slapping a try catch on it, fix why it actually happens", "term": "root cause"}
+{"t": "ok commit that and push", "term": null}
+{"t": "its doing one query per row in that loop, the db is getting hammered", "term": "n+1 query"}
+{"t": "deploy to staging pls", "term": null}
+{"t": "can you look at the pr comments from sam and address them", "term": null}
+{"t": "search on that column takes forever now that the table is huge", "term": "database index"}
+{"t": "the migration blew up halfway and now half the rows are updated, all or nothing please", "term": "transaction"}
+{"t": "write a sql query for weekly active users by country", "term": null}
+{"t": "dont just start hacking, walk me through what youre gonna do before touching anything", "term": "plan first"}
+{"t": "sometimes it works sometimes not, depends which request comes back first", "term": "race condition"}
+{"t": "where is the auth middleware defined", "term": null}
+{"t": "revert the last commit", "term": null}
+{"t": "you said its fixed but did you even run it, show me", "term": "verification"}
+{"t": "why is this endpoint returning 401", "term": null}
+{"t": "add logging to the payment handler", "term": null}
+{"t": "if their api is down the whole page dies, the rest should still load", "term": "graceful degradation"}
+{"t": "the pandas merge is giving me duplicate rows", "term": null}
+{"t": "when the call fails retry it but wait longer every time", "term": "exponential backoff"}
+{"t": "thats not what i asked, only touch the parser", "term": null}
+{"t": "bro you changed like 14 files, i only asked about the date bug, leave the rest alone", "term": "scope"}
+{"t": "can you explain this stack trace", "term": null}
+{"t": "update the readme with the new env vars", "term": null}
+{"t": "someone could just hammer the login endpoint a million times, stop that", "term": "rate limiting"}
+{"t": "it worked last tuesday, figure out which commit broke it", "term": "bisect"}
+{"t": "the worker keeps crashing with oom on the big csv", "term": null}
+{"t": "kill the port 3000 process", "term": null}
+{"t": "two jobs each hold a lock the other one wants and everything just freezes", "term": "deadlock"}
+{"t": "merge main into my branch and fix conflicts", "term": null}
+{"t": "what's the difference between these two configs", "term": null}
+{"t": "users sit there waiting while we generate the pdf and email it, do that afterwards", "term": "background job"}
+{"t": "typo in the error message, says recieved", "term": null}
+{"t": "we keep polling stripe every 5 seconds, can they just tell us when its done", "term": "webhook"}
+{"t": "is this safe to run on prod", "term": null}
+{"t": "downsample the events table before plotting", "term": null}
+{"t": "write me a dockerfile for this flask app", "term": null}
+{"t": "the old mobile app is still out there, dont break the api for it", "term": "backward compatibility"}
+{"t": "this function is a mess, clean it up but it has to behave exactly the same", "term": "refactor"}
+{"t": "pls fix the type errors", "term": null}
+{"t": "the request just hangs forever when their server never replies", "term": "timeout"}
+{"t": "checkout works but the receipt total is off by a cent", "term": null}
+{"t": "add pagination to /orders, 50 per page", "term": null}
+{"t": "pagination would be nice here, one giant list is too much", "term": "pagination"}
+{"t": "why is postgres using so much cpu", "term": null}
+{"t": "stop calling the recommendations service when its obviously down", "term": "circuit breaker"}
+{"t": "this bug came back for the third time, make sure it cant sneak back again", "term": "regression test"}
+{"t": "convert this notebook into a script", "term": null}
+{"t": "the dashboard recalculates the same totals on every page hit, just remember the result", "term": "caching"}
+{"t": "can you check the logs from last night", "term": null}
+{"t": "whats in the .env file", "term": null}
+{"t": "if two people edit the same record one silently overwrites the other", "term": null}
+{"t": "we have no idea who changed what or when, need that", "term": "audit log"}
+{"t": "dont hard delete stuff, people need to get it back", "term": "soft delete"}
+{"t": "set up github actions to run pytest on every pr", "term": null}
+{"t": "just run all the checks automatically whenever someone pushes", "term": "continuous integration"}
+{"t": "everyone formats code differently and reviews are all nitpicks, automate it", "term": "linter"}
+{"t": "the lockfile has conflicts again", "term": null}
+{"t": "can you add a health check route at /healthz", "term": null}
+{"t": "what happens with empty strings, emojis, negative numbers, you only tested the happy path", "term": "edge cases"}
+{"t": "throw a ton of random garbage at the parser and see what breaks", "term": "property-based test"}
+{"t": "i want something that clicks through signup to checkout like a real user would", "term": "end-to-end test"}
+{"t": "increase the connection pool to 20", "term": null}
+{"t": "why does the cron run twice", "term": null}
+{"t": "shrink this down to the smallest script that still crashes", "term": "minimal reproduction"}
+{"t": "your diff is huge for a one line bug, redo it tiny", "term": "smallest change"}
+{"t": "the ui locks up completely while it parses the file", "term": "off the main thread"}
+{"t": "scrolling the table with 10k rows is super laggy", "term": "virtualization"}
+{"t": "show the llm output as it comes in instead of waiting for the whole thing", "term": "streaming"}
+{"t": "people misspell product names and get zero results", "term": "fuzzy search"}
+{"t": "let users search inside all their uploaded docs for any word", "term": "full-text search"}
+{"t": "searching \"car\" should also find stuff that says vehicle, match on meaning", "term": "semantic search"}
+{"t": "the terraform plan wants to destroy the database, why", "term": null}
+{"t": "can you squash these commits", "term": null}
+{"t": "employees need to log in with their okta account", "term": "single sign-on"}
+{"t": "get rid of passwords, just email them a login link", "term": "magic link"}
+{"t": "if the receiving server is down we lose the event forever, hang on to it and try again", "term": "webhook retry"}
+{"t": "how do i undo a git reset", "term": null}
+{"t": "all our services are in separate repos and it sucks, put them in one", "term": "monorepo"}
+{"t": "dont build all the layers first, get one tiny thing working all the way through", "term": "vertical slice"}
+{"t": "go read the actual code before answering, youre guessing", "term": "context"}
+{"t": "you made up that flag, it doesnt exist, only tell me stuff you can back up", "term": "no fabrication"}
+{"t": "ask me stuff first, i dont really know what i want yet", "term": "clarifying questions"}
+{"t": "you're done when? lets agree on that before you start", "term": "definition of done"}
+{"t": "write down where we are so i can pick this up in a fresh chat", "term": "handoff"}
+{"t": "what are we trading off between redis and just doing it in postgres", "term": null}
+{"t": "give me the upsides and downsides of each option", "term": "trade-offs"}
+{"t": "keep going until the whole thing is finished, stop asking me every step", "term": "persistence"}
+{"t": "spin up a few agents and split up the test files between them", "term": null}
+{"t": "send several of you at this at the same time, its too slow one by one", "term": "parallel agents"}
+{"t": "dont just agree with me, tell me when im wrong", "term": "pushback"}
+{"t": "i dont get it, walk me through what happens step by step when the request comes in", "term": null}
+{"t": "return it in the exact same json shape every time, my script parses it", "term": "structured output"}
+{"t": "i need something short my manager will get without the jargon", "term": "stakeholder summary"}
+{"t": "explain it like im five pls", "term": "plain language"}
+{"t": "tear your own solution apart and then fix whats weak", "term": "self-critique"}
+{"t": "get another model to try and break this before we merge", "term": "adversarial review"}
+{"t": "what else is gonna break down the line if we change this id type", "term": "second-order effects"}
+{"t": "forget how everyone does auth, what actually makes sense for us", "term": "first principles"}
+{"t": "this is way too big, whats the least we can ship", "term": "MVP"}
+{"t": "hack together a throwaway version just to see if the idea holds up", "term": "prototype"}
+{"t": "has anyone already solved this, go look before we build it", "term": "prior art"}
+{"t": "did you read my last message", "term": null}
+{"t": "thanks that worked", "term": null}
+{"t": "lgtm ship it", "term": null}
+{"t": "hm ok sure", "term": null}
+{"t": "morning, where were we", "term": null}
+{"t": "nvm i found it, was a stale cache", "term": null}
+{"t": "just fix it", "term": null}
+{"t": "nope still broken", "term": null}
+{"t": "same error again", "term": null}
+{"t": "why is it slow", "term": null}
+{"t": "make the tests faster", "term": null}
+{"t": "its broken on prod but fine locally", "term": null}
+{"t": "help me debug this", "term": null}
+{"t": "something weird is going on with the queue", "term": null}
+{"t": "can you take a look at utils.py", "term": null}
+{"t": "the graph looks wrong", "term": null}
+{"t": "numbers dont match finance's spreadsheet", "term": null}
+{"t": "make this less ugly", "term": null}
+{"t": "add tests for the invoice module", "term": null}
+{"t": "write a unit test for parse_date", "term": null}
+{"t": "add an index on orders.customer_id", "term": null}
+{"t": "drop the unused index on sessions", "term": null}
+{"t": "wrap the transfer function in a transaction and log the failures", "term": null}
+{"t": "cache the exchange rates for an hour in redis", "term": null}
+{"t": "set the request timeout to 10s", "term": null}
+{"t": "rate limit /api/export to 5 per minute per user", "term": null}
+{"t": "add retries to the s3 upload, max 3", "term": null}
+{"t": "make the stripe webhook handler idempotent and add a test for it", "term": null}
+{"t": "the webhook signature check keeps failing", "term": null}
+{"t": "why is my webhook not firing", "term": null}
+{"t": "can you rotate the api keys", "term": null}
+{"t": "generate types from the openapi spec", "term": null}
+{"t": "upgrade react to 19 and fix whatever breaks", "term": null}
+{"t": "whats the p95 latency on search this week", "term": null}
+{"t": "join orders to refunds and show net revenue by month", "term": null}
+{"t": "dedupe the customers table by email keeping the newest", "term": null}
+{"t": "the airflow dag is stuck in queued", "term": null}
+{"t": "dbt run failed on stg_payments", "term": null}
+{"t": "this query returns nothing and i know theres data", "term": null}
+{"t": "dates are off by one day in the export", "term": null}
+{"t": "timezone stuff is wrong again", "term": null}
+{"t": "null pointer in the order service after the deploy", "term": null}
+{"t": "cors error when the frontend calls the api", "term": null}
+{"t": "the docker image is 2gb, get it smaller", "term": null}
+{"t": "add a dark mode toggle to settings", "term": null}
+{"t": "backfill the region column from the zip codes", "term": null}
+{"t": "can we get rid of this feature flag now", "term": null}
+{"t": "review my changes before i open the pr", "term": null}
+{"t": "open a pr with a short description", "term": null}
+{"t": "what did you change", "term": null}
+{"t": "run the linter and fix whats cheap", "term": null}
+{"t": "is there a memory leak in the websocket handler or am i imagining it", "term": null}
+{"t": "do we have a race condition in checkout? check", "term": null}
+{"t": "why did the index not get used here", "term": null}
+{"t": "explain what idempotent means", "term": null}
+{"t": "should we move to a monorepo or not", "term": null}
+{"t": "remove the debounce, it feels sluggish", "term": null}
+{"t": "the retry loop is retrying 400s too, only retry 5xx", "term": null}
+{"t": "the cache is serving stale prices after updates", "term": null}
+{"t": "pipeline took 40 min today, was 12 last week", "term": null}
+{"t": "memory usage on the api pods keeps creeping up, can you profile it", "term": null}
+{"t": "the same report gets rebuilt from scratch every time someone opens it, so wasteful", "term": "caching"}
+{"t": "same inputs same answer, yet it recomputes it every single call", "term": "memoization"}
+{"t": "the js bundle is massive and first load takes ages, only send what each page needs", "term": "code splitting"}
+{"t": "dont fetch the images until someone actually scrolls to them", "term": "lazy loading"}
+{"t": "double submitting the form makes two orders, shouldnt matter how many times they hit it", "term": "idempotency"}
+{"t": "anyone can spam signup as fast as they like, put a cap on it", "term": "rate limiting"}
+{"t": "retrying instantly is just making their outage worse, space the retries out more each time", "term": "exponential backoff"}
+{"t": "when one widget errors the whole dashboard goes white, one failure shouldnt kill everything", "term": "graceful degradation"}
+{"t": "we do a db call for every item in the list instead of fetching them all at once", "term": "n+1 query"}
+{"t": "half the order got saved and the payment row didnt, it should be both or neither", "term": "transaction"}
+{"t": "this only blows up once in a while when two requests land at the same time", "term": "race condition"}
+{"t": "that test is a coin flip, fix it for real", "term": "flaky test"}
+{"t": "stop patching symptoms and find the underlying problem", "term": "root cause"}
+{"t": "add a test so we never ship this exact bug again", "term": "regression test"}
+{"t": "every api change needs to keep old clients working", "term": "backward compatibility"}
+{"t": "the reply takes 20s and they stare at a spinner, show text as its generated", "term": "streaming"}
+{"t": "the search only finds exact spelling, one typo and nothing", "term": "fuzzy search"}
+{"t": "we deleted a customer by accident and its just gone, make deletes recoverable going forward", "term": "soft delete"}
+{"t": "check what already exists in the repo", "term": null}
+{"t": "read through the billing folder and tell me how invoices get made", "term": null}
+{"t": "before you write code give me the plan", "term": "plan first"}
+{"t": "prove the fix actually works, dont just tell me", "term": "verification"}
+{"t": "stay in your lane, nothing outside what i asked for", "term": "scope"}
+{"t": "say what you think the problem is in your own words so i know we're aligned", "term": "restate"}
+{"t": "show me three really different ways to structure this", "term": "divergent options"}
+{"t": "heres two handlers i like, write the other ones the same way", "term": null}
+{"t": "talk me through how the token refresh works", "term": null}
+{"t": "what's left to do", "term": null}
+{"t": "how long will the backfill take", "term": null}
+{"t": "did the deploy go through", "term": null}
+{"t": "roll back prod now", "term": null}
+{"t": "restart the celery workers", "term": null}
+{"t": "tail the nginx logs and tell me if you see 502s", "term": null}
+{"t": "ssh in and check disk space", "term": null}
+{"t": "the disk is full again", "term": null}
+{"t": "certbot renewal failed", "term": null}
+{"t": "pods are in crashloopbackoff", "term": null}
+{"t": "health checks are failing after the last release", "term": null}
+{"t": "k8s keeps killing the worker, raise the memory limit", "term": null}
+{"t": "can you add the SENTRY_DSN secret to the workflow", "term": null}
+{"t": "ci is red, looks like a flaky snapshot, just rerun it", "term": null}
+{"t": "skip the flaky test for now so we can release", "term": null}
+{"t": "why are there two package managers in here", "term": null}
+{"t": "delete the dead code in legacy/", "term": null}
+{"t": "split this 900 line file into modules", "term": null}
+{"t": "move the validation logic into its own service", "term": null}
+{"t": "rewrite this in typescript", "term": null}
+{"t": "port the etl from pandas to polars", "term": null}
+{"t": "is polars actually faster for this", "term": null}
+{"t": "make the query faster", "term": null}
+{"t": "this join is exploding the row count", "term": null}
+{"t": "add a unique constraint on email", "term": null}
+{"t": "the foreign key is failing on insert", "term": null}
+{"t": "schema drift between staging and prod, can you diff them", "term": null}
+{"t": "write the down migration too", "term": null}
+{"t": "the migration locks the table for 3 minutes, can we avoid that", "term": null}
+{"t": "seed the dev db with fake users", "term": null}
+{"t": "anonymize the pii before copying to staging", "term": null}
+{"t": "what columns does the events table have", "term": null}
+{"t": "plot churn by cohort", "term": null}
+{"t": "the model accuracy dropped after retraining", "term": null}
+{"t": "check for data leakage in the train test split", "term": null}
+{"t": "impute the missing ages with the median", "term": null}
+{"t": "why is the confusion matrix all one class", "term": null}
+{"t": "export the results to csv and email them to priya", "term": null}
+{"t": "hey quick question about the scheduler", "term": null}
+{"t": "hey u there", "term": null}
+{"t": "ok do the second one", "term": null}
+{"t": "yes do that", "term": null}
+{"t": "no not that file, the one in api/", "term": null}
+{"t": "actually wait dont push yet", "term": null}
+{"t": "can you summarize the diff", "term": null}
+{"t": "who last touched this line", "term": null}
+{"t": "whats causing the deadlock in the inventory update", "term": null}
+{"t": "the autocomplete on the city field returns the wrong country", "term": null}
+{"t": "errors are swallowed somewhere and i cant find where", "term": null}
+{"t": "the upload times out for files over 100mb", "term": null}
+{"t": "logins randomly fail for some users", "term": null}
+{"t": "the page flashes unstyled content on load", "term": null}
+{"t": "add sso with google to the admin panel only", "term": null}
+{"t": "send a slack alert when the nightly job fails", "term": null}
+{"t": "the retry queue is backing up, whats in it", "term": null}
+{"t": "we need an audit log for the admin actions, who did what to which account", "term": null}
+{"t": "can you make the error messages more helpful", "term": null}
+{"t": "add input validation on the signup endpoint", "term": null}
+{"t": "handle the case where the list is empty", "term": null}
+{"t": "what if the user id is null here", "term": null}
+{"t": "mock the s3 client in the tests", "term": null}
+{"t": "coverage dropped to 61 percent, which files", "term": null}
+{"t": "the tests take 9 minutes, run them in parallel", "term": null}
+{"t": "e2e test for password reset is timing out on the submit button", "term": null}
+{"t": "bisect between v2.3 and v2.4 to find the slowdown", "term": null}
+{"t": "is this pr too big to review", "term": null}
+{"t": "give me your honest take on this design", "term": null}
+{"t": "the reviewer says the naming is confusing, suggest better names", "term": null}
+{"t": "respond to that comment politely but disagree", "term": null}
+{"t": "write the changelog for this release", "term": null}
+{"t": "tag v1.8.0 and push it", "term": null}
+{"t": "draft a postmortem for yesterdays outage", "term": null}
+{"t": "turn these notes into a ticket", "term": null}
+{"t": "it freezes when i click export", "term": null}
+{"t": "the whole window stops responding while it crunches the numbers, move that out of the way", "term": "off the main thread"}
+{"t": "a list with thousands of rows chugs when you scroll it, only draw whats visible", "term": "virtualization"}
+{"t": "the scroll is janky on the settings page", "term": null}
+{"t": "requests pile up behind one slow dependency until everything is stuck, give up after a few seconds", "term": "timeout"}
+{"t": "their api is clearly dead and we keep hitting it anyway, back off completely for a while", "term": "circuit breaker"}
+{"t": "sending the welcome email inside the request makes signup crawl, push it off to later", "term": "background job"}
+{"t": "messages vanish whenever the consumer is offline, they need to queue up and get redelivered", "term": "webhook retry"}
+{"t": "nobody can tell who flipped that setting last week, keep a history from now on", "term": "audit log"}
+{"t": "staff shouldnt need another password, use the company login", "term": "single sign-on"}
+{"t": "i need a reminder of what this cron expression means", "term": null}
+{"t": "convert the timestamps to utc before saving", "term": null}
+{"t": "why does float math give me 0.30000000000000004", "term": null}
+{"t": "use decimal for money everywhere", "term": null}
+{"t": "the websocket disconnects every 60 seconds", "term": null}
+{"t": "nginx is returning 413 on uploads", "term": null}
+{"t": "grpc or rest for this, what do you think", "term": null}
+{"t": "add opentelemetry tracing to the gateway", "term": null}
+{"t": "the grafana panel shows no data since noon", "term": null}
+{"t": "set up alerts if error rate goes over 2 percent", "term": null}
+{"t": "we got paged at 3am for nothing again", "term": null}
+{"t": "reduce the log noise", "term": null}
+{"t": "stop logging the auth header", "term": null}
+{"t": "is there sql injection in the search handler", "term": null}
+{"t": "escape the user input in the template", "term": null}
+{"t": "the token never expires, thats bad right", "term": null}
+{"t": "move the secrets out of the repo", "term": null}
+{"t": "npm audit is screaming", "term": null}
+{"t": "pin the dependency versions", "term": null}
+{"t": "poetry cant resolve the environment", "term": null}
+{"t": "module not found after i pulled", "term": null}
+{"t": "works on my mac, breaks on the linux runner", "term": null}
+{"t": "undo that last change you made", "term": null}
+{"t": "try again but simpler", "term": null}
+{"t": "that approach wont work, we cant add redis", "term": null}
+{"t": "use the existing client instead of writing a new one", "term": null}
+{"t": "you forgot the await", "term": null}
+{"t": "this still doesnt handle the retry case", "term": null}
+{"t": "great now do the same for the orders endpoint", "term": null}
+{"t": "whats the status", "term": null}
+{"t": "stop for now", "term": null}
+{"t": "ok continue then", "term": null}
+{"t": "ok whats next", "term": null}
+{"t": "can you double check your math on the storage estimate", "term": null}
+{"t": "actually run the migration against a copy and show me it works", "term": null}
+{"t": "i want to see the output of the command not your summary of it", "term": null}
+{"t": "the graphql resolver fires a separate select for each author, so slow", "term": "n+1 query"}
+{"t": "lookups by email crawl since we hit a few million users", "term": "database index"}
+{"t": "RAM climbs all day and we have to restart it every night", "term": "memory leak"}
+{"t": "results come out in a different order depending on which thread wins and sometimes its wrong", "term": "race condition"}
+{"t": "if the job runs twice it must not send the email twice", "term": "idempotency"}
+{"t": "the build is red again", "term": null}
+{"t": "can you bump the version number", "term": null}
+{"t": "add a --dry-run flag to the cleanup script", "term": null}
+{"t": "log the request id on every line", "term": null}
+{"t": "return 404 instead of 500 when the order doesnt exist", "term": null}
+{"t": "why is this variable undefined here", "term": null}
+{"t": "the webpack config is beyond me, help", "term": null}
+{"t": "switch the tests from jest to vitest", "term": null}
+{"t": "where do we set the cors origins", "term": null}
+{"t": "add an env var for the api base url", "term": null}
+{"t": "the sidebar overlaps the table on my screen", "term": null}
+{"t": "this function returns the wrong total when theres a discount", "term": null}
+{"t": "users see each others carts, this is urgent", "term": null}
+{"t": "prod is down, check the logs now", "term": null}
+{"t": "502 on every request since the deploy", "term": null}
+{"t": "db connections are maxed out again", "term": null}
+{"t": "the replica is lagging by 20 minutes", "term": null}
+{"t": "vacuum hasnt run on that table in weeks", "term": null}
+{"t": "explain analyze this query for me", "term": null}
+{"t": "rewrite the subquery as a cte", "term": null}
+{"t": "window function to rank orders per customer", "term": null}
+{"t": "group by is giving me an ambiguous column error", "term": null}
+{"t": "the parquet files wont load in spark", "term": null}
+{"t": "spark job spills to disk and dies", "term": null}
+{"t": "the kafka consumer lag keeps growing", "term": null}
+{"t": "partition the logs table by month", "term": null}
+{"t": "how big is the users table now", "term": null}
+{"t": "drop the staging tables older than 30 days", "term": null}
+{"t": "the scheduler fired at the wrong time after dst", "term": null}
+{"t": "csv export breaks when a name has a comma", "term": null}
+{"t": "the encoding is messed up, accents show as garbage", "term": null}
+{"t": "the chart shows negative revenue in march, why", "term": null}
+{"t": "add a filter for region on the dashboard", "term": null}
+{"t": "the notebook kernel dies when i load the full dataset", "term": null}
+{"t": "train a baseline logistic regression first", "term": null}
+{"t": "log the metrics to mlflow", "term": null}
+{"t": "the features are computed differently in training and serving", "term": null}
+{"t": "why does validation loss go up after epoch 3", "term": null}
+{"t": "whats the class balance in the labels", "term": null}
+{"t": "set a random seed so results are reproducible", "term": null}
+{"t": "i think the ab test results are not significant, check", "term": null}
+{"t": "document how to run this locally", "term": null}
+{"t": "the onboarding doc is out of date, fix the setup steps", "term": null}
+{"t": "remind me what we decided about the schema", "term": null}
+{"t": "did you push to main directly", "term": null}
+{"t": "you deleted my comments, put them back", "term": null}
+{"t": "that file doesnt exist, look again", "term": null}
+{"t": "no, the other service", "term": null}
+{"t": "half of this is wrong, read it again", "term": null}
+{"t": "can you be shorter in your answers", "term": null}
+{"t": "one more thing, the footer year is wrong", "term": null}
+{"t": "make the button disabled while submitting", "term": null}
+{"t": "the date picker lets you pick past dates", "term": null}
+{"t": "password reset link says expired immediately", "term": null}
+{"t": "emails are going to spam, check our dns records", "term": null}
+{"t": "the image upload rotates iphone photos sideways", "term": null}
+{"t": "ios build fails after adding the push library", "term": null}
+{"t": "app crashes on android 12 when opening camera", "term": null}
+{"t": "the migration ran twice in staging, how", "term": null}
+{"t": "add a confirmation before the script deletes anything", "term": null}
+{"t": "should this be a queue or just a cron", "term": null}
+{"t": "estimate how much the new pipeline would cost per month", "term": null}
+{"t": "compare the two approaches and pick one", "term": null}
+{"t": "is this overengineered", "term": null}
+{"t": "what would you test first here", "term": null}
+{"t": "can you pair with me on the refund flow", "term": null}
+{"t": "i have a demo in an hour, what can we fix fast", "term": null}
+{"t": "the client wants csv and excel export by friday", "term": null}
+{"t": "add rate limit headers to the api response", "term": null}
+{"t": "the circuit breaker never closes again after tripping", "term": null}
+{"t": "our backoff has no jitter, add some", "term": null}
+{"t": "the transaction is held open while we call stripe, is that bad", "term": null}
+{"t": "find where the race condition in the job scheduler comes from", "term": null}
+{"t": "increase the lambda timeout to 60 seconds", "term": null}
+{"t": "the lazy loaded images flash in, add a placeholder", "term": null}
+{"t": "feature flag the new checkout for 10 percent of users", "term": null}
+{"t": "rename the column but keep a view for old readers", "term": null}
+{"t": "set up a read replica for the reporting queries", "term": null}
+{"t": "the health check passes but the app is useless", "term": null}
+{"t": "why do we have three date libraries", "term": null}
+{"t": "remove moment and use the native intl stuff", "term": null}
+{"t": "convert all the callbacks to async await", "term": null}
+{"t": "extract the email sending into a helper", "term": null}
+{"t": "this class does way too much, split the billing part out into its own class", "term": null}
+{"t": "add docstrings to the public functions", "term": null}
+{"t": "typecheck passes but it explodes at runtime, why", "term": null}
+{"t": "the mobile team needs an endpoint for unread counts", "term": null}
+{"t": "version the api as v2 for the new response format", "term": null}
+{"t": "grant read only access to the analyst role", "term": null}
+{"t": "the same invoice got generated three times, running it again shouldnt make another one", "term": "idempotency"}
+{"t": "page loads fire 200 little queries, one per comment, fetch them together", "term": "n+1 query"}
+{"t": "every filter on created_at does a full table scan, speed up the lookup", "term": "database index"}
+{"t": "youve been assuming what the code does, open it first", "term": "context"}
+{"t": "dont write any code yet, outline your approach and wait", "term": "plan first"}
+{"t": "if you dont know then just say so instead of inventing an answer", "term": "no fabrication"}
+{"t": "do the simplest fix possible, no rewrites", "term": "smallest change"}
+{"t": "use plain words, i have no idea what half of that meant", "term": "plain language"}
+{"t": "the dev server wont hot reload anymore", "term": null}
+{"t": "which of these env files actually gets loaded", "term": null}

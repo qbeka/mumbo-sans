@@ -1,0 +1,420 @@
+{"t": "the sign up button is missing on small screens", "term": null}
+{"t": "thats not what i meant at all", "term": null}
+{"t": "you keep putting mock data in, use the real data", "term": null}
+{"t": "hey are you still there", "term": null}
+{"t": "can u rename userData to profile everywhere", "term": null}
+{"t": "put the old colors back", "term": null}
+{"t": "here are two commit messages i like, write the rest just like these", "term": "few-shot examples"}
+{"t": "is this going to break anything else down the line", "term": "second-order effects"}
+{"t": "give me some wildly different takes to choose between", "term": "divergent options"}
+{"t": "export the report as a pdf too", "term": null}
+{"t": "the onboarding is confusing", "term": null}
+{"t": "ok now do the same for the settings page", "term": null}
+{"t": "show the price in the users currency", "term": null}
+{"t": "the fix works locally but not in prod", "term": null}
+{"t": "swap the order of those two sections", "term": null}
+{"t": "why did you install a whole new library for that", "term": null}
+{"t": "that fix is a band aid", "term": null}
+{"t": "tell me the email is wrong while im typing not after submit", "term": "inline validation"}
+{"t": "the buttons are tiny, i keep missing them with my thumb", "term": "touch target"}
+{"t": "can you write a script to seed the database", "term": null}
+{"t": "remove the signup form for now", "term": null}
+{"t": "i need a record of who changed what and when", "term": "audit log"}
+{"t": "i want a dashboard with signups per week", "term": null}
+{"t": "the video doesnt autoplay on iphone", "term": null}
+{"t": "merge the two pull requests", "term": null}
+{"t": "this one file handles routing db and html all at once", "term": "separation of concerns"}
+{"t": "i dont love the layout", "term": null}
+{"t": "who wrote this part of the code", "term": null}
+{"t": "the digits jiggle every time the timer updates", "term": "tabular figures"}
+{"t": "hmm that looks different from yesterday", "term": null}
+{"t": "the avatar is stretched on the profile page", "term": null}
+{"t": "hmm let me think about it", "term": null}
+{"t": "that was the wrong file, i meant the one in components", "term": null}
+{"t": "you didnt follow the design i sent", "term": null}
+{"t": "you deleted my env file wtf", "term": null}
+{"t": "show me the diff", "term": null}
+{"t": "change the port to 4000", "term": null}
+{"t": "just check for new notifications every few seconds, nothing fancy", "term": "polling"}
+{"t": "run the tests again", "term": null}
+{"t": "can you turn off autosave", "term": null}
+{"t": "i dont want to hear it works, prove it to me", "term": "verification"}
+{"t": "finish the todo you left behind", "term": null}
+{"t": "can you speed up the build", "term": null}
+{"t": "one server cant keep up anymore, we need more of them", "term": "horizontal scaling"}
+{"t": "what would you do next", "term": null}
+{"t": "the export button does nothing when i click it", "term": null}
+{"t": "show me how the routing works", "term": null}
+{"t": "the table header doesnt line up with the columns", "term": null}
+{"t": "can you verify the email domain is set up right", "term": null}
+{"t": "stop restarting my dev server", "term": null}
+{"t": "the chart colors are too similar to each other", "term": null}
+{"t": "just do it already", "term": null}
+{"t": "ok run it now", "term": null}
+{"t": "open the file and show me line 40", "term": null}
+{"t": "have a bot click through signup to checkout like a real person", "term": "end-to-end test"}
+{"t": "the build is failing on ci with a type error", "term": null}
+{"t": "nah go back to how it was", "term": null}
+{"t": "something is wrong with auth", "term": null}
+{"t": "stop making summary docs after every change", "term": null}
+{"t": "all our repos should live in one place", "term": "monorepo"}
+{"t": "deploy it to vercel", "term": null}
+{"t": "add the company name to the invite email", "term": null}
+{"t": "only touch what i asked for, leave everything else alone", "term": "scope"}
+{"t": "i cant grep these logs at all, theyre just random strings", "term": "structured logging"}
+{"t": "you forgot to handle logout and the refresh token", "term": null}
+{"t": "store timestamps in utc from now on", "term": null}
+{"t": "we need a terms of service page too", "term": null}
+{"t": "the form submits even when fields are empty", "term": null}
+{"t": "pull the latest from main first", "term": null}
+{"t": "can you give me an estimate first", "term": null}
+{"t": "can you check why images arent loading", "term": null}
+{"t": "it hits the db once per row in that list, way too many queries", "term": "n+1 query"}
+{"t": "add a column for phone number without losing any data", "term": "migration"}
+{"t": "is there a reason you used a class here", "term": null}
+{"t": "this is taking forever, is there a faster way", "term": null}
+{"t": "filter out test accounts from the stats", "term": null}
+{"t": "ok now add pagination and a filter by status", "term": null}
+{"t": "whats the command to run this locally", "term": null}
+{"t": "translate the whole app to french", "term": null}
+{"t": "check the version we actually have installed before using that", "term": null}
+{"t": "my boss wants to know whats going on, give me two lines he can understand", "term": "stakeholder summary"}
+{"t": "the password for the db is just sitting in the code, get it out of there", "term": "secrets management"}
+{"t": "the app crashes the moment anything unexpected comes back from the api", "term": null}
+{"t": "did you save it", "term": null}
+{"t": "you rewrote the whole module for a typo fix", "term": null}
+{"t": "ok one more thing before we finish", "term": null}
+{"t": "keep the diff tiny, this should be a one line change", "term": "smallest change"}
+{"t": "get one feature working end to end before building the rest", "term": "vertical slice"}
+{"t": "what are we giving up if we go with option b", "term": "trade-offs"}
+{"t": "same problem as before", "term": null}
+{"t": "add a loading spinner while it saves", "term": null}
+{"t": "the popup covering the whole screen is so annoying", "term": null}
+{"t": "you just made that function up it doesnt exist", "term": null}
+{"t": "you broke dark mode while fixing the header", "term": null}
+{"t": "the server is not starting anymore after your change", "term": null}
+{"t": "update the dependencies but dont break anything", "term": null}
+{"t": "add a dark background to just the code blocks", "term": null}
+{"t": "can you look at this stack trace", "term": null}
+{"t": "help me write a reply to this github issue", "term": null}
+{"t": "the like button should flip instantly instead of waiting on the server", "term": "optimistic UI"}
+{"t": "dont make the user sit there while we send the welcome email", "term": "background job"}
+{"t": "make it match the reference pics im dropping in here", "term": "reference images"}
+{"t": "it fires a request on every keystroke, wait till i stop typing", "term": "debounce"}
+{"t": "move the sidebar to the right side", "term": null}
+{"t": "theres a ton of old unused code lying around, get rid of it", "term": "dead code"}
+{"t": "the websocket keeps disconnecting every minute", "term": null}
+{"t": "why is there a console log in every function now", "term": null}
+{"t": "the function you wrote is never called anywhere", "term": null}
+{"t": "the copy sounds like a robot wrote it", "term": null}
+{"t": "dont polish anything, just mock it up rough to test the idea", "term": "prototype"}
+{"t": "increase the upload limit to 20mb", "term": null}
+{"t": "too much, whats the smallest version we could actually launch", "term": "MVP"}
+{"t": "did you actually check it in the browser", "term": null}
+{"t": "never let a request hang forever, give up after a while", "term": "timeout"}
+{"t": "the last three answers were wrong", "term": null}
+{"t": "kick off multiple agents and do these in parallel", "term": "parallel agents"}
+{"t": "give me a totally different direction, this one isnt it", "term": null}
+{"t": "make the sidebar collapsible", "term": null}
+{"t": "it only breaks sometimes depending on which request comes back first", "term": "race condition"}
+{"t": "use pnpm not npm, i told you already", "term": null}
+{"t": "just fix the bug, dont redesign the whole page", "term": null}
+{"t": "the date picker is in the wrong language", "term": null}
+{"t": "i want to roll it to 1 percent of users first and watch it", "term": "canary release"}
+{"t": "youre way too verbose, shorter answers", "term": null}
+{"t": "this endpoint needs to return 404 not 500", "term": null}
+{"t": "you added a fallback i never asked for", "term": null}
+{"t": "revert the last commit and try a different way", "term": null}
+{"t": "why are there two package lock files", "term": null}
+{"t": "review my pr before i merge it", "term": null}
+{"t": "my login redirect goes to a 404", "term": null}
+{"t": "stop checking in, i trust you, complete the whole list", "term": "persistence"}
+{"t": "change the copy on the button to get started", "term": null}
+{"t": "i liked the previous spacing better", "term": null}
+{"t": "remove the second paragraph on the about page", "term": null}
+{"t": "the two threads just sit waiting on each other and it freezes", "term": "deadlock"}
+{"t": "switch the icons to the ones from lucide", "term": null}
+{"t": "what did you just change", "term": null}
+{"t": "your answer is way too long, just give me the command", "term": null}
+{"t": "actually keep the old version of the navbar", "term": null}
+{"t": "the whole ui locks up while it crunches the csv", "term": "off the main thread"}
+{"t": "make the email template look nicer", "term": null}
+{"t": "people get to the end and dont know what to click", "term": "call to action"}
+{"t": "the page is slow on my phone", "term": null}
+{"t": "you didnt read what i wrote", "term": null}
+{"t": "add a section for frequently asked questions", "term": null}
+{"t": "did that actually save", "term": null}
+{"t": "it feels sluggish when i switch tabs", "term": null}
+{"t": "thats a fake package, npm cant find it", "term": null}
+{"t": "you used the wrong api key variable name", "term": null}
+{"t": "let me search and still find stuff when i typo it", "term": "fuzzy search"}
+{"t": "old app versions must keep working after this api change", "term": "backward compatibility"}
+{"t": "dont delete anything without asking me", "term": null}
+{"t": "show the answer word by word as it comes in instead of waiting", "term": "streaming"}
+{"t": "you changed like nine files when i only asked about the button color", "term": null}
+{"t": "dont run commands that take forever in the foreground", "term": null}
+{"t": "can you check my last message again", "term": null}
+{"t": "are you sure about that", "term": null}
+{"t": "run all the checks automatically on every push", "term": "continuous integration"}
+{"t": "half of this is just filler", "term": null}
+{"t": "whats the difference between these two approaches", "term": null}
+{"t": "start from scratch logically, ignore the conventions", "term": "first principles"}
+{"t": "make the error messages friendlier", "term": null}
+{"t": "you keep slapping patches on it, fix the actual reason its happening", "term": "root cause"}
+{"t": "you pushed straight to main, never do that", "term": null}
+{"t": "good morning, ready to keep going", "term": null}
+{"t": "the back button takes me to the wrong page", "term": null}
+{"t": "please stop guessing and go look at the actual code", "term": "context"}
+{"t": "the query returns duplicates for some users", "term": null}
+{"t": "when theres no projects yet its just a blank screen", "term": "empty state"}
+{"t": "make the header match the footer", "term": null}
+{"t": "resize the logo to half", "term": null}
+{"t": "you removed the error message i needed", "term": null}
+{"t": "there are like a dozen random font sizes in here", "term": "type scale"}
+{"t": "wait what happened there", "term": null}
+{"t": "pls double check the math on the discounts", "term": null}
+{"t": "the settings tab is empty for new users and it errors", "term": null}
+{"t": "the cart total is wrong when i add two of the same item", "term": null}
+{"t": "ugh not again man", "term": null}
+{"t": "can you reread my first message", "term": null}
+{"t": "you keep forgetting what i told you five messages ago", "term": null}
+{"t": "use the blue from our logo instead", "term": null}
+{"t": "log me in as a test user", "term": null}
+{"t": "this is mid, crank it up to something insane", "term": "ambition"}
+{"t": "the second screen is still wrong", "term": null}
+{"t": "next time dont add emojis to my readme", "term": null}
+{"t": "do all 12 items on the list, not just the first three", "term": null}
+{"t": "thats the third time youve made the same mistake", "term": null}
+{"t": "why does it keep logging me out", "term": null}
+{"t": "i need this done in an hour", "term": null}
+{"t": "pause, let me look at this first", "term": null}
+{"t": "youre doing great so far", "term": null}
+{"t": "thats all for today", "term": null}
+{"t": "how confident are you in this", "term": null}
+{"t": "wait i changed my mind, keep the table", "term": null}
+{"t": "the trial should be 14 days not 7", "term": null}
+{"t": "set up eslint for this repo", "term": null}
+{"t": "fix the typo in the header", "term": null}
+{"t": "let another model try to rip this apart", "term": "adversarial review"}
+{"t": "you left the old button there too", "term": null}
+{"t": "its all crammed together, let it breathe", "term": "whitespace"}
+{"t": "thats not done, the signup still throws an error", "term": null}
+{"t": "can you check if the package is still maintained", "term": null}
+{"t": "the animation feels janky", "term": null}
+{"t": "i cant tell where i am when tabbing around", "term": "focus state"}
+{"t": "this file is a mess", "term": null}
+{"t": "what happened to the footer", "term": null}
+{"t": "can you add stripe checkout", "term": null}
+{"t": "the text runs across my whole monitor, hard to read", "term": "line length"}
+{"t": "can you center that icon", "term": null}
+{"t": "the profile edits dont persist after refresh", "term": null}
+{"t": "never mind i found it", "term": null}
+{"t": "make the chart show last 30 days", "term": null}
+{"t": "i asked for a small tweak and got a whole new architecture", "term": null}
+{"t": "show me three totally different versions and ill pick one", "term": null}
+{"t": "no passwords, just email them a sign in link", "term": "magic link"}
+{"t": "explain that like im not a programmer, no jargon pls", "term": "plain language"}
+{"t": "you told me you tested it but there is no test", "term": null}
+{"t": "whats a good name for this function", "term": null}
+{"t": "you made the change in the wrong branch", "term": null}
+{"t": "users can see each others invoices, thats really bad", "term": "row-level security"}
+{"t": "see what happens with ten thousand users at once before launch day", "term": "load testing"}
+{"t": "we have isLoading and isDone both true at once, too many flags", "term": "state machine"}
+{"t": "the search results are in a weird order", "term": null}
+{"t": "can you make it pop more", "term": null}
+{"t": "i said typescript not javascript", "term": null}
+{"t": "the link you gave me is dead", "term": null}
+{"t": "new chat messages should pop up without me refreshing", "term": null}
+{"t": "if youre not certain then say so instead of bluffing", "term": "no fabrication"}
+{"t": "read the whole repo structure then tell me where auth lives", "term": null}
+{"t": "thats way over engineered", "term": null}
+{"t": "skip the explanation and write the code", "term": null}
+{"t": "that flag doesnt exist in this version", "term": null}
+{"t": "please just read the error message", "term": null}
+{"t": "can you explain your reasoning", "term": null}
+{"t": "how will we know when its finished, lets write that down first", "term": "definition of done"}
+{"t": "which model are you", "term": null}
+{"t": "when two people edit the same doc one persons changes vanish", "term": "conflict resolution"}
+{"t": "why are you creating so many markdown files", "term": null}
+{"t": "people can type script tags into the comment box and they run", "term": "input sanitization"}
+{"t": "help me merge this conflict in app.tsx", "term": null}
+{"t": "the cron job ran twice last night", "term": null}
+{"t": "we have no idea what happens when it breaks in prod", "term": "observability"}
+{"t": "can you go slower and check with me before each step", "term": null}
+{"t": "add my twitter handle to the footer", "term": null}
+{"t": "users far away from our server say images take ages", "term": "CDN"}
+{"t": "everything looks the same size i dont know where to look", "term": "visual hierarchy"}
+{"t": "give me a diff of everything you changed today", "term": null}
+{"t": "before you touch anything tell me how you plan to do this", "term": "plan first"}
+{"t": "why did you pick that library", "term": null}
+{"t": "open the preview so i can see it", "term": null}
+{"t": "why is my docker container exiting immediately", "term": null}
+{"t": "it says module not found again", "term": null}
+{"t": "shrink this down to the tiniest example that still breaks", "term": "minimal reproduction"}
+{"t": "the page jumps around while loading and i misclick", "term": "layout shift"}
+{"t": "it looks fine on desktop but totally broken on my phone", "term": "responsive layout"}
+{"t": "the hex colors are hardcoded everywhere and all slightly different", "term": "design tokens"}
+{"t": "ram keeps climbing the longer the tab stays open", "term": "memory leak"}
+{"t": "write the readme for this project", "term": null}
+{"t": "i didnt ask you to add comments everywhere", "term": null}
+{"t": "can you do both at the same time", "term": null}
+{"t": "it looks like every other ai generated site", "term": null}
+{"t": "keep getting undefined is not a function in random places", "term": null}
+{"t": "you made it worse", "term": null}
+{"t": "you forgot the mobile version again", "term": null}
+{"t": "limit free users to three projects", "term": null}
+{"t": "does that make sense, tell me what you understood from that", "term": "restate"}
+{"t": "move the date helper into utils", "term": null}
+{"t": "it flashes white between pages, make it blend", "term": "view transition"}
+{"t": "the tests pass sometimes and fail other times and i changed nothing", "term": "flaky test"}
+{"t": "did you read the error at the bottom", "term": null}
+{"t": "do we even need redux here", "term": null}
+{"t": "add a confirmation email after booking", "term": null}
+{"t": "redirect www to the root domain", "term": null}
+{"t": "i cant see the change on localhost", "term": null}
+{"t": "you overwrote my changes", "term": null}
+{"t": "look at your own work, tear it apart, then fix what you find", "term": "self-critique"}
+{"t": "you hardcoded the answer just to make the test pass", "term": null}
+{"t": "search should match what i mean even if the words are different", "term": "semantic search"}
+{"t": "can we cache this or is that a bad idea", "term": null}
+{"t": "add google auth to the signup page", "term": null}
+{"t": "ok what do you recommend", "term": null}
+{"t": "this page feels off somehow", "term": null}
+{"t": "dont guess whats slow, measure it first", "term": "profiling"}
+{"t": "can you push that to github now", "term": null}
+{"t": "where did you even get that number from", "term": null}
+{"t": "add a search bar to the header", "term": null}
+{"t": "i change the billing code and the chat breaks, untangle that", "term": "decoupling"}
+{"t": "you skipped half the list i gave you", "term": null}
+{"t": "is this code secure", "term": null}
+{"t": "you keep apologizing, just fix it", "term": null}
+{"t": "how much did this cost in tokens", "term": null}
+{"t": "you went way outside the task", "term": null}
+{"t": "how do i roll this back if it goes wrong", "term": null}
+{"t": "write tests for the parser", "term": null}
+{"t": "why is there a new folder called backup", "term": null}
+{"t": "rename the project to beacon everywhere", "term": null}
+{"t": "stop agreeing with everything i say, tell me when im wrong", "term": "pushback"}
+{"t": "now add a logout button to the top right", "term": null}
+{"t": "make the input grow as i type more", "term": null}
+{"t": "have a look at how other apps already solve this before you build it", "term": "prior art"}
+{"t": "you left a todo in the middle of the handler", "term": null}
+{"t": "what files are you gonna touch", "term": null}
+{"t": "if step two fails nothing from step one should be saved", "term": "transaction"}
+{"t": "people have no clue which things are clickable", "term": "affordance"}
+{"t": "this worked fine before you touched it", "term": null}
+{"t": "sort the table by date newest first", "term": null}
+{"t": "why did you disable the linter rule", "term": null}
+{"t": "what does this regex do", "term": null}
+{"t": "the webhook from github returns 401", "term": null}
+{"t": "use the existing helper instead of writing your own", "term": null}
+{"t": "the tooltip says the wrong thing", "term": null}
+{"t": "can you make the font bigger on the pricing page", "term": null}
+{"t": "walk me through step by step whats happening here, im lost", "term": "rubber duck"}
+{"t": "can you remember this preference for next time", "term": null}
+{"t": "send the receipt to the billing email not the account email", "term": null}
+{"t": "dont skip failing tests, fix them", "term": null}
+{"t": "why did the memory usage spike yesterday", "term": null}
+{"t": "its still broken on safari", "term": null}
+{"t": "commit this and open a pr", "term": null}
+{"t": "send me the link when its up", "term": null}
+{"t": "the icon is mathematically centered but still looks off to me", "term": "optical alignment"}
+{"t": "heres the output from my terminal", "term": null}
+{"t": "lookups on the orders table take forever now that its huge", "term": null}
+{"t": "dont touch the database config", "term": null}
+{"t": "you asked me that already", "term": null}
+{"t": "should i use a modal or a new page for this", "term": null}
+{"t": "whats in the package json scripts", "term": null}
+{"t": "can we use postgres instead of sqlite", "term": null}
+{"t": "the invoice pdf is missing the company address", "term": null}
+{"t": "when the upload fails show the file name in the error", "term": null}
+{"t": "the other way around please", "term": null}
+{"t": "deleted projects should be recoverable not wiped", "term": "soft delete"}
+{"t": "scrolling the 20k row table is super laggy", "term": "virtualization"}
+{"t": "both buttons do the same thing now", "term": null}
+{"t": "if the recommendations service dies the rest of the page should still load", "term": "graceful degradation"}
+{"t": "our bundle is huge, ship only what each page needs", "term": "code splitting"}
+{"t": "i ran it and got the same error", "term": null}
+{"t": "clicking pay twice should never charge the customer twice", "term": "idempotency"}
+{"t": "can you split this into smaller commits", "term": null}
+{"t": "no not like that", "term": null}
+{"t": "what branch are we on", "term": null}
+{"t": "throw tons of random inputs at the parser and see what breaks", "term": "property-based test"}
+{"t": "my api key stopped working this morning", "term": null}
+{"t": "add types to the response object", "term": null}
+{"t": "two places store the user plan and they keep disagreeing", "term": "single source of truth"}
+{"t": "dont get sidetracked, fix only the login thing", "term": null}
+{"t": "when an order is placed like five other services need to know", "term": "pub/sub"}
+{"t": "the footer year says 2024", "term": null}
+{"t": "fix the flaky test and also update the readme", "term": null}
+{"t": "it just spins forever when the payment service doesnt answer", "term": null}
+{"t": "leave a note for the next session with everything it needs to know", "term": "handoff"}
+{"t": "add keyboard shortcuts for next and previous item", "term": null}
+{"t": "ok do option two", "term": null}
+{"t": "failed deliveries just get lost when their server is down", "term": "webhook retry"}
+{"t": "yes go ahead", "term": null}
+{"t": "the progress bar never gets past 90 percent", "term": null}
+{"t": "what were we doing again", "term": null}
+{"t": "i need to search inside every uploaded document for a word", "term": "full-text search"}
+{"t": "both options are fine, you choose", "term": null}
+{"t": "can you make this load before the fonts", "term": null}
+{"t": "you only fixed one of the two bugs i mentioned", "term": null}
+{"t": "why did u stop halfway through", "term": null}
+{"t": "lol ok that actually worked", "term": null}
+{"t": "dont commit yet", "term": null}
+{"t": "make the logo link back home", "term": null}
+{"t": "the landing page top doesnt say what we even do", "term": "hero section"}
+{"t": "answer the question, dont start editing files", "term": null}
+{"t": "i want the output as json with the same keys every time so my script can parse it", "term": "structured output"}
+{"t": "why is this taking so long", "term": null}
+{"t": "heres a screenshot of what i want it to look like", "term": null}
+{"t": "the dropdown closes before i can click anything", "term": null}
+{"t": "i dont get why this is failing", "term": null}
+{"t": "it worked on friday, find which commit broke it", "term": "bisect"}
+{"t": "is it safe to delete the node modules folder", "term": null}
+{"t": "why does the date show up as yesterday", "term": null}
+{"t": "it compiles but the page is just white", "term": null}
+{"t": "if someone steals the db dump they shouldnt be able to read it", "term": "encryption at rest"}
+{"t": "grill me with questions until you know exactly what i need", "term": "clarifying questions"}
+{"t": "users are complaining about the checkout", "term": null}
+{"t": "when the api call fails try again and wait longer each time", "term": "exponential backoff"}
+{"t": "you edited the generated files again, edit the source not the build output", "term": null}
+{"t": "its been ten minutes, are you stuck", "term": null}
+{"t": "let users upload a profile picture", "term": null}
+{"t": "it still doesnt work", "term": null}
+{"t": "ok that looks good ship it", "term": null}
+{"t": "thanks thats perfect", "term": null}
+{"t": "whats the status of the deploy", "term": null}
+{"t": "make admins able to see all teams but members only theirs", "term": null}
+{"t": "you ignored my claude md file", "term": null}
+{"t": "can you check the logs real quick", "term": null}
+{"t": "continue where you left off", "term": null}
+{"t": "undo that last thing please", "term": null}
+{"t": "hold on, dont run that migration yet", "term": null}
+{"t": "it recomputes the same totals every render with the same inputs", "term": "memoization"}
+{"t": "stop refactoring stuff nobody asked you to", "term": null}
+{"t": "where is the price calculated", "term": null}
+{"t": "the ci run is stuck in queued", "term": null}
+{"t": "the sidebar overlaps the content now", "term": null}
+{"t": "someone could hammer our login endpoint a thousand times a second", "term": "rate limiting"}
+{"t": "you imported it twice", "term": null}
+{"t": "make the api return the user avatar too", "term": null}
+{"t": "can you write the sql for monthly revenue", "term": null}
+{"t": "stop hammering that api when its obviously down", "term": "circuit breaker"}
+{"t": "the numbers in the report dont match the dashboard", "term": null}
+{"t": "whats taking up so much of the context window", "term": null}
+{"t": "here is the figma link, build the card from it", "term": null}
+{"t": "everyone formats their code differently, enforce one style automatically", "term": "linter"}
+{"t": "did the tests cover the new endpoint", "term": null}
+{"t": "can you bump the node version", "term": null}
+{"t": "the same date formatting code is pasted in like six places, merge it", "term": "DRY"}
+{"t": "add an env variable for the api url", "term": null}
+{"t": "remove the debug prints before you commit", "term": null}
+{"t": "dont load all 500 images up front, only as you scroll to them", "term": "lazy loading"}
+{"t": "those imports are from a different project", "term": null}
+{"t": "can u do the thing from before", "term": null}
+{"t": "whats left to do", "term": null}
+{"t": "my commit got rejected by the hook", "term": null}
+{"t": "the notifications are annoying", "term": null}
+{"t": "can you summarize the changes for the changelog", "term": null}
+{"t": "try again but better", "term": null}

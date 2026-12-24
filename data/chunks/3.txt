@@ -1,0 +1,50 @@
+progressive disclosure | too many options at once, only show the basics and hide the advanced stuff until needed
+visual hierarchy | everything looks equally important, don't know where to look first
+whitespace | everything is crammed together and needs room to breathe
+information density | too much empty space, want to see more data on one screen
+empty state | when there's nothing there yet it's just a blank page
+skeleton screen | grey placeholder boxes while the page loads instead of a spinner
+optimistic UI | when I hit like it should change right away and not wait for the server
+layout shift | stuff jumps around while the page loads and I click the wrong thing
+sticky header | the top bar stays there when you scroll down
+infinite scroll | keeps loading more as you get to the bottom, no page buttons
+pagination | split the long list into pages with next and previous
+debounce | it searches on every single letter I type, should wait until I stop
+autocomplete | suggest things while I'm typing
+command palette | press a shortcut and type to jump to anything or run any action
+affordance | people can't tell what is clickable
+touch target | buttons are too small to hit with my thumb
+error prevention | stop people from making the mistake rather than yelling after
+inline validation | tell me the field is wrong while I fill it in, not after I submit
+undo | instead of asking are you sure, let me take it back afterwards
+breadcrumbs | show the path of where I am and let me go back up
+toast | little message pops up in the corner then goes away
+modal | the popup blocks everything and is annoying
+tooltip | when you hover it explains what the icon does
+drag and drop | grab things with the mouse and move them around to reorder
+bottom sheet | a panel slides up from the bottom on the phone
+responsive layout | looks fine on my laptop but broken on phones
+dark mode | the white screen burns my eyes at night
+design tokens | the same colors and sizes are typed everywhere and slightly different
+optical alignment | the icon is centered by the numbers but still looks off
+type scale | there are like nine random font sizes
+line length | lines of text are way too wide to read
+tabular figures | numbers wiggle around when they change or don't line up in columns
+contrast ratio | light grey text is hard to read
+bento grid | different sized rounded boxes fitted together like a lunchbox, like apple does
+hero section | the first thing at the top of the landing page doesn't tell what we do
+call to action | people read the page and don't know what to press next
+social proof | show that other people or companies use and trust it
+information scent | links and labels don't tell you what you'll find behind them
+information architecture | nobody can find anything, the menus and sections are organized weird
+dark pattern | it tricks people, like hiding the cancel button
+perceived performance | can't make it quicker but make it feel quicker
+focus state | using the keyboard I can't see where I am
+keyboard navigation | do everything without touching the mouse
+screen reader support | blind people should be able to use it
+view transition | going between pages flashes white, should blend smoothly
+masonry layout | photos of different heights packed together like pinterest
+glassmorphism | see-through blurry panels like ios
+skeuomorphism | buttons and stuff look like real physical objects with leather and knobs
+brutalism | raw ugly on purpose website, thick borders and plain system fonts
+art direction | it looks generic like every other ai made site

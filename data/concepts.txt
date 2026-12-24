@@ -1,0 +1,264 @@
+# game
+coyote time|Add coyote time.|you can still jump for a split second after walking off a ledge
+hitstop|Add hitstop.|the game freezes for a few frames when a hit lands so it feels heavy
+input buffering|Add input buffering.|a button pressed slightly early is remembered and fires as soon as it can
+screen shake|Add screen shake.|the camera rattles on explosions and big hits
+diegetic UI|Use diegetic UI.|show health, ammo etc on objects in the world instead of cluttering the screen
+i-frames|Add i-frames.|you can't be hurt for a moment, eg during a dodge roll or after being hit
+telegraphing|Telegraph the attacks.|enemies wind up visibly so you can see an attack coming
+rubber banding|Add rubber-band difficulty.|losing players get secretly helped and leaders slowed so races stay close
+aim assist|Add aim assist.|the crosshair gently helps you stick to a target
+variable jump height|Add variable jump height.|tap to jump low, hold the button to jump higher
+wall jump|Add a wall jump.|kick off a wall to go higher
+animation canceling|Allow animation canceling.|interrupt an attack animation with another move instead of waiting for it to finish
+ragdoll|Use ragdoll physics.|dead bodies flop around limp with physics
+hitbox|Tighten the hitboxes.|hits register when they visibly missed, or miss when they touched
+knockback|Add knockback.|enemies get pushed or fly backwards when hit
+loot table|Use weighted loot tables.|control how often rare vs common items drop
+pity timer|Add a pity timer.|guarantee a good drop after many unlucky tries
+procedural generation|Generate levels procedurally.|every level or map is different and made automatically each run
+permadeath|Add permadeath.|when you die you lose everything and start from zero
+checkpoint|Add checkpoints.|dying shouldn't send you back to the very start
+fog of war|Add fog of war.|parts of the map you haven't explored are hidden or dark
+aggro range|Tune the aggro range.|how close you get before enemies notice and chase you
+pathfinding|Fix the pathfinding.|enemies get stuck on walls and can't find their way around
+flocking|Use flocking behavior.|groups move like birds or fish together without bumping
+enemy variety|Add enemy archetypes.|all enemies feel the same, want tanks, snipers, fast ones
+boss phases|Give the boss phases.|the boss changes attacks and gets angrier as its health drops
+damage numbers|Show floating damage numbers.|numbers pop off enemies when you hit them
+combo system|Add a combo system.|chaining hits in a row without stopping gives bonus
+parry|Add a parry.|block at the exact right moment to deflect and counter
+stamina|Add a stamina system.|running and attacking makes you tired so you can't spam it
+cooldown|Add ability cooldowns.|you have to wait before using a power again
+fast travel|Add fast travel.|teleport to places already visited rather than walking all the way
+day-night cycle|Add a day-night cycle.|the sun goes down and it gets dark over time
+kill cam|Add a kill cam.|replay showing how you got killed
+matchmaking|Add skill-based matchmaking.|beginners shouldn't get put against pros
+anti-cheat|Validate on the server.|hackers and cheaters can change values on their computer
+netcode rollback|Use rollback netcode.|online fights feel laggy, predict inputs and rewind when wrong
+camera lag|Smooth the camera follow.|the camera is stiff and snaps to the player, should trail softly
+lock-on|Add target lock-on.|the camera stays pointed at one enemy while you move around
+dodge roll|Add a dodge roll.|press a button to tumble out of the way
+skill tree|Add a skill tree.|spend points to unlock upgrades in branches
+core loop|Tighten the core loop.|it gets boring after five minutes, no reason to keep playing
+onboarding level|Teach through level design.|players learn how to play by playing, not by reading a tutorial
+difficulty curve|Smooth the difficulty curve.|too easy at first then suddenly impossible
+risk and reward|Add risk and reward.|dangerous choices should pay more than playing it safe
+emergent gameplay|Design for emergent gameplay.|systems interact so players invent crazy stuff you didn't plan
+environmental storytelling|Use environmental storytelling.|tell the story through the world and objects, not cutscenes or text
+visual weenie|Add a landmark to steer by.|players get lost, need something big in the distance to walk toward
+spatial audio|Use spatial audio.|you can hear which direction and how far footsteps or sounds come from
+adaptive music|Make the music adaptive.|the soundtrack gets intense when fighting and calms down after
+# look
+cel shading|Use cel shading.|3d that looks like a cartoon or anime with flat shadows and outlines
+low poly|Go low poly.|simple chunky 3d shapes with few triangles
+pixel art|Use pixel art.|old school blocky retro 8 bit graphics
+global illumination|Use global illumination.|light should bounce off walls and color nearby things
+ambient occlusion|Add ambient occlusion.|soft dark shadows in corners and where things touch
+volumetric lighting|Add volumetric lighting.|visible beams of light through dust or fog, god rays
+rim light|Add a rim light.|a glowing edge of light around the character so they stand out from the background
+bloom|Add bloom.|bright things glow and bleed light
+motion blur|Add motion blur.|fast things smear across the frame
+depth of field|Add depth of field.|the background goes blurry and only the subject is sharp
+color grading|Grade the color.|give the whole picture a mood or movie tint
+film grain|Add film grain.|tiny noise so it looks like an old movie shot on film
+particle effects|Add particle effects.|sparks, dust, smoke and debris flying around
+normal maps|Use normal maps.|make flat surfaces look bumpy and detailed without more geometry
+level of detail|Add level of detail.|far away things should be simpler so it runs faster
+z-fighting|Fix the z-fighting.|two surfaces flicker and fight in the same spot
+clipping|Fix the clipping.|things poke through each other, like a cape or sword going through the body
+texture tiling|Break up the texture tiling.|the ground looks like the same square repeated over and over
+anti-aliasing|Turn on anti-aliasing.|edges look jagged like stairs
+subsurface scattering|Add subsurface scattering.|skin looks like plastic, should glow through a bit like ears against the sun
+silhouette|Make the silhouettes readable.|you can tell who a character is just from the outline or shadow
+uncanny valley|Stylize past the uncanny valley.|the face looks almost real but creepy
+three-point lighting|Use three-point lighting.|the subject is lit flat and boring, want main light, fill, and back light
+golden hour|Light it like golden hour.|warm orange low sun just before sunset
+# motion
+easing|Add easing.|movement starts and stops abruptly like a robot, should speed up and slow down
+spring animation|Use spring physics.|things should bounce a bit and settle like they're on a spring
+squash and stretch|Add squash and stretch.|a ball gets flat when it lands and long when it moves fast
+anticipation|Add anticipation.|the character crouches or pulls back a bit before a big move
+follow-through|Add follow-through.|hair and clothes keep moving a bit after the body stops
+stagger|Stagger the entrance.|list items come in one after another rather than all at once
+shared element transition|Use a shared element transition.|the thumbnail grows and becomes the big page when you click
+parallax|Add parallax.|background scrolls slower than the front to feel deep
+micro-interactions|Add micro-interactions.|little delightful reactions when you tap, toggle or hover
+scroll-driven animation|Drive it with scroll.|things animate as you scroll down the page
+interruptible animation|Make animations interruptible.|if I click again halfway it should turn around rather than wait to finish
+morph|Morph between the shapes.|one shape or icon smoothly turns into another
+kinetic typography|Use kinetic typography.|the words themselves move and fly to the beat
+match cut|Use a match cut.|cut between two scenes where a shape or movement lines up
+j-cut|Use a J-cut.|you hear the next scene before you see it
+jump cut|Tighten it with jump cuts.|chop out the pauses and dead air in someone talking
+speed ramp|Add a speed ramp.|the clip goes slow motion then suddenly fast
+dolly zoom|Use a dolly zoom.|background stretches away while the person stays the same size, like vertigo
+tracking shot|Use a tracking shot.|the camera moves along with the person as they walk
+establishing shot|Open on an establishing shot.|start wide to show where we are
+whip pan|Use a whip pan.|the camera spins super fast to the next thing with blur
+b-roll|Cut in B-roll.|show other footage over the talking so it's not just a face
+cold open|Start with a cold open.|jump straight into the action before any intro or title
+beat sync|Cut on the beat.|the edits should hit with the music
+seamless loop|Make it loop seamlessly.|the end connects to the start so you can't tell where it restarts
+handheld camera|Go handheld.|shaky real camera like someone is holding it
+# ui
+progressive disclosure|Use progressive disclosure.|too many options at once, only show the basics and hide the advanced stuff until needed
+visual hierarchy|Fix the visual hierarchy.|everything looks equally important, don't know where to look first
+whitespace|Add whitespace.|everything is crammed together and needs room to breathe
+information density|Raise the information density.|too much empty space, want to see more data on one screen
+empty state|Design the empty state.|when there's nothing there yet it's just a blank page
+skeleton screen|Use skeleton screens.|grey placeholder boxes while the page loads instead of a spinner
+optimistic UI|Use optimistic UI.|when I hit like it should change right away and not wait for the server
+layout shift|Fix the layout shift.|stuff jumps around while the page loads and I click the wrong thing
+sticky header|Make the header sticky.|the top bar stays there when you scroll down
+infinite scroll|Use infinite scroll.|keeps loading more as you get to the bottom, no page buttons
+pagination|Add pagination.|split the long list into pages with next and previous
+debounce|Debounce the input.|it searches on every single letter I type, should wait until I stop
+autocomplete|Add autocomplete.|suggest things while I'm typing
+command palette|Add a command palette.|press a shortcut and type to jump to anything or run any action
+affordance|Strengthen the affordances.|people can't tell what is clickable
+touch target|Enlarge the touch targets.|buttons are too small to hit with my thumb
+error prevention|Prevent the error up front.|stop people from making the mistake rather than yelling after
+inline validation|Validate inline.|tell me the field is wrong while I fill it in, not after I submit
+undo|Offer undo, not a confirm.|instead of asking are you sure, let me take it back afterwards
+breadcrumbs|Add breadcrumbs.|show the path of where I am and let me go back up
+toast|Confirm it with a toast.|little message pops up in the corner then goes away
+modal|Move it out of the modal.|the popup blocks everything and is annoying
+tooltip|Add tooltips.|when you hover it explains what the icon does
+drag and drop|Add drag and drop.|grab things with the mouse and move them around to reorder
+bottom sheet|Use a bottom sheet.|a panel slides up from the bottom on the phone
+responsive layout|Make it responsive.|looks fine on my laptop but broken on phones
+dark mode|Add dark mode.|the white screen burns my eyes at night
+design tokens|Extract design tokens.|the same colors and sizes are typed everywhere and slightly different
+optical alignment|Align it optically.|the icon is centered by the numbers but still looks off
+type scale|Set a type scale.|there are like nine random font sizes
+line length|Limit the line length.|lines of text are way too wide to read
+tabular figures|Use tabular figures.|numbers wiggle around when they change or don't line up in columns
+contrast ratio|Raise the contrast ratio.|light grey text is hard to read
+bento grid|Lay it out as a bento grid.|different sized rounded boxes fitted together like a lunchbox, like apple does
+hero section|Rework the hero section.|the first thing at the top of the landing page doesn't tell what we do
+call to action|Give it one clear call to action.|people read the page and don't know what to press next
+social proof|Add social proof.|show that other people or companies use and trust it
+information scent|Improve the information scent.|links and labels don't tell you what you'll find behind them
+information architecture|Rework the information architecture.|nobody can find anything, the menus and sections are organized weird
+dark pattern|Remove the dark patterns.|it tricks people, like hiding the cancel button
+perceived performance|Improve perceived performance.|can't make it quicker but make it feel quicker
+focus state|Add visible focus states.|using the keyboard I can't see where I am
+keyboard navigation|Support full keyboard navigation.|do everything without touching the mouse
+screen reader support|Support screen readers.|blind people should be able to use it
+view transition|Add view transitions.|going between pages flashes white, should blend smoothly
+masonry layout|Use a masonry layout.|photos of different heights packed together like pinterest
+glassmorphism|Use a frosted glass surface.|see-through blurry panels like ios
+skeuomorphism|Go skeuomorphic.|buttons and stuff look like real physical objects with leather and knobs
+brutalism|Go brutalist.|raw ugly on purpose website, thick borders and plain system fonts
+art direction|Set an art direction first.|it looks generic like every other ai made site
+# code
+race condition|Find the race condition.|bug happens only sometimes depending on which thing finishes first
+memory leak|Find the memory leak.|gets slower and uses more and more ram the longer it's open
+caching|Cache it.|it does the same slow work again and again, remember the answer
+memoization|Memoize it.|function recalculates the same thing every time with the same inputs
+lazy loading|Lazy-load it.|don't load the images or stuff until you scroll to it
+code splitting|Split the bundle.|the javascript file is huge and the first load is slow
+n+1 query|Fix the N+1 queries.|it asks the database once for every single row
+database index|Add a database index.|looking something up in the big table takes forever
+transaction|Wrap it in a transaction.|if one step fails everything should be undone, not half saved
+idempotency|Make it idempotent.|clicking pay twice shouldn't charge twice
+rate limiting|Add rate limiting.|someone can spam our api a million times
+exponential backoff|Retry with exponential backoff.|when it fails try again but wait longer each time
+graceful degradation|Degrade gracefully.|if one part breaks the rest should still work
+circuit breaker|Add a circuit breaker.|stop calling the other service when it's clearly down
+timeout|Add timeouts.|it hangs forever waiting on something that never answers
+background job|Move it to a background job.|the user waits while we send emails or process files, do it later
+webhook|Use webhooks.|we keep asking them if it's done, they should tell us
+websocket|Use websockets.|new messages show up instantly without refreshing
+polling|Poll for updates.|check every few seconds for something new
+pub/sub|Use pub/sub.|one thing happens and lots of other parts need to hear about it
+feature flag|Put it behind a feature flag.|turn it on for just a few people and off again without deploying
+canary release|Ship it as a canary.|give the new version to one percent first and see if it explodes
+rollback|Make rollback one step.|if the new version is broken go back to the old one quick
+migration|Write a migration.|change the shape of the database without losing the data
+separation of concerns|Separate the concerns.|one giant file does everything
+DRY|Remove the duplication.|the same code is copy pasted in ten places
+dead code|Delete the dead code.|there's a bunch of old stuff nothing uses anymore
+decoupling|Decouple the modules.|I change one thing and something unrelated breaks
+single source of truth|Keep one source of truth.|the same info lives in two places and they disagree
+state machine|Model it as a state machine.|too many true false flags, it ends up loading and done at the same time
+type safety|Make it type-safe.|undefined is not a function and wrong kinds of values sneak in
+error handling|Handle the errors.|the whole thing crashes when something unexpected happens
+input sanitization|Sanitize the input.|someone could type code into the form and hack us
+secrets management|Move the secrets out of the code.|the password and api key are sitting right there in the file
+row-level security|Enforce row-level security.|users can see other people's data
+least privilege|Apply least privilege.|everything has admin access to everything
+encryption at rest|Encrypt it at rest.|if someone steals the database they can read it all
+observability|Add observability.|when it breaks in production we have no clue what happened
+structured logging|Use structured logs.|the logs are a mess and I can't search them
+profiling|Profile it first.|it's slow and nobody knows which part
+load testing|Load test it.|what happens when ten thousand people show up at once
+horizontal scaling|Scale it horizontally.|one server can't handle it, add more of them
+CDN|Serve it from a CDN.|slow for people in other countries far away from the server
+offline-first|Make it offline-first.|should still work with no internet and sync later
+conflict resolution|Handle sync conflicts.|two people edit the same thing at the same time and one gets overwritten
+regression test|Add a regression test.|this bug keeps coming back after we fix it
+end-to-end test|Write end-to-end tests.|a robot clicks through the whole app like a real user
+property-based test|Write property-based tests.|throw thousands of random inputs at it to find what breaks
+edge cases|Cover the edge cases.|weird stuff like empty names, emojis or negative numbers
+flaky test|Fix the flaky tests.|tests pass sometimes and fail sometimes with no changes
+root cause|Fix the root cause.|you keep patching over it instead of fixing the actual reason
+minimal reproduction|Build a minimal reproduction.|find the smallest thing that still shows the bug
+bisect|Bisect to the breaking commit.|it worked last week, find which change broke it
+continuous integration|Run it in CI.|check everything automatically each time someone pushes
+linter|Enforce it with a linter.|everybody writes code in a different style, make it consistent automatically
+refactor|Refactor, same behavior.|clean the code up but it must still do exactly the same
+monorepo|Move to a monorepo.|all our projects are in different places, put them in one
+vertical slice|Build one vertical slice.|get one tiny thing working all the way through before the rest
+backward compatibility|Keep it backward compatible.|don't break it for people on the old version
+deadlock|Find the deadlock.|two things wait for each other forever and it freezes
+off the main thread|Move it off the main thread.|the whole screen freezes while it's thinking
+virtualization|Virtualize the list.|a list with ten thousand rows makes scrolling laggy
+streaming|Stream the response.|show the words as they come in rather than waiting for all of it
+full-text search|Add full-text search.|search inside all the documents and find words anywhere
+fuzzy search|Make the search fuzzy.|should find it even when I spell it wrong
+semantic search|Use semantic search.|find by meaning, not the exact words
+soft delete|Soft-delete it.|deleted stuff should be hidden and recoverable, not actually gone
+audit log|Keep an audit log.|see who changed what and when
+single sign-on|Add single sign-on.|people log in with their work account
+magic link|Use magic link sign-in.|no password, just email me a link to get in
+webhook retry|Queue and retry failures.|messages get lost when the other side is down
+# agent
+restate|Restate my goals and the problem.|know what I mean? make sense? tell me what you think I'm asking for
+clarifying questions|Interview me before you start.|I don't know exactly what I want, ask me questions
+plan first|Plan before you code.|don't just start, tell me what you're going to do first
+definition of done|Agree on a definition of done.|you say it's finished but it isn't, how do we know it's done
+verification|Prove it works.|stop saying it works, actually run it and show me
+self-critique|Critique your own work, then revise.|look at what you made, tell me what's bad about it and fix it
+divergent options|Show me several distinct directions.|give me a bunch of totally different versions to pick from
+prior art|Survey the prior art.|see how other people have already done this before making it
+reference images|Work from references.|make it look like this picture I'm showing you
+scope|Stay in scope.|only change what I asked, don't touch the other stuff
+smallest change|Make the smallest change.|you rewrote everything for a one line fix
+parallel agents|Run agents in parallel.|send a bunch of you to do it all at the same time
+persistence|Keep going until it's done.|don't stop and ask me every two minutes, just finish the whole thing
+adversarial review|Get an adversarial review.|have another ai try to tear it apart and find problems
+handoff|Write a handoff.|write down where we are so a new chat can continue
+context|Read the code first.|you're guessing, go look at the files before you answer
+no fabrication|Cite it or say you don't know.|you keep making stuff up
+plain language|Explain it in plain language.|explain like I'm five, no jargon
+trade-offs|Lay out the trade-offs.|what's good and bad about each choice
+prototype|Prototype it first.|make a quick ugly version to see if it's even fun
+MVP|Cut it to an MVP.|too big, what's the least we can launch with
+ambition|Raise the ambition.|this is mid, go way crazier, blow my mind
+stakeholder summary|Summarize it for a non-expert.|make it short so my boss gets it in ten seconds
+pushback|Push back when I'm wrong.|don't just agree with everything I say
+few-shot examples|Follow these examples.|here are some I like, make more just like them
+structured output|Return structured output.|give it back in the exact same format each time so my code can read it
+rubber duck|Talk me through it.|I'm confused, walk through step by step what happens
+second-order effects|Check the second-order effects.|what else could this mess up later on
+first principles|Reason from first principles.|forget how everybody does it, what actually makes sense
+# everyday
+polish|Fix the hierarchy, spacing, color and type.|make it prettier, nicer, more modern or professional; its ugly; it looks bad
+game juice|Add juice: sound, shake and particles.|the game is boring, flat, not fun, doesn't feel good to play
+simplify|Cut everything that isn't essential.|make it simpler, too much going on, too complicated
+obvious next step|Make the next step obvious.|this is confusing, people don't know what to do or where to click
+tight copy|Cut every word that does no work.|make the writing shorter, punchier, less wordy, sound better
+next move|Recommend the next step and why.|idk what to do next, what now, what should i work on
+honest critique|Critique it honestly, worst problem first.|is this good, what do you think, be honest, any feedback

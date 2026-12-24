@@ -1,0 +1,420 @@
+{"t": "i asked for the button color and you changed my whole navbar, only touch what i ask", "term": "scope"}
+{"t": "change the navbar color to the dark blue we picked", "term": null}
+{"t": "that was a one line fix and you rewrote the entire file", "term": "smallest change"}
+{"t": "the one line fix goes in utils.ts not helpers.ts", "term": null}
+{"t": "you're just guessing what that function does, open it and read it first", "term": "context"}
+{"t": "read the readme and tell me which node version we need", "term": null}
+{"t": "that api method doesnt exist, you made it up again, say when you dont know", "term": "no fabrication"}
+{"t": "you made up the price, it's 12 dollars not 10", "term": null}
+{"t": "dont tell me its fixed, run it and show me the output", "term": "verification"}
+{"t": "run the dev server on port 4000 and show me the url", "term": null}
+{"t": "hold on, tell me your approach before you touch any code", "term": "plan first"}
+{"t": "the pricing plan should show first on the page", "term": null}
+{"t": "im not really sure what i want yet, ask me stuff until we figure it out", "term": "clarifying questions"}
+{"t": "add a question field to the signup form asking how they found us", "term": null}
+{"t": "stop checking in after every step, just finish the whole thing", "term": "persistence"}
+{"t": "keep the music going until the player leaves the lobby", "term": null}
+{"t": "theres like eight independent pages here, do them all at once with multiple agents", "term": "parallel agents"}
+{"t": "the two parallel lines in the logo should be thicker", "term": null}
+{"t": "look back at what you just built, find whats weak about it and fix that", "term": "self-critique"}
+{"t": "the critic score widget is showing the wrong number", "term": null}
+{"t": "get a second model to try and rip this apart before we ship", "term": "adversarial review"}
+{"t": "reply to that bad review on the app store politely", "term": null}
+{"t": "this chat is getting long, jot down where we are so a fresh one can pick up", "term": "handoff"}
+{"t": "hand off the order to the kitchen screen after payment", "term": null}
+{"t": "you keep saying done when its not, lets agree what done actually means", "term": "definition of done"}
+{"t": "mark the task as done when i click the checkbox", "term": null}
+{"t": "this is so safe and boring, go way bigger and surprise me", "term": "ambition"}
+{"t": "make the rocket fly way higher when you hold space", "term": null}
+{"t": "give me a few completely different takes on this so i can choose", "term": "divergent options"}
+{"t": "give me three more enemies with different colors", "term": null}
+{"t": "before you design it go check how others have already solved this", "term": "prior art"}
+{"t": "the art in the previous version was better, bring back the old sprites", "term": null}
+{"t": "use the screenshot i pasted and make it look like that", "term": "reference images"}
+{"t": "the screenshot button saves a black image on ipad", "term": null}
+{"t": "heres three commit messages i like, write yours the same way", "term": "few-shot examples"}
+{"t": "send me an example of the json you get back from stripe", "term": null}
+{"t": "my script parses your reply so give the exact same shape every single time", "term": "structured output"}
+{"t": "the output folder should be called dist not build", "term": null}
+{"t": "im lost, walk me through what happens step by step when a user logs in", "term": "rubber duck"}
+{"t": "the duck walks through the wall near the pond", "term": null}
+{"t": "before you change that column think about what else it could break down the line", "term": "second-order effects"}
+{"t": "the second effect on the card should trigger after the first", "term": null}
+{"t": "forget what every other app does, what would actually make sense here", "term": "first principles"}
+{"t": "make the first principle on the about page shorter", "term": null}
+{"t": "you agree with everything i say, tell me when im wrong", "term": "pushback"}
+{"t": "no thats wrong, the deadline is friday not monday", "term": null}
+{"t": "whats the upside and downside of each of those two options", "term": "trade-offs"}
+{"t": "whats the trade button supposed to do in the shop", "term": null}
+{"t": "boil that down so my manager who isnt technical gets it in a few seconds", "term": "stakeholder summary"}
+{"t": "email the summary to sam and priya by noon", "term": null}
+{"t": "that explanation was full of jargon, say it like im a total beginner", "term": "plain language"}
+{"t": "translate the whole settings page into plain french", "term": null}
+{"t": "this is way too much for launch, whats the bare minimum we can ship", "term": "MVP"}
+{"t": "the mvp of last nights match should be highlighted gold", "term": null}
+{"t": "before we go all in, hack together a rough version to see if its even fun", "term": "prototype"}
+{"t": "the prototype folder can be deleted now", "term": null}
+{"t": "get a single feature working end to end before you build all the others", "term": "vertical slice"}
+{"t": "slice the sprite sheet vertically into eight frames", "term": null}
+{"t": "does that make sense? say back to me what you think im asking for", "term": "restate"}
+{"t": "restart the server and tell me if it still says that", "term": null}
+{"t": "no code yet, lay out the steps and wait for my ok", "term": "plan first"}
+{"t": "skip the planning and just rename the file to index.js", "term": null}
+{"t": "stop assuming how our auth works, go look through the repo before answering", "term": "context"}
+{"t": "you edited the wrong file, the one i meant is in the server folder", "term": null}
+{"t": "did you even open the file? read what is there before you change things", "term": "context"}
+{"t": "open the file picker when i press the upload button", "term": null}
+{"t": "why are you so slow today", "term": null}
+{"t": "you are taking forever on this one, hurry up", "term": null}
+{"t": "the app is slow and nobody knows which part, measure it before guessing", "term": "profiling"}
+{"t": "why is the build taking six minutes", "term": null}
+{"t": "dont just start optimizing random stuff, find where the time actually goes", "term": "profiling"}
+{"t": "the profile page takes a while, add my avatar to it too", "term": null}
+{"t": "we recompute the same report on every request even though nothing changed, keep the answer", "term": "caching"}
+{"t": "clear the cache and reload the page", "term": null}
+{"t": "finding one user by email scans millions of rows and takes ages", "term": "database index"}
+{"t": "add a user index page listing everyone alphabetically", "term": null}
+{"t": "loading 50 posts fires 50 extra queries to get each author, fix that", "term": "n+1 query"}
+{"t": "the query on line 40 returns the wrong author", "term": null}
+{"t": "all 300 gallery photos download up front, only fetch them when they scroll into view", "term": "lazy loading"}
+{"t": "the lazy dog image doesnt load on the homepage", "term": null}
+{"t": "first load is slow because we ship one giant js bundle", "term": "code splitting"}
+{"t": "split the invoice into two payments", "term": null}
+{"t": "scrolling my table with 20k rows stutters badly", "term": "virtualization"}
+{"t": "the list of rows should start at number 1 not 0", "term": null}
+{"t": "it hits the search api on every keystroke, make it wait until i pause", "term": "debounce"}
+{"t": "the search icon should be on the left side", "term": null}
+{"t": "if someone types iphnoe the search should still find iphone", "term": "fuzzy search"}
+{"t": "the search returns nothing for the product called blue mug", "term": null}
+{"t": "users need to search for words inside the body of every note, not just titles", "term": "full-text search"}
+{"t": "put a search bar at the top of the docs page", "term": null}
+{"t": "searching car should also turn up stuff about vehicles, match on meaning", "term": "semantic search"}
+{"t": "search for every place we call sendEmail and list them", "term": null}
+{"t": "dont make people click next page, just keep loading as they reach the bottom", "term": "infinite scroll"}
+{"t": "the page scrolls forever past the footer for no reason", "term": null}
+{"t": "dumping every order in one list is silly, break it into numbered pages", "term": "pagination"}
+{"t": "delete the second page of the onboarding flow", "term": null}
+{"t": "replace the spinner with grey boxes shaped like the content while it loads", "term": "skeleton screen"}
+{"t": "theres a skeleton enemy stuck in the loading screen", "term": null}
+{"t": "the request cant get any faster, so at least make the wait feel shorter", "term": "perceived performance"}
+{"t": "performance review page is loading the wrong employee", "term": null}
+{"t": "the heart should fill the instant i tap it, dont wait for the server", "term": "optimistic UI"}
+{"t": "the like count is off by one after refresh", "term": null}
+{"t": "when images load the text jumps down and i tap the wrong link", "term": "layout shift"}
+{"t": "the jump link in the footer goes to the wrong section", "term": null}
+{"t": "a brand new user sees a totally blank dashboard with no projects, design that", "term": "empty state"}
+{"t": "i got a blank page after deploying, nothing in the console", "term": null}
+{"t": "players press jump just after running off the ledge and fall, give them a tiny grace window", "term": "coyote time"}
+{"t": "the jump sound plays twice every time", "term": null}
+{"t": "if i hit jump a split second before landing it gets ignored, remember it", "term": "input buffering"}
+{"t": "the input box loses focus after each letter", "term": null}
+{"t": "a quick tap should be a small hop and holding should go higher", "term": "variable jump height"}
+{"t": "make the jump height 7 instead of 5", "term": null}
+{"t": "let me kick off walls to climb up the shaft", "term": "wall jump"}
+{"t": "players jump through the wall by the spawn", "term": null}
+{"t": "my sword hits feel weightless, freeze everything for a couple frames on impact", "term": "hitstop"}
+{"t": "the game freezes when i open the inventory", "term": null}
+{"t": "both workers wait on each others lock and the whole thing hangs forever", "term": "deadlock"}
+{"t": "the lock icon stays locked after i buy the skin", "term": null}
+{"t": "the ui locks up completely while it crunches the csv, do that work elsewhere", "term": "off the main thread"}
+{"t": "the thread view on mobile is cut off", "term": null}
+{"t": "if their server never replies our request just sits there forever", "term": "timeout"}
+{"t": "change the session timeout to 30 minutes", "term": null}
+{"t": "their payments service is clearly down and we keep hammering it, stop calling for a while", "term": "circuit breaker"}
+{"t": "draw a circuit breaker icon for the power puzzle", "term": null}
+{"t": "retry the failed upload but wait longer between each attempt", "term": "exponential backoff"}
+{"t": "retry the last command you ran", "term": null}
+{"t": "when their endpoint is down our event notifications vanish, hang on to them and resend", "term": "webhook retry"}
+{"t": "the webhook url is wrong, use the staging one", "term": null}
+{"t": "we poll stripe every second asking if payment cleared, they should just notify us", "term": "webhook"}
+{"t": "log the webhook body so i can see the order id", "term": null}
+{"t": "just check the job status every few seconds, nothing fancy", "term": "polling"}
+{"t": "add a poll where users vote for the next map", "term": null}
+{"t": "chat messages should appear for everyone instantly without hitting reload", "term": "websocket"}
+{"t": "the socket wrench model looks too small", "term": null}
+{"t": "signup takes ages because we send the welcome email before responding, do it after", "term": "background job"}
+{"t": "change the background to a job site photo", "term": null}
+{"t": "show the answer word by word as its generated instead of a long blank wait", "term": "streaming"}
+{"t": "add the streaming link to the twitch button", "term": null}
+{"t": "the birds all overlap into one blob, make them move like a real flock", "term": "flocking"}
+{"t": "add a bird flock to the sky in the background", "term": null}
+{"t": "my fish should swim as a school without bumping into each other", "term": "flocking"}
+{"t": "make me a game where you are a bird leading a flock", "term": null}
+{"t": "zombies keep walking into the fence instead of going around it", "term": "pathfinding"}
+{"t": "the path to the castle should be made of stone", "term": null}
+{"t": "guards spot me from across the whole map and start chasing, too far", "term": "aggro range"}
+{"t": "the range of the sniper rifle should be 200", "term": null}
+{"t": "the boss slams with no warning, show a wind up so i can react", "term": "telegraphing"}
+{"t": "the boss health bar is off screen", "term": null}
+{"t": "the dragon does the same thing the whole fight, change it up as its hp drops", "term": "boss phases"}
+{"t": "rename the boss to grimtooth", "term": null}
+{"t": "after taking damage i get hit again instantly, give me a brief moment of safety", "term": "i-frames"}
+{"t": "the picture frames in the hallway are floating", "term": null}
+{"t": "give the player a tumble button to get out of danger", "term": "dodge roll"}
+{"t": "the dice roll animation skips the last face", "term": null}
+{"t": "blocking at just the right moment should deflect it and let me counter", "term": "parry"}
+{"t": "the shield block is the wrong texture", "term": null}
+{"t": "players just mash attack forever, make it tire them out", "term": "stamina"}
+{"t": "the stamina bar should be green not yellow", "term": null}
+{"t": "the fireball can be spammed nonstop, make them wait between casts", "term": "cooldown"}
+{"t": "the cooldown on dash is 3 seconds, make it 1", "term": null}
+{"t": "enemies just stand there when i smack them, they should get shoved back", "term": "knockback"}
+{"t": "the knock on the door sound is too loud", "term": null}
+{"t": "my arrow clearly missed him but it still counted", "term": "hitbox"}
+{"t": "the arrow keys dont move the character", "term": null}
+{"t": "when the bomb goes off the camera should rattle", "term": "screen shake"}
+{"t": "my screen is shaking when i scroll in safari", "term": null}
+{"t": "camera is glued rigidly to the player, let it trail behind softly", "term": "camera lag"}
+{"t": "the camera lags badly on my old phone", "term": null}
+{"t": "i want the camera to stay on one enemy while i circle around them", "term": "lock-on"}
+{"t": "lock the camera so players cant zoom out", "term": null}
+{"t": "dying on the last platform sends me all the way back to the beginning, thats brutal", "term": "checkpoint"}
+{"t": "the checkpoint flag is facing backwards", "term": null}
+{"t": "walking back to town every time is tedious, let me warp to places ive visited", "term": "fast travel"}
+{"t": "travel time to the island should show in minutes", "term": null}
+{"t": "have the sun set over time and the world get dark, then come back up", "term": "day-night cycle"}
+{"t": "use the night skybox on level three", "term": null}
+{"t": "unexplored areas of the map should stay hidden until i go there", "term": "fog of war"}
+{"t": "the fog is too thick on the swamp level", "term": null}
+{"t": "a friend opened 200 crates with no legendary, guarantee one after enough bad luck", "term": "pity timer"}
+{"t": "the timer on the egg hatch is frozen at 0", "term": null}
+{"t": "i want to control how often common vs rare stuff drops from chests", "term": "loot table"}
+{"t": "the loot chest opens before i touch it", "term": null}
+{"t": "reward chaining hits without stopping with a growing bonus", "term": "combo system"}
+{"t": "the combo meal price is wrong on the menu", "term": null}
+{"t": "enemies should flop around limply when they die instead of playing the same anim", "term": "ragdoll"}
+{"t": "the rag doll toy in the attic needs a new color", "term": null}
+{"t": "the panel starts and stops like a robot, smooth out the acceleration", "term": "easing"}
+{"t": "the panel slides in from the wrong side", "term": null}
+{"t": "let the card overshoot a tiny bit and settle when i drop it", "term": "spring animation"}
+{"t": "the spring level should have more flowers", "term": null}
+{"t": "have the cards come in one after another instead of all popping at once", "term": "stagger"}
+{"t": "the cards load in the wrong order, newest should be first", "term": null}
+{"t": "if i tap close while its still opening i have to wait, let it reverse midway", "term": "interruptible animation"}
+{"t": "the animation stops halfway and never finishes", "term": null}
+{"t": "switching pages flashes white for a moment, blend between them", "term": "view transition"}
+{"t": "the light on the about page is flashing too fast", "term": null}
+{"t": "as i scroll the phone mockup should rotate along with my position", "term": "scroll-driven animation"}
+{"t": "scroll to the bottom and screenshot it for me", "term": null}
+{"t": "the mountains should drift slower than the trees as you move, for depth", "term": "parallax"}
+{"t": "the mountain background is stretched on wide screens", "term": null}
+{"t": "i can see the jump where the clip restarts, make the end flow into the start", "term": "seamless loop"}
+{"t": "the music loop button does nothing", "term": null}
+{"t": "my talking head video has so many ums and pauses, chop them out", "term": "jump cut"}
+{"t": "cut the first ten seconds of the intro", "term": null}
+{"t": "my edit feels off from the song, land the cuts on the beats", "term": "beat sync"}
+{"t": "the beat drop sound file is missing", "term": null}
+{"t": "the red carpet should tint the white walls nearby with bounced light", "term": "global illumination"}
+{"t": "turn on the light when the player enters the room", "term": null}
+{"t": "neon signs should have a soft glow bleeding around them", "term": "bloom"}
+{"t": "the flowers should bloom when you water them", "term": null}
+{"t": "trees a mile away still render every leaf and kill the frame rate", "term": "level of detail"}
+{"t": "add more detail to the trees near spawn", "term": null}
+{"t": "corners and the base of the crates look flat, they need soft contact shadows", "term": "ambient occlusion"}
+{"t": "the shadows are pointing the wrong way", "term": null}
+{"t": "the close x is so tiny i miss it with my thumb every time", "term": "touch target"}
+{"t": "the target dummy doesnt take damage", "term": null}
+{"t": "reading this at night is blinding, give me a dark option", "term": "dark mode"}
+{"t": "the dark level is too dark to see anything", "term": null}
+{"t": "on my phone the columns spill off the side, desktop is fine", "term": "responsive layout"}
+{"t": "the app is not responding when i click save", "term": null}
+{"t": "the pale grey captions on white are basically invisible", "term": "contrast ratio"}
+{"t": "turn the light theme accent to orange", "term": null}
+{"t": "after saving just pop a small message in the corner that fades away", "term": "toast"}
+{"t": "the toast in the kitchen scene is floating", "term": null}
+{"t": "you keep slapping a try catch on it, figure out why its actually happening", "term": "root cause"}
+{"t": "you broke the login again, fix it", "term": null}
+{"t": "that date bug is back for the third time, write a test so it stays dead", "term": "regression test"}
+{"t": "the test for the date picker is failing on line 12", "term": null}
+{"t": "the checkout test passes then fails then passes with zero code changes", "term": "flaky test"}
+{"t": "skip the tests this time and just push", "term": null}
+{"t": "what about empty names, emojis, negative quantities, handle the weird inputs", "term": "edge cases"}
+{"t": "the case on the edge of the table clips through", "term": null}
+{"t": "have a bot click through signup to checkout like a real person would", "term": "end-to-end test"}
+{"t": "click through to the settings page and tell me whats there", "term": null}
+{"t": "search worked last tuesday and now doesnt, find the commit that broke it", "term": "bisect"}
+{"t": "revert the last commit please", "term": null}
+{"t": "strip it down to the smallest example that still crashes", "term": "minimal reproduction"}
+{"t": "i cant reproduce it on my machine", "term": null}
+{"t": "tidy up this messy file but it has to behave exactly as before", "term": "refactor"}
+{"t": "clean up the toys on the bedroom floor in the scene", "term": null}
+{"t": "this validation block is pasted into six different handlers, pull it into one", "term": "DRY"}
+{"t": "copy the header from the home page onto the contact page", "term": null}
+{"t": "theres a pile of old functions nothing calls anymore, get rid of them", "term": "dead code"}
+{"t": "delete the old logo file from public", "term": null}
+{"t": "the price is stored in two places and they disagree, pick one to own it", "term": "single source of truth"}
+{"t": "which source did you get that number from", "term": null}
+{"t": "with isLoading isDone and isError it somehow shows spinner and error together, restructure it", "term": "state machine"}
+{"t": "the machine in level two should spin faster", "term": null}
+{"t": "strings keep sneaking in where numbers should be and blowing up at runtime", "term": "type safety"}
+{"t": "change the type of the input to email", "term": null}
+{"t": "one bad response from the api and the whole app white screens, catch failures properly", "term": "error handling"}
+{"t": "i got an error, here it is, TypeError on line 88", "term": null}
+{"t": "the openai key is hardcoded right in the repo, move it somewhere safe", "term": "secrets management"}
+{"t": "add the secret level behind the waterfall", "term": null}
+{"t": "logged in users can fetch other customers invoices by changing the id, lock rows to owners", "term": "row-level security"}
+{"t": "the security badge on the footer is pixelated", "term": null}
+{"t": "a double click on submit created two charges, repeating it must be harmless", "term": "idempotency"}
+{"t": "double the price of the sword", "term": null}
+{"t": "the money left one account but never reached the other, make both happen or neither", "term": "transaction"}
+{"t": "show my transaction history on the profile tab", "term": null}
+{"t": "one script is slamming our endpoint thousands of times a minute, cap it", "term": "rate limiting"}
+{"t": "whats the rate limit on the github api", "term": null}
+{"t": "let me switch the new editor on for a handful of people without redeploying", "term": "feature flag"}
+{"t": "the flag on the pole should wave", "term": null}
+{"t": "if tonights release is bad i need to get the old one back in one click", "term": "rollback"}
+{"t": "roll back the camera a bit, its too close", "term": null}
+{"t": "send the new build to one percent of users first and watch for errors", "term": "canary release"}
+{"t": "the canary bird in the mine should chirp", "term": null}
+{"t": "run the tests automatically on every push so i dont have to remember", "term": "continuous integration"}
+{"t": "push it to github now", "term": null}
+{"t": "everyone formats differently, have a tool enforce one style automatically", "term": "linter"}
+{"t": "fix the three lint warnings in cart.js", "term": null}
+{"t": "prod broke overnight and we have zero idea why, we need visibility", "term": "observability"}
+{"t": "check the logs from this morning for user 4821", "term": null}
+{"t": "we need to split the name column into first and last without losing anyones data", "term": "migration"}
+{"t": "migrate the hero text to the new copy from the doc", "term": null}
+{"t": "as i type a city it should offer suggestions", "term": "autocomplete"}
+{"t": "autocomplete in my editor stopped working", "term": null}
+{"t": "i want to hit cmd k and jump to any page or action by typing", "term": "command palette"}
+{"t": "the color palette looks washed out", "term": null}
+{"t": "drop the are you sure popup, just let me reverse it after", "term": "undo"}
+{"t": "undo what you just did", "term": null}
+{"t": "tell people the email is wrong while theyre typing it, not after submit", "term": "inline validation"}
+{"t": "the email field should be above the name field", "term": null}
+{"t": "nobody knows what those little icons do, explain on hover", "term": "tooltip"}
+{"t": "the tooltip says save but it should say export", "term": null}
+{"t": "that newsletter popup blocks the whole page and its super annoying", "term": "modal"}
+{"t": "the modal title has a typo in it", "term": null}
+{"t": "i want the top bar to stay put while i scroll", "term": "sticky header"}
+{"t": "the header image is way too tall", "term": null}
+{"t": "theres forty settings on one screen, show the basics and tuck the rest away", "term": "progressive disclosure"}
+{"t": "hide the admin tab from regular users", "term": null}
+{"t": "everything on this screen shouts equally, i dont know where to look", "term": "visual hierarchy"}
+{"t": "make the title bigger and say welcome back", "term": null}
+{"t": "its all jammed together, give it room to breathe", "term": "whitespace"}
+{"t": "strip the trailing whitespace from the csv before import", "term": null}
+{"t": "it looks kinda off, can you fix it", "term": null}
+{"t": "make it feel more premium somehow", "term": null}
+{"t": "why does this keep happening", "term": null}
+{"t": "ok that works, now add a logout button", "term": null}
+{"t": "thanks thats much better, ship it", "term": null}
+{"t": "can you also handle the refunds page", "term": null}
+{"t": "wrong folder, its in apps/web not apps/admin", "term": null}
+{"t": "stop, i didnt want you to commit yet", "term": null}
+{"t": "you were supposed to use pnpm not npm", "term": null}
+{"t": "what did you change in the last step", "term": null}
+{"t": "how long is this going to take", "term": null}
+{"t": "go ahead and do the second option", "term": null}
+{"t": "add the founders names to the footer", "term": null}
+{"t": "the deploy failed again, paste is below", "term": null}
+{"t": "use the same font as the invoice template", "term": null}
+{"t": "i should be able to use every part of this without a mouse", "term": "keyboard navigation"}
+{"t": "the keyboard covers the input on android", "term": null}
+{"t": "a blind tester says voiceover reads nothing useful, make it work for them", "term": "screen reader support"}
+{"t": "the reader view shows the wrong article", "term": null}
+{"t": "when i tab through the form i cant tell which field im on", "term": "focus state"}
+{"t": "focus on the checkout bug today, ignore the rest", "term": null}
+{"t": "people dont realise those cards can be clicked, make it obvious", "term": "affordance"}
+{"t": "clicking the card opens the wrong product", "term": null}
+{"t": "show logos and quotes from teams already using us so visitors trust it", "term": "social proof"}
+{"t": "add a share button for twitter and whatsapp", "term": null}
+{"t": "visitors read the landing page and have no idea what to press next", "term": "call to action"}
+{"t": "change the button label to start free trial", "term": null}
+{"t": "the very top of the landing page doesnt say what we even sell", "term": "hero section"}
+{"t": "the hero character runs too slowly", "term": null}
+{"t": "no one can find billing, the whole menu is organised strangely", "term": "information architecture"}
+{"t": "move billing under settings", "term": null}
+{"t": "links just say learn more so nobody knows whats behind them", "term": "information scent"}
+{"t": "the learn more link gives a 404", "term": null}
+{"t": "users in australia wait ages for images because our server is in virginia", "term": "CDN"}
+{"t": "the image path points to the old cdn domain", "term": null}
+{"t": "one box cant take the traffic anymore, run several behind a balancer", "term": "horizontal scaling"}
+{"t": "scale the character model to half size", "term": null}
+{"t": "simulate ten thousand people hitting it at once before launch day", "term": "load testing"}
+{"t": "test the loading bar with a slow connection", "term": null}
+{"t": "field workers have no signal, it needs to work anyway and sync later", "term": "offline-first"}
+{"t": "the offline banner shows even when im online", "term": null}
+{"t": "two of us edit the same doc and one persons changes silently vanish", "term": "conflict resolution"}
+{"t": "theres a merge conflict in package.json", "term": null}
+{"t": "the longer the tab stays open the more ram it eats until it dies", "term": "memory leak"}
+{"t": "the game says out of memory slots when saving", "term": null}
+{"t": "sometimes the profile shows the old user because whichever fetch finishes last wins", "term": "race condition"}
+{"t": "the race timer starts before the countdown ends", "term": null}
+{"t": "on a controller its really hard to hit anyone, nudge the crosshair to stick a bit", "term": "aim assist"}
+{"t": "the aim button should be on the right side", "term": null}
+{"t": "whoever falls behind never catches up, secretly help them so races stay close", "term": "rubber banding"}
+{"t": "the rubber band item in the inventory has no icon", "term": null}
+{"t": "when i hit an enemy pop the amount off their head", "term": "damage numbers"}
+{"t": "the damage is too high, make it 15", "term": null}
+{"t": "every enemy just walks at you the same way, mix in tanks and snipers and fast ones", "term": "enemy variety"}
+{"t": "add two more enemies to the second room", "term": null}
+{"t": "every run is the same map, build a new one automatically each time", "term": "procedural generation"}
+{"t": "generate a new api token for staging", "term": null}
+{"t": "when you die wipe everything and start fresh from zero", "term": "permadeath"}
+{"t": "the death screen says game over twice", "term": null}
+{"t": "new players keep getting crushed by veterans, pair people by skill", "term": "matchmaking"}
+{"t": "the match button doesnt do anything", "term": null}
+{"t": "someone edited their coin count on their pc, dont trust anything the client says", "term": "anti-cheat"}
+{"t": "add a cheat code that gives infinite lives", "term": null}
+{"t": "online duels feel delayed, predict inputs and rewind when the guess was wrong", "term": "netcode rollback"}
+{"t": "why is my internet so slow during playtests", "term": null}
+{"t": "the dangerous shortcut should pay out more than the safe road", "term": "risk and reward"}
+{"t": "the reward popup overlaps the coin counter", "term": null}
+{"t": "levels one to four are a joke and then five is brutal, even it out", "term": "difficulty curve"}
+{"t": "level five wont load at all", "term": null}
+{"t": "people wander around lost, put something huge on the horizon to head toward", "term": "visual weenie"}
+{"t": "the lighthouse in the distance should be red", "term": null}
+{"t": "i want to hear which direction the footsteps are coming from", "term": "spatial audio"}
+{"t": "footstep sounds are missing on grass", "term": null}
+{"t": "music should ramp up during fights and settle back down afterwards", "term": "adaptive music"}
+{"t": "turn the music down by half", "term": null}
+{"t": "make the lyrics themselves fly and punch in with the song", "term": "kinetic typography"}
+{"t": "the fonts are loading late on the landing page", "term": null}
+{"t": "the menu icon should smoothly turn into the close x instead of swapping", "term": "morph"}
+{"t": "swap the menu icon for a gear", "term": null}
+{"t": "make the knobs and buttons look like real physical leather and metal", "term": "skeuomorphism"}
+{"t": "the button looks disabled when it isnt", "term": null}
+{"t": "the floor and the rug flicker against each other when i move the camera", "term": "z-fighting"}
+{"t": "the lights flicker in the hallway on purpose, leave them", "term": null}
+{"t": "all the diagonal edges look like little staircases", "term": "anti-aliasing"}
+{"t": "the stairs in the lobby have no collision", "term": null}
+{"t": "blur the background so only the character is sharp", "term": "depth of field"}
+{"t": "the background is blurry in the exported png, fix it", "term": null}
+{"t": "the grass is obviously one square repeated forever", "term": "texture tiling"}
+{"t": "the grass texture should be darker", "term": null}
+{"t": "hex codes are copy pasted everywhere and all slightly different, centralize them", "term": "design tokens"}
+{"t": "whats the hex code for that green", "term": null}
+{"t": "the enterprise client wants staff to sign in with their company account", "term": "single sign-on"}
+{"t": "sign me out of the test account", "term": null}
+{"t": "no more passwords, email people a link that logs them in", "term": "magic link"}
+{"t": "the link in the reset email is broken", "term": null}
+{"t": "the web, api and mobile code live in separate repos, bring them into one", "term": "monorepo"}
+{"t": "which repo has the mobile code", "term": null}
+{"t": "before the launch tweet lets find out what breaks under heavy traffic", "term": "load testing"}
+{"t": "traffic is down this week, any idea why", "term": null}
+{"t": "get that database password out of the source file before we push", "term": "secrets management"}
+{"t": "i lost the database password, how do i reset it", "term": null}
+{"t": "if you cant find a real source for that stat just say so", "term": "no fabrication"}
+{"t": "where did you save the stats file", "term": null}
+{"t": "you said the form submits but i bet you never tried it, prove it", "term": "verification"}
+{"t": "the form submits twice when i press enter", "term": null}
+{"t": "i didnt ask for any new features, stick to the bug", "term": "scope"}
+{"t": "can we add a new feature for exporting to excel", "term": null}
+{"t": "dont hand it back to me half finished, keep at it until every test is green", "term": "persistence"}
+{"t": "finish the sentence on the pricing card, it cuts off", "term": null}
+{"t": "youre answering from memory, look at our actual config first", "term": "context"}
+{"t": "the config file should live in the root", "term": null}
+{"t": "no jargon please, explain what a webhook is like im ten", "term": "plain language"}
+{"t": "what language is the backend written in", "term": null}
+{"t": "you only did half of what i asked", "term": null}
+{"t": "that took way too long for such a small thing", "term": null}
+{"t": "no, the other sidebar", "term": null}
+{"t": "are you sure thats the right branch", "term": null}
+{"t": "no, the version from before lunch", "term": null}
+{"t": "can you explain what that commit does", "term": null}
+{"t": "you forgot to update the footer too", "term": null}
+{"t": "that animation on the loader is cute, keep it", "term": null}
+{"t": "add my logo to the top left", "term": null}
+{"t": "the search page 500s when i hit enter", "term": null}
+{"t": "why did you install three new packages", "term": null}

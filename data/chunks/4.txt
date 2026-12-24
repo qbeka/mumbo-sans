@@ -1,0 +1,35 @@
+race condition | bug happens only sometimes depending on which thing finishes first
+memory leak | gets slower and uses more and more ram the longer it's open
+caching | it does the same slow work again and again, remember the answer
+memoization | function recalculates the same thing every time with the same inputs
+lazy loading | don't load the images or stuff until you scroll to it
+code splitting | the javascript file is huge and the first load is slow
+n+1 query | it asks the database once for every single row
+database index | looking something up in the big table takes forever
+transaction | if one step fails everything should be undone, not half saved
+idempotency | clicking pay twice shouldn't charge twice
+rate limiting | someone can spam our api a million times
+exponential backoff | when it fails try again but wait longer each time
+graceful degradation | if one part breaks the rest should still work
+circuit breaker | stop calling the other service when it's clearly down
+timeout | it hangs forever waiting on something that never answers
+background job | the user waits while we send emails or process files, do it later
+webhook | we keep asking them if it's done, they should tell us
+websocket | new messages show up instantly without refreshing
+polling | check every few seconds for something new
+pub/sub | one thing happens and lots of other parts need to hear about it
+feature flag | turn it on for just a few people and off again without deploying
+canary release | give the new version to one percent first and see if it explodes
+rollback | if the new version is broken go back to the old one quick
+migration | change the shape of the database without losing the data
+separation of concerns | one giant file does everything
+DRY | the same code is copy pasted in ten places
+dead code | there's a bunch of old stuff nothing uses anymore
+decoupling | I change one thing and something unrelated breaks
+single source of truth | the same info lives in two places and they disagree
+state machine | too many true false flags, it ends up loading and done at the same time
+type safety | undefined is not a function and wrong kinds of values sneak in
+error handling | the whole thing crashes when something unexpected happens
+input sanitization | someone could type code into the form and hack us
+secrets management | the password and api key are sitting right there in the file
+row-level security | users can see other people's data
